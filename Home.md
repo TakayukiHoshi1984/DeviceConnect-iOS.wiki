@@ -14,7 +14,7 @@
  * [[2.6.Pebble]]
  * [[2.7.SonyCamera]]
  * [[2.8.Sphero]]
-* [[3.Device Connect Android Intent API Specification]]
+* [[3.Device Connect iOS Message API Specification]]
  * [[3.1.Authorization]]
  * [[3.2.Battery]]
  * [[3.3.Connect]]
