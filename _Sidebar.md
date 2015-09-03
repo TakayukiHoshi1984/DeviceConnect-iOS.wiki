@@ -45,3 +45,5 @@
  * [[3.29.Touch]]
  * [[3.30.Vibration]]
  * [[3.31.PowerMeter]]
+ * [[3.32.Humidity]]
+ * [[3.33.Illuminance]]
