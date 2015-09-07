@@ -50,3 +50,4 @@
  * [[3.31.PowerMeter]]
  * [[3.32.Humidity]]
  * [[3.33.Illuminance]]
+ * [[3.34.TV]]
