@@ -54,8 +54,8 @@ DeviceConnect一式が入ったディレクトリで、このチュートリア�
 
 ExampleDevicePluginはこのチュートリアルで取り扱うことになるデバイスプラグイン見本であり、DevicePluginUIDemoはそのデバイスプラグイン見本がどう機能するのかチェックする為の簡単なアプリです。<br>
 
-<a href="DevicePluginManual/image1.png" target="_blank">
-<img src="DevicePluginManual/image1.png" border="0"
+<a href="img_DevicePluginManual/image1.png" target="_blank">
+<img src="img_DevicePluginManual/image1.png" border="0"
  width="500" height="297" alt="" /></a><br>
 
 ### <a name="section4.2">4.2. ビルドからデモアプリ起動まで<br>
@@ -74,23 +74,23 @@ ExampleDevicePluginはデバイスと連携させることなく、SystemやServ
 
 アプリを起動すると以下のような画面が表示されます。<br>
 
-<a href="DevicePluginManual/image2.png" target="_blank">
-<img src="DevicePluginManual/image2.png" border="0"
+<a href="img_DevicePluginManual/image2.png" target="_blank">
+<img src="img_DevicePluginManual/image2.png" border="0"
  width="300" height="533" alt="" /></a><br>
 
 次に「Perform Network Service Discovery」を押すことによってデバイスプラグインの検索を行います。<br>
 このデモアプリではExampleDevicePluginが見つかるはずですので、以下のように「No device」の部分にExampleDevicePluginのデバイス名が表示されます。<br>
 
-<a href="DevicePluginManual/image3.png" target="_blank">
-<img src="DevicePluginManual/image3.png" border="0"
+<a href="img_DevicePluginManual/image3.png" target="_blank">
+<img src="img_DevicePluginManual/image3.png" border="0"
  width="300" height="533" alt="" /></a><br>
 
 この状態で「Open Settings view」を押すとデバイスプラグインで作成した設定画面が起動します。<br>
 設定画面では、デバイスプラグインとスマートフォンの接続設定を記述する画面となります。<br>
 ユーザがシームレスにDeviceConnectを使ってデバイスプラグインを利用できる様な、デバイスとの接続方法や接続処理などを正しく、解りやすく行える内容を記述してください。<br>
 
-<a href="DevicePluginManual/image4.png" target="_blank">
-<img src="DevicePluginManual/image4.png" border="0"
+<a href="img_DevicePluginManual/image4.png" target="_blank">
+<img src="img_DevicePluginManual/image4.png" border="0"
  width="300" height="533" alt="" /></a><br>
 
 このアプリではDeviceConnectのセキュリティ機構であるLocal OAuth認証を必要とする場面、例えばVibrationでデバイスを振動させたり、Settingsで日時変更をしたりなどのユーザ認証が必要な場面を用意していません。<br>
@@ -100,8 +100,8 @@ ExampleDevicePluginはデバイスと連携させることなく、SystemやServ
 ここでは、ExampleDevicePluginの構成について簡単に説明します。<br>
 
 #### <a name="section4.3.1">4.3.1. ディレクトリ構造<br>
-<a href="DevicePluginManual/image5.png" target="_blank">
-<img src="DevicePluginManual/image5.png" border="0"
+<a href="img_DevicePluginManual/image5.png" target="_blank">
+<img src="img_DevicePluginManual/image5.png" border="0"
  width="500" height="371" alt="" /></a><br>
 
 基本、デバイスプラグインはframeworkとして作成されるため、「Resources」と「Classes」と「Headers」フォルダを作成してください。<br>
@@ -184,7 +184,7 @@ ExampleDevicePluginは、DConnectDevicePluginを継承しており、そのmフ�
         [self addProfile:[ExampleSettingsProfile new]];
         [self addProfile:[ExampleVibrationProfile new]];
         [self addProfile:[ExampleVibrationProfile new]];
-        
+
         [self addProfile:[DConnectServiceInformationProfile new]];
     }
 
@@ -195,15 +195,15 @@ ExampleDevicePluginは、DConnectDevicePluginを継承しており、そのmフ�
 ## <a name="section5">5. デバイスプラグイン開発用プロジェクトの作り方
 デバイスプラグインは、Framework(Cocoa Touch Static Library)として作成します。<br>
 
-<a href="DevicePluginManual/image8.png" target="_blank">
-<img src="DevicePluginManual/image8.png" border="0"
+<a href="img_DevicePluginManual/image8.png" target="_blank">
+<img src="img_DevicePluginManual/image8.png" border="0"
  width="500" height="339" alt="" /></a><br>
 
 開発を行う上で、Workspaceに追加する場合は、プロジェクトの新規作成時のオプションでプロジェクトの追加先Workspaceを選択するか、xcodeprojファイルを以下の様にWorkspaceにドラッグアンドドロップします。<br>
 余談ですが、Xcodeプロジェクトは同時に2つのプロジェクトやワークスペースから変更できないようになっているので、Workspace側で作業する前にWorkspaceに追加されているプロジェクトを別ウィンドウで開いている際は、それら別ウィンドウを全て閉じてください。<br>
 
-<a href="DevicePluginManual/image9.png" target="_blank">
-<img src="DevicePluginManual/image9.png" border="0"
+<a href="img_DevicePluginManual/image9.png" target="_blank">
+<img src="img_DevicePluginManual/image9.png" border="0"
  width="500" height="188" alt="" /></a><br>
 
 ResourcesやClassesといったディレクトリの作成の仕方などは、Frameworkとしての作成の仕方と同じですので、このマニュアルでは解説を割愛します。<br>

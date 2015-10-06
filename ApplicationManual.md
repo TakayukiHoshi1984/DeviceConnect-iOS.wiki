@@ -57,8 +57,8 @@ Device Connect対応UIアプリを作成・開発するための環境を1から
 ### <a name="section5.1">5.1 ワークスペースのチェック<br>
 それではNativeAppTutorialのXcodeプロジェクトに何が含まれているのかチェックしてみてください。
 
-<a href="ApplicationManual/image1.png" target="_blank">
-<img src="ApplicationManual/image1.png" border="0"
+<a href="img_ApplicationManual/image1.png" target="_blank">
+<img src="img_ApplicationManual/image1.png" border="0"
  width="300" height="509" alt="" /></a><br>
 
 まず、プロジェクトナビゲーターのDeviceConnectUIAppTutorialグループの下にはソースコード「AppDelegate」および「ViewController」、Storyboard「Main」が含まれています。<br>
@@ -77,52 +77,52 @@ iOSシミュレーターでUIアプリを起動する際は加速度を取得す
 それでは、iOS実機もしくはiOSシミュレーターでのUIアプリのビルドおよび起動を実際に行ってみましょう。<br>
 XcodeのRunボタンを押してビルドおよび起動を行ってください。順を追って内容を説明します。<br>
 <br>
-1. まず、Local OAuthという認証機構によってDevice Connectのセキュリティが担保されているのですが、「クライアント登録」ボタンを押してLocal OAuthに対してUIアプリを登録します。<br><a href="ApplicationManual/image2.png" target="_blank">
-<img src="ApplicationManual/image2.png" border="0"
+1. まず、Local OAuthという認証機構によってDevice Connectのセキュリティが担保されているのですが、「クライアント登録」ボタンを押してLocal OAuthに対してUIアプリを登録します。<br><a href="img_ApplicationManual/image2.png" target="_blank">
+<img src="img_ApplicationManual/image2.png" border="0"
  width="320" height="480" alt="" /></a><br>
-<a href="ApplicationManual/image3.png" target="_blank">
-<img src="ApplicationManual/image3.png" border="0"
+<a href="img_ApplicationManual/image3.png" target="_blank">
+<img src="img_ApplicationManual/image3.png" border="0"
  width="320" height="480" alt="" /></a><br>
 2. UIアプリの認可と登録が済んだら、次はアクセストークンの取得を行ってください。<br>
 その際、UIアプリが用いようとしているプロファイルをユーザーが認可する為の画面が開くので認可してください。<br>
-<a href="ApplicationManual/image4.png" target="_blank">
-<img src="ApplicationManual/image4.png" border="0"
+<a href="img_ApplicationManual/image4.png" target="_blank">
+<img src="img_ApplicationManual/image4.png" border="0"
  width="320" height="480" alt="" /></a><br>
-<a href="ApplicationManual/image5.png" target="_blank">
-<img src="ApplicationManual/image5.png" border="0"
+<a href="img_ApplicationManual/image5.png" target="_blank">
+<img src="img_ApplicationManual/image5.png" border="0"
  width="320" height="480" alt="" /></a><br>
 3. 「デバイス検索」ボタンを押して共通プロファイルService Discoveryを用いたデバイス検索を行い、UIアプリがインストールされたデバイス（iOS実機やiOSシミュレーターなど）を検出します。<br>
 本UIアプリは通知を行うNotificationと、加速度などの取得を行うDevice Orientationの2プロファイルの認可を求めてきます。<br>
 認可後に取得できるアクセストークンはUIアプリの身元を証明する情報であり、UIアプリからNotificationやDevice Orientationプロファイルへのアクセスを可能にする情報となります。<br>
-<a href="ApplicationManual/image6.png" target="_blank">
-<img src="ApplicationManual/image6.png" border="0"
+<a href="img_ApplicationManual/image6.png" target="_blank">
+<img src="img_ApplicationManual/image6.png" border="0"
  width="320" height="480" alt="" /></a><br>
-<a href="ApplicationManual/image7.png" target="_blank">
-<img src="ApplicationManual/image7.png" border="0"
+<a href="img_ApplicationManual/image7.png" target="_blank">
+<img src="img_ApplicationManual/image7.png" border="0"
  width="320" height="480" alt="" /></a><br>
-<a href="ApplicationManual/image8.png" target="_blank">
-<img src="ApplicationManual/image8.png" border="0"
+<a href="img_ApplicationManual/image8.png" target="_blank">
+<img src="img_ApplicationManual/image8.png" border="0"
  width="320" height="480" alt="" /></a><br>
 4. アクセストークンを添えてiOS HostデバイスプラグインのNotificationプロファイルにアクセスし、通知ダイアログの表示要求を行います。<br>
 この際、iOS Hostデバイスプラグインが用いるプロファイルをユーザーが認可する為の画面が開くので認可してください。<br>
 認可をするとiOS HostデバイスプラグイのNotificationプロファイルへ通知ダイアログの表示要求が届き、実際に通知ダイアログが表示されます。<br>
-<a href="ApplicationManual/image9.png" target="_blank">
-<img src="ApplicationManual/image9.png" border="0"
+<a href="img_ApplicationManual/image9.png" target="_blank">
+<img src="img_ApplicationManual/image9.png" border="0"
  width="320" height="480" alt="" /></a><br>
-<a href="ApplicationManual/image10.png" target="_blank">
-<img src="ApplicationManual/image10.png" border="0"
+<a href="img_ApplicationManual/image10.png" target="_blank">
+<img src="img_ApplicationManual/image10.png" border="0"
  width="320" height="480" alt="" /></a><br>
-<a href="ApplicationManual/image11.png" target="_blank">
-<img src="ApplicationManual/image11.png" border="0"
+<a href="img_ApplicationManual/image11.png" target="_blank">
+<img src="img_ApplicationManual/image11.png" border="0"
  width="320" height="480" alt="" /></a><br>
- <a href="ApplicationManual/image12.png" target="_blank">
-<img src="ApplicationManual/image12.png" border="0"
+ <a href="img_ApplicationManual/image12.png" target="_blank">
+<img src="img_ApplicationManual/image12.png" border="0"
  width="320" height="480" alt="" /></a><br>
 5. 最後に、アクセストークンを添えてiOS HostデバイスプラグインのDevice Orientationプロファイルにアクセスし、加速度センサーやジャイロセンサーからの情報をイベントとして継続的に受け取る要求をします。<br>
 受け取りに成功すると、「acceleration」の箇所にiOSデバイスの加速度がリアルタイムで表示されます。<br>
 
-<a href="ApplicationManual/image13.png" target="_blank">
-<img src="ApplicationManual/image13.png" border="0"
+<a href="img_ApplicationManual/image13.png" target="_blank">
+<img src="img_ApplicationManual/image13.png" border="0"
  width="320" height="480" alt="" /></a><br>
 
 上記の5つのプロセスがこのUIアプリの動作となります。<br>
@@ -178,7 +178,7 @@ DConnectManager *mgr = [DConnectManager sharedManager];
             NSLog(@" - response - errorCode: %d", [response errorCode]);
         }
     }
-    
+
     /* Wait解除 */
     dispatch_semaphore_signal(semaphore);
 }];
@@ -207,17 +207,17 @@ iOSネイティブアプリからリクエストを送信しパラメータを�
                   messageHandler:^(DConnectMessage *message)
 {
     dispatch_async(dispatch_get_main_queue(), ^{
-        
+
         DConnectMessage *orientation = [message messageForKey: DConnectDeviceOrientationProfileParamOrientation];
-        
+
         DConnectMessage *acceleration = [orientation  messageForKey: DConnectDeviceOrientationProfileParamAcceleration];
 
         double x = [acceleration doubleForKey: DConnectDeviceOrientationProfileParamX];
         double y = [acceleration doubleForKey: DConnectDeviceOrientationProfileParamY];
         double z = [acceleration doubleForKey: DConnectDeviceOrientationProfileParamZ];
-        
+
         [deviceOrientationEventInfo setText: [NSString stringWithFormat: @"acceleration: x=%.1lf, y=%.1lf, z=%.1lf", x, y, z]];
-        
+
     });
 }];
 ```
@@ -246,8 +246,8 @@ dConnectDeviceSpheroをアプリ側で使用する場合は、BuildSettingsで�
   * [-lstdc++]<br>
 そして、「Supporting Files」フォルダにある「{{アプリ名}}-Info.plist」ファイルに以下のように「Supported external accessory protocols」に「com.orbotix.robotprotocol」属性を追加しなければいけません。<br>
 
-<a href="ApplicationManual/image14.png" target="_blank">
-<img src="ApplicationManual/image14.png" border="0"
+<a href="img_ApplicationManual/image14.png" target="_blank">
+<img src="img_ApplicationManual/image14.png" border="0"
  width="515" height="40" alt="" /></a><br>
 
 Spheroは、Spheroのライブラリの他にiOSの以下のライブラリを追加する必要があります。<br>
@@ -272,8 +272,8 @@ dConnectDevicePebbleをアプリ側で使用する場合は、BuildSettingsで�
 
 そして、「Supporting Files」フォルダにある「{{アプリ名}}-Info.plist」アイルに以下のように「Supported external accessory protocols」に「com.getpebble.public」属性を追加しなければいけません。<br>
 
-<a href="ApplicationManual/image15.png" target="_blank">
-<img src="ApplicationManual/image15.png" border="0"
+<a href="img_ApplicationManual/image15.png" target="_blank">
+<img src="img_ApplicationManual/image15.png" border="0"
  width="515" height="40" alt="" /></a><br>
 
 Spheroは、Spheroのライブラリの他にiOSに以下のライブラリを追加する必要があります。<br>
