@@ -29,15 +29,15 @@ iOS ThetaプラグインのBuildに必要なパッケージは以下の通りで
 
 ## <a name="section2">2. Xcode側の準備
 iOS DeviceConnectでは複数のXcodeプロジェクトが関わってくるため、それらプロジェクトを一元管理する為の共同作業スペースとしてXcodeのWorkspaceを用意します。
-<a href="Theta/image1.png" target="_blank">
-<img src="Theta/image1.png" border="0"
+<a href="img_Theta/image1.png" target="_blank">
+<img src="img_Theta/image1.png" border="0"
  width="263" height="556" alt="" /></a><br>
-Workspaceの名称と保存場所は特に問いません。<br> 
-<a href="Theta/image2.png" target="_blank">
-<img src="Theta/image2.png" border="0"
+Workspaceの名称と保存場所は特に問いません。<br>
+<a href="img_Theta/image2.png" target="_blank">
+<img src="img_Theta/image2.png" border="0"
  width="234" height="218" alt="" /></a><br>
-<a href="Theta/image3.png" target="_blank">
-<img src="Theta/image3.png" border="0"
+<a href="img_Theta/image3.png" target="_blank">
+<img src="img_Theta/image3.png" border="0"
  width="530" height="294" alt="" /></a><br>
 
 ## <a name="section3">3. プロジェクトのImport
@@ -48,18 +48,18 @@ Workspaceの名称と保存場所は特に問いません。<br>
 まず、Finder上のDConnectSDKのプロジェクトファイル「DConnectSDK.xcodeproj」を、先ほど用意したWorkspaceのプロジェクトナビゲーターにドラッグ＆ドロップしてプロジェクトをImportします。正しくImportされた場合、ナビゲーターにDConnectSDKプロジェクトのファイル一式が表示されます。
 
 
-<a href="Theta/image4.png" target="_blank">
-<img src="Theta/image4.png" border="0"
+<a href="img_Theta/image4.png" target="_blank">
+<img src="img_Theta/image4.png" border="0"
  width="482" height="586" alt="" /></a><br>
- <a href="Theta/image5.png" target="_blank">
-<img src="Theta/image5.png" border="0"
+ <a href="img_Theta/image5.png" target="_blank">
+<img src="img_Theta/image5.png" border="0"
  width="482" height="586" alt="" /></a><br>
 <br>
 
 そしてDConnectSDKと同じ手順でiOS Thetaデバイスプラグインのプロジェクトファイル「dConnectDeviceTheta.xcodeproj」をWorkspaceにImportします。最終的にDConnectSDKとiOS Thetaプラグインのファイル一式がナビゲーターに表示されれば完了です。
 <br>
- <a href="Theta/image6.png" target="_blank">
-<img src="Theta/image6.png" border="0"
+ <a href="img_Theta/image6.png" target="_blank">
+<img src="img_Theta/image6.png" border="0"
  width="253" height="265" alt="" /></a><br>
 <br>
 
@@ -99,13 +99,13 @@ Thetaプロジェクトにlibディレクトリにコピーし、このディレ
 
 そして作業しているXcodeのWorkspace内でのbuildターゲットの切り替え方法は、Xcodeのウィンドウの左上、RunやStopボタンの右にあるのが現在選択されているターゲットであり、そのターゲットをクリックする事で表示されるWorkspace内のbuildターゲット一覧から対象のbuildターゲットを選択する事でbuildターゲットの切り替えを行う事ができます。
 <br>
- <a href="Theta/image7.png" target="_blank">
-<img src="Theta/image7.png" border="0"
+ <a href="img_Theta/image7.png" target="_blank">
+<img src="img_Theta/image7.png" border="0"
  width="326" height="80" alt="" /></a><br>
 <br>
 <br>
- <a href="Theta/image8.png" target="_blank">
-<img src="Theta/image8.png" border="0"
+ <a href="img_Theta/image8.png" target="_blank">
+<img src="img_Theta/image8.png" border="0"
  width="468" height="344" alt="" /></a><br>
 <br>
 
@@ -117,17 +117,17 @@ Thetaプロジェクトにlibディレクトリにコピーし、このディレ
 <br>
 <br>
 
-<a href="Theta/image9.png" target="_blank">
-<img src="Theta/image9.png" border="0"
+<a href="img_Theta/image9.png" target="_blank">
+<img src="img_Theta/image9.png" border="0"
  width="151" height="184" alt="" /></a><br>
-<a href="Theta/image10.png" target="_blank">
-<img src="Theta/image10.png" border="0"
+<a href="img_Theta/image10.png" target="_blank">
+<img src="img_Theta/image10.png" border="0"
  width="203" height="184" alt="" /></a><br>
 
 buildターゲットDConnectSDK_frameworkを選択したらBuild Phaseタブを選択し、表示されたbuildの各フェーズの内、スクリプトを走らせるフェーズを表示します。そのスクリプトの内、CONFIGURATIONbuild環境変数を”Debug”なり”Release”なりに設定する事でDebug・Releasebuildを切り替える事ができます（何も設定されていない場合はDebugbuildになります）。<br>
 
-<a href="Theta/image11.png" target="_blank">
-<img src="Theta/image11.png" border="0"
+<a href="img_Theta/image11.png" target="_blank">
+<img src="img_Theta/image11.png" border="0"
  width="474" height="273" alt="" /></a><br>
 
 ## <a name="section5">5. buildされたパッケージの確認
@@ -152,4 +152,3 @@ iOS Thetaプラグイン
 - （Debug時）build/Debug-resources/dConnectDeviceTheta_resources.bundle
 
 アプリを開発する際は、上記フレームワークとリンクさせ、バンドルをコピーさせるようにアプリのbuildターゲットで設定します。
-
