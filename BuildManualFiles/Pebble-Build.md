@@ -25,15 +25,15 @@ iOS DeviceConnectでは複数のXcodeプロジェクトが関わってくるの�
 
 <br>
 
-<a href="Pebble/image1.png" target="_blank">
-<img src="Pebble/image1.png" border="0"
+<a href="img_Pebble/image1.png" target="_blank">
+<img src="img_Pebble/image1.png" border="0"
  width="263" height="556" alt="" /></a><br>
-Workspaceの名称と保存場所は特に問いません。<br> 
-<a href="Pebble/image2.png" target="_blank">
-<img src="Pebble/image2.png" border="0"
+Workspaceの名称と保存場所は特に問いません。<br>
+<a href="img_Pebble/image2.png" target="_blank">
+<img src="img_Pebble/image2.png" border="0"
  width="234" height="218" alt="" /></a><br>
-<a href="Pebble/image3.png" target="_blank">
-<img src="Pebble/image3.png" border="0"
+<a href="img_Pebble/image3.png" target="_blank">
+<img src="img_Pebble/image3.png" border="0"
  width="530" height="294" alt="" /></a><br>
 
 
@@ -41,18 +41,18 @@ Workspaceの名称と保存場所は特に問いません。<br>
 「iOS PebbleのBuildに必要なパッケージ」で挙げた物のbuildを行う為にまずWorkspaceに「必要なパッケージ」のXcodeプロジェクトをImportする必要があります。<br>
 <br>
 まず、Finder上のdConnectSDKのプロジェクトファイル「DConnectSDK.xcodeproj」を、先ほど用意したWorkspaceのプロジェクトナビゲーターにドラッグ＆ドロップしてプロジェクトをImportする。正しくImportされた場合、ナビゲーターにdConnectSDKプロジェクトのファイル一式が表示されます。<br>
-<a href="Pebble/image4.png" target="_blank">
-<img src="Pebble/image4.png" border="0"
+<a href="img_Pebble/image4.png" target="_blank">
+<img src="img_Pebble/image4.png" border="0"
  width="482" height="586" alt="" /></a><br>
- <a href="Pebble/image5.png" target="_blank">
-<img src="Pebble/image5.png" border="0"
+ <a href="img_Pebble/image5.png" target="_blank">
+<img src="img_Pebble/image5.png" border="0"
  width="482" height="586" alt="" /></a><br>
 <br>
 
 そしてdConnectSDKと同じ手順でiOS Pebbleデバイスプラグインのプロジェクトファイル「dConnectDevicePebble.xcodeproj」をWorkspaceにImportします。最終的にdConnectSDKとiOS Pebbleデバイスプラグインのファイル一式がナビゲーターに表示されれば完了です。
 <br>
- <a href="Pebble/image6.png" target="_blank">
-<img src="Pebble/image6.png" border="0"
+ <a href="img_Pebble/image6.png" target="_blank">
+<img src="img_Pebble/image6.png" border="0"
  width="265" height="376" alt="" /></a><br>
 <br>
 
@@ -69,13 +69,13 @@ Workspaceの名称と保存場所は特に問いません。<br>
 そして作業しているXcodeのWorkspace内でのbuildターゲットの切り替え方法は、Xcodeのウィンドウの左上、RunやStopボタンの右にあるのが現在選択されているターゲットであり、そのターゲットをクリックする事で表示されるWorkspace内のbuildターゲット一覧から対象のbuildターゲットを選択する事でbuildターゲットの切り替えを行う事ができます。
 
 <br>
- <a href="Pebble/image7.png" target="_blank">
-<img src="Pebble/image7.png" border="0"
+ <a href="img_Pebble/image7.png" target="_blank">
+<img src="img_Pebble/image7.png" border="0"
  width="326" height="80" alt="" /></a><br>
 <br>
 <br>
- <a href="Pebble/image8.png" target="_blank">
-<img src="Pebble/image8.png" border="0"
+ <a href="img_Pebble/image8.png" target="_blank">
+<img src="img_Pebble/image8.png" border="0"
  width="468" height="344" alt="" /></a><br>
 <br>
 
@@ -86,17 +86,17 @@ Workspaceの名称と保存場所は特に問いません。<br>
 更にbuildターゲットの各種build情報を表示させますが、buildターゲットの一覧が非表示の際はその一覧を表示させた上で、フレームワーク（.framework拡張子ファイル）のbuildターゲットであるDConnectSDK_frameworkを選択し各種build設定を表示します。<br>
 <br>
 
-<a href="Pebble/image9.png" target="_blank">
-<img src="Pebble/image9.png" border="0"
+<a href="img_Pebble/image9.png" target="_blank">
+<img src="img_Pebble/image9.png" border="0"
  width="151" height="184" alt="" /></a><br>
-<a href="Pebble/image10.png" target="_blank">
-<img src="Pebble/image10.png" border="0"
+<a href="img_Pebble/image10.png" target="_blank">
+<img src="img_Pebble/image10.png" border="0"
  width="203" height="184" alt="" /></a><br>
 
 buildターゲットDConnectSDK_frameworkを選択したらBuild Phaseタブを選択し、表示されたbuildの各フェーズの内、スクリプトを走らせるフェーズを表示する。そのスクリプトの内、CONFIGURATIONBuild環境変数を”Debug”なり”Release”なりに設定する事でDebug・ReleaseBuildを切り替える事ができます（何も設定されていない場合はDebugBuildになります）。<br>
 
-<a href="Pebble/image11.png" target="_blank">
-<img src="Pebble/image11.png" border="0"
+<a href="img_Pebble/image11.png" target="_blank">
+<img src="img_Pebble/image11.png" border="0"
  width="480" height="273" alt="" /></a><br>
 
 
@@ -138,35 +138,34 @@ iOS PebbleSDK
 AppleStore からダウンロードした Pebble アプリにて、開発用の設定を行う必要がある。Pebble にプログラムをインストールする前に、Pebble アプリで必要な設定を行います。
 PebbleAppは、ターミナル上でbuildします。
 <br>
-<a href="Pebble/image12.png" target="_blank">
-<img src="Pebble/image12.png" border="0"
+<a href="img_Pebble/image12.png" target="_blank">
+<img src="img_Pebble/image12.png" border="0"
  width="320" height="563" alt="" /></a><br>
  iOSの画面にあるPebbleをタップ
 <br>
-<a href="Pebble/image13.png" target="_blank">
-<img src="Pebble/image13.png" border="0"
+<a href="img_Pebble/image13.png" target="_blank">
+<img src="img_Pebble/image13.png" border="0"
  width="320" height="563" alt="" /></a><br>
  DeveloperModeを有効化
 <br>
-<a href="Pebble/image14.png" target="_blank">
-<img src="Pebble/image14.png" border="0"
+<a href="img_Pebble/image14.png" target="_blank">
+<img src="img_Pebble/image14.png" border="0"
  width="320" height="563" alt="" /></a><br>
  MY PEBBLEをタップ
 <br>
-<a href="Pebble/image15.png" target="_blank">
-<img src="Pebble/image15.png" border="0"
+<a href="img_Pebble/image15.png" target="_blank">
+<img src="img_Pebble/image15.png" border="0"
  width="320" height="563" alt="" /></a><br>
 DEVELOPERをタップ
 <br>
-<a href="Pebble/image16.png" target="_blank">
-<img src="Pebble/image16.png" border="0"
+<a href="img_Pebble/image16.png" target="_blank">
+<img src="img_Pebble/image16.png" border="0"
  width="320" height="563" alt="" /></a><br>
 Enabledを有効化
 
  PebbleAppのbuildについては、[こちら](https://github.com/DeviceConnect/DeviceConnect-Common/wiki/1.1.Pebble)を参照してください。
- 
+
 
 ##  <a name="section7">7. 通信プログラム作成時の注意点
 ###  <a name="section7_1">7.1 通信プログラム作成上の注意 (iOS側)
 sendAppMessagesLaunch にて Pebble 側のアプリケーションを立ち上げた直後1秒程度は安定した通信ができません。
-
