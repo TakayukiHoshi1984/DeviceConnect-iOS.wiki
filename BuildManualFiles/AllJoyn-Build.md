@@ -29,14 +29,14 @@ iOS AllJoynプラグインのBuildに必要なパッケージは以下の通り�
 
 ## <a name="section2">2. Xcode側の準備
 iOS DeviceConnectでは複数のXcodeプロジェクトが関わってくるため、それらプロジェクトを一元管理する為の共同作業スペースとしてXcodeのWorkspaceを用意します。
-<a href="AllJoyn/image1.png" target="_blank">
+<a href="img_AllJoyn/image1.png" target="_blank">
 <img src="img_A"AllJoyn/image1.png" border="0"
  width="263" height="556" alt="" /></a><br>
 Workspaceの名称と保存場所は特に問いません。<br>
-<a href="AllJoyn/image2.png" target="_blank">
+<a href="img_AllJoyn/image2.png" target="_blank">
 <img src="img_AllJoyn/image2.png" border="0"
  width="234" height="218" alt="" /></a><br>
-<a href="AllJoyn/image3.png" target="_blank">
+<a href="img_AllJoyn/image3.png" target="_blank">
 <img src="img_AllJoyn/image3.png" border="0"
  width="530" height="294" alt="" /></a><br>
 
@@ -48,10 +48,10 @@ Workspaceの名称と保存場所は特に問いません。<br>
 まず、Finder上のDConnectSDKのプロジェクトファイル「DConnectSDK.xcodeproj」を、先ほど用意したWorkspaceのプロジェクトナビゲーターにドラッグ＆ドロップしてプロジェクトをImportします。正しくImportされた場合、ナビゲーターにDConnectSDKプロジェクトのファイル一式が表示されます。
 
 
-<a href="AllJoyn/image4.png" target="_blank">
+<a href="img_AllJoyn/image4.png" target="_blank">
 <img src="img_AllJoyn/image4.png" border="0"
  width="482" height="586" alt="" /></a><br>
- <a href="AllJoyn/image5.png" target="_blank">
+ <a href="img_AllJoyn/image5.png" target="_blank">
 <img src="img_AllJoyn/image5.png" border="0"
  width="482" height="586" alt="" /></a><br>
 <br>
@@ -59,7 +59,7 @@ Workspaceの名称と保存場所は特に問いません。<br>
 そしてDConnectSDKと同じ手順で他のプロジェクトファイル（.xcodeproj拡張子）をWorkspaceにImportします。最終的に、必要となる全てのプロジェクトのファイル一式がナビゲーターに表示されれば完了です。
 
 <br>
- <a href="AllJoyn/image6.png" target="_blank">
+ <a href="img_AllJoyn/image6.png" target="_blank">
 <img src="img_AllJoyn/image6.png" border="0"
  width="253" alt="" /></a><br>
 <br>
@@ -77,12 +77,12 @@ Workspaceの名称と保存場所は特に問いません。<br>
 
 そして作業しているXcodeのWorkspace内でのBuildターゲットの切り替え方法は、Xcodeのウィンドウの左上、RunやStopボタンの右にあるのが現在選択されているターゲットであり、そのターゲットをクリックする事で表示されるWorkspace内のBuildターゲット一覧から対象のBuildターゲットを選択する事でBuildターゲットの切り替えを行う事ができます。
 <br>
- <a href="AllJoyn/image7.png" target="_blank">
+ <a href="img_AllJoyn/image7.png" target="_blank">
 <img src="img_AllJoyn/image7.png" border="0"
  width="326" height="80" alt="" /></a><br>
 <br>
 <br>
- <a href="AllJoyn/image8.png" target="_blank">
+ <a href="img_AllJoyn/image8.png" target="_blank">
 <img src="img_AllJoyn/image8.png" border="0"
  width="468" alt="" /></a><br>
 <br>
@@ -95,16 +95,16 @@ Workspaceの名称と保存場所は特に問いません。<br>
 <br>
 <br>
 
-<a href="AllJoyn/image9.png" target="_blank">
+<a href="img_AllJoyn/image9.png" target="_blank">
 <img src="img_AllJoyn/image9.png" border="0"
  width="151" height="184" alt="" /></a><br>
-<a href="AllJoyn/image10.png" target="_blank">
+<a href="img_AllJoyn/image10.png" target="_blank">
 <img src="img_AllJoyn/image10.png" border="0"
  width="203" height="184" alt="" /></a><br>
 
 BuildターゲットDConnectSDK_frameworkを選択したらBuild Phaseタブを選択し、表示されたBuildの各フェーズの内、スクリプトを走らせるフェーズを表示します。そのスクリプトの内、CONFIGURATION Build環境変数を”Debug”なり”Release”なりに設定する事でDebug・Release Buildを切り替える事ができます（何も設定されていない場合はDebug Buildになります）。<br>
 
-<a href="AllJoyn/image11.png" target="_blank">
+<a href="img_AllJoyn/image11.png" target="_blank">
 <img src="img_AllJoyn/image11.png" border="0"
  width="600" alt="" /></a><br>
 
