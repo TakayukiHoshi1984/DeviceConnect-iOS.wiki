@@ -17,34 +17,34 @@ iOS IRKitプラグインのBuildに必要なパッケージは以下の通りに
 
 ## <a name="section2">2. Xcode側の準備
 iOS DeviceConnectでは複数のXcodeプロジェクトが関わってくるので、それらプロジェクトを一元管理する為の共同作業スペースとしてXcodeのWorkspaceを用意します。<br>
-<a href="IRKit/image1.png" target="_blank">
-<img src="IRKit/image1.png" border="0"
+<a href="img_IRKit/image1.png" target="_blank">
+<img src="img_IRKit/image1.png" border="0"
  width="263" height="556" alt="" /></a><br>
-Workspaceの名称と保存場所は特に問いません。<br> 
-<a href="IRKit/image2.png" target="_blank">
-<img src="IRKit/image2.png" border="0"
+Workspaceの名称と保存場所は特に問いません。<br>
+<a href="img_IRKit/image2.png" target="_blank">
+<img src="img_IRKit/image2.png" border="0"
  width="234" height="218" alt="" /></a><br>
-<a href="IRKit/image3.png" target="_blank">
-<img src="IRKit/image3.png" border="0"
+<a href="img_IRKit/image3.png" target="_blank">
+<img src="img_IRKit/image3.png" border="0"
  width="530" height="294" alt="" /></a><br>
 
 ## <a name="section3">3. プロジェクトのImport
 「iOS IRKitのBuildに必要なパッケージ」で挙げた物のbuildを行う為にまず、Workspaceに「必要なパッケージ」のXcodeプロジェクトをImportする必要があります。<br>
 <br>
 まず、Finder上のdConnectSDKのプロジェクトファイル「dConnectSDK.xcodeproj」を、先ほど用意したWorkspaceのプロジェクトナビゲーターにドラッグ＆ドロップしてプロジェクトをImportすること。正しくImportされた場合、ナビゲーターにdConnectSDKプロジェクトのファイル一式が表示されます。<br>
-<a href="IRKit/image4.png" target="_blank">
-<img src="IRKit/image4.png" border="0"
+<a href="img_IRKit/image4.png" target="_blank">
+<img src="img_IRKit/image4.png" border="0"
  width="482" height="586" alt="" /></a><br>
- <a href="IRKit/image5.png" target="_blank">
-<img src="IRKit/image5.png" border="0"
+ <a href="img_IRKit/image5.png" target="_blank">
+<img src="img_IRKit/image5.png" border="0"
  width="482" height="586" alt="" /></a><br>
 <br>
 
 そしてdConnectSDKと同じ手順でiOS IRKitデバイスプラグインのプロジェクトファイル「dConnectDeviceIRKit.xcodeproj」をWorkspaceにImportする。最終的にdConnectSDKとiOS IRKitデバイスプラグインのファイル一式がナビゲーターに表示されれば完了です。
 <br>
 <br>
- <a href="IRKit/image6.png" target="_blank">
-<img src="IRKit/image6.png" border="0"
+ <a href="img_IRKit/image6.png" target="_blank">
+<img src="img_IRKit/image6.png" border="0"
  width="259" height="376" alt="" /></a><br>
 <br>
 
@@ -60,13 +60,13 @@ Workspaceの名称と保存場所は特に問いません。<br>
 
 そして作業しているXcodeのWorkspace内でのbuildターゲットの切り替え方法だが、Xcodeのウィンドウの左上、RunやStopボタンの右にあるのが現在選択されているターゲットであり、そのターゲットをクリックする事で表示されるWorkspace内のbuildターゲット一覧から対象のbuildターゲットを選択する事でbuildターゲットの切り替えを行う事ができます。
 br>
- <a href="IRKit/image7.png" target="_blank">
-<img src="IRKit/image7.png" border="0"
+ <a href="img_IRKit/image7.png" target="_blank">
+<img src="img_IRKit/image7.png" border="0"
  width="326" height="80" alt="" /></a><br>
 <br>
 <br>
- <a href="IRKit/image8.png" target="_blank">
-<img src="IRKit/image8.png" border="0"
+ <a href="img_IRKit/image8.png" target="_blank">
+<img src="img_IRKit/image8.png" border="0"
  width="468" height="344" alt="" /></a><br>
 <br>
 
@@ -76,17 +76,17 @@ br>
 このDebugやReleaseのbuild設定を切り替える方法だが、DConnectSDKを例に挙げれば、DConnectSDKのプロジェクトファイルを選択し各種プロジェクト情報を表示させます。<br>
 更にbuildターゲットの各種build情報を表示させるが、buildターゲットの一覧が非表示の際はその一覧を表示させた上で、フレームワーク（.framework拡張子ファイル）のbuildターゲットであるDConnectSDK_frameworkを選択し各種build設定を表示してください。
 
-<a href="IRKit/image9.png" target="_blank">
-<img src="IRKit/image9.png" border="0"
+<a href="img_IRKit/image9.png" target="_blank">
+<img src="img_IRKit/image9.png" border="0"
  width="151" height="184" alt="" /></a><br>
-<a href="IRKit/image10.png" target="_blank">
-<img src="IRKit/image10.png" border="0"
+<a href="img_IRKit/image10.png" target="_blank">
+<img src="img_IRKit/image10.png" border="0"
  width="203" height="184" alt="" /></a><br>
 
 buildターゲットDConnectSDK_frameworkを選択したらBuild Phaseタブを選択し、表示されたbuildの各フェーズの内、スクリプトを走らせるフェーズを表示します。そのスクリプトの内、CONFIGURATIONbuild環境変数を”Debug”なり”Release”なりに設定する事でDebug・Releasebuildを切り替える事ができます（何も設定されていない場合はDebugbuildになります）。<br>
 
-<a href="IRKit/image11.png" target="_blank">
-<img src="IRKit/image11.png" border="0"
+<a href="img_IRKit/image11.png" target="_blank">
+<img src="img_IRKit/image11.png" border="0"
  width="474" height="273" alt="" /></a><br>
 
 ## <a name="section5">5. Buildされたパッケージの確認
@@ -118,8 +118,6 @@ IRKitでは、API Keyを取得しなければなりません。<br>
 [http://getirkit.com/#IRKit-Internet-POST-1-apps](http://getirkit.com/#IRKit-Internet-POST-1-apps)
 
 プロジェクトのResourcesのdConnectDeviceIRKit-Info.plistの以下の部分を書き換える必要があります。
-<a href="IRKit/image12.png" target="_blank">
-<img src="IRKit/image12.png" border="0"
+<a href="img_IRKit/image12.png" target="_blank">
+<img src="img_IRKit/image12.png" border="0"
  width="754" height="107" alt="" /></a><br>
-
-
