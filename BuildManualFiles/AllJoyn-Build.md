@@ -30,7 +30,7 @@ iOS AllJoynプラグインのBuildに必要なパッケージは以下の通り�
 ## <a name="section2">2. Xcode側の準備
 iOS DeviceConnectでは複数のXcodeプロジェクトが関わってくるため、それらプロジェクトを一元管理する為の共同作業スペースとしてXcodeのWorkspaceを用意します。
 <a href="img_AllJoyn/image1.png" target="_blank">
-<img src="img_A"AllJoyn/image1.png" border="0"
+<img src="img_AllJoyn/image1.png" border="0"
  width="263" height="556" alt="" /></a><br>
 Workspaceの名称と保存場所は特に問いません。<br>
 <a href="img_AllJoyn/image2.png" target="_blank">
