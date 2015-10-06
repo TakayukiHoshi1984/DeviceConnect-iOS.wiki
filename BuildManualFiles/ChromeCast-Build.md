@@ -17,15 +17,15 @@ iOS ChromeCastプラグインのBuildに必要なパッケージは以下の通�
 ## <a name="section2">2. Xcode側の準備
 iOS DeviceConnectでは複数のXcodeプロジェクトが関わってくるので、それらプロジェクトを一元管理する為の共同作業スペースとしてXcodeのWorkspaceを用意します。<br>
 
-<a href="ChromeCast/image1.png" target="_blank">
-<img src="ChromeCast/image1.png" border="0"
+<a href="img_ChromeCast/image1.png" target="_blank">
+<img src="img_ChromeCast/image1.png" border="0"
  width="263" height="556" alt="" /></a><br>
-Workspaceの名称と保存場所は特に問いません。<br> 
-<a href="ChromeCast/image2.png" target="_blank">
-<img src="ChromeCast/image2.png" border="0"
+Workspaceの名称と保存場所は特に問いません。<br>
+<a href="img_ChromeCast/image2.png" target="_blank">
+<img src="img_ChromeCast/image2.png" border="0"
  width="234" height="218" alt="" /></a><br>
-<a href="ChromeCast/image3.png" target="_blank">
-<img src="ChromeCast/image3.png" border="0"
+<a href="img_ChromeCast/image3.png" target="_blank">
+<img src="img_ChromeCast/image3.png" border="0"
  width="530" height="294" alt="" /></a><br>
 
 
@@ -33,18 +33,18 @@ Workspaceの名称と保存場所は特に問いません。<br>
 「iOS ChromeCastのBuildに必要なパッケージ」で挙げた物のbuildを行う為にまずWorkspaceに「必要なパッケージ」のXcodeプロジェクトをImportする必要があります。<br>
 <br>
 まず、Finder上のdConnectSDKのプロジェクトファイル「DConnectSDK.xcodeproj」を、先ほど用意したWorkspaceのプロジェクトナビゲーターにドラッグ＆ドロップしてプロジェクトをImportしてください。正しくImportされた場合、ナビゲーターにdConnectSDKプロジェクトのファイル一式が表示されます。<br>
-<a href="ChromeCast/image4.png" target="_blank">
-<img src="ChromeCast/image4.png" border="0"
+<a href="img_ChromeCast/image4.png" target="_blank">
+<img src="img_ChromeCast/image4.png" border="0"
  width="482" height="586" alt="" /></a><br>
- <a href="ChromeCast/image5.png" target="_blank">
-<img src="ChromeCast/image5.png" border="0"
+ <a href="img_ChromeCast/image5.png" target="_blank">
+<img src="img_ChromeCast/image5.png" border="0"
  width="482" height="586" alt="" /></a><br>
 <br>
 
 そしてdConnectSDKと同じ手順でiOS ChromeCastデバイスプラグインのプロジェクトファイル「dConnectDeviceChromecast.xcodeproj」をWorkspaceにImportすること。最終的にdConnectSDKとiOS ChromeCastデバイスプラグインのファイル一式がナビゲーターに表示されれば完了です。<br>
 <br>
- <a href="ChromeCast/image6.png" target="_blank">
-<img src="ChromeCast/image6.png" border="0"
+ <a href="img_ChromeCast/image6.png" target="_blank">
+<img src="img_ChromeCast/image6.png" border="0"
  width="259" height="376" alt="" /></a><br>
 <br>
 
@@ -60,16 +60,16 @@ Workspaceの名称と保存場所は特に問いません。<br>
 そして作業しているXcodeのWorkspace内でのbuildターゲットの切り替え方法であるが、Xcodeのウィンドウの左上、RunやStopボタンの右にあるのが現在選択されているターゲットであり、そのターゲットをクリックする事で表示されるWorkspace内のbuildターゲット一覧から対象のbuildターゲットを選択する事でbuildターゲットの切り替えを行う事ができます。
 
 <br>
- <a href="ChromeCast/image7.png" target="_blank">
-<img src="ChromeCast/image7.png" border="0"
+ <a href="img_ChromeCast/image7.png" target="_blank">
+<img src="img_ChromeCast/image7.png" border="0"
  width="326" height="80" alt="" /></a><br>
 <br>
 
 
 あとは先ほど示したbuildターゲットのbuild順序でbuildを行う。buildを行うにはRunボタンを押すか、ショートカット⌘+Bを使う等して実行する事ができる。
 <br>
- <a href="ChromeCast/image8.png" target="_blank">
-<img src="ChromeCast/image8.png" border="0"
+ <a href="img_ChromeCast/image8.png" target="_blank">
+<img src="img_ChromeCast/image8.png" border="0"
  width="468" height="344" alt="" /></a><br>
 <br>
 また、各プロジェクトにはDebugとReleaseというbuild設定があります。Debugbuild設定は開発段階のデバッグに適したパッケージのbuildを行い、Releasebuild設定はデバッグ情報を除いて処理速度や成果物のデータサイズが快適化される形式でのパッケージのbuildを行います。
@@ -78,20 +78,20 @@ Workspaceの名称と保存場所は特に問いません。<br>
 <br>
 <br>
 
-<a href="ChromeCast/image9.png" target="_blank">
-<img src="ChromeCast/image9.png" border="0"
+<a href="img_ChromeCast/image9.png" target="_blank">
+<img src="img_ChromeCast/image9.png" border="0"
  width="151" height="184" alt="" /></a><br>
-<a href="ChromeCast/image10.png" target="_blank">
-<img src="ChromeCast/image10.png" border="0"
+<a href="img_ChromeCast/image10.png" target="_blank">
+<img src="img_ChromeCast/image10.png" border="0"
  width="203" height="184" alt="" /></a><br>
- 
+
 buildターゲットDConnectSDK_frameworkを選択したらBuild Phaseタブを選択し、表示されたbuildの各フェーズの内、スクリプトを走らせるフェーズを表示します。そのスクリプトの内、CONFIGURATIONbuild環境変数を”Debug”なり”Release”なりに設定する事でDebug・Releasebuildを切り替える事ができます（何も設定されていない場合はDebugbuildになります）。
 <br>
 
-<a href="ChromeCast/image11.png" target="_blank">
-<img src="ChromeCast/image11.png" border="0"
+<a href="img_ChromeCast/image11.png" target="_blank">
+<img src="img_ChromeCast/image11.png" border="0"
  width="474" height="273" alt="" /></a><br>
- 
+
 ## <a name="section5">5. Buildされたパッケージの確認
 DConnectSDKとiOS ChromeCastデバイスプラグインのプロジェクトが入ったディレクトリの下に、必要に応じて以下のような名称のディレクトリが生成されます。
 
@@ -117,4 +117,3 @@ iOS ChromeCastデバイスプラグイン<br>
 
 
 アプリを開発する際は、上記フレームワークとリンクさせ、バンドルをコピーさせるようにアプリのbuildターゲットで設定します。
-
