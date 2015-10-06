@@ -1,5 +1,5 @@
 Device Connect を用いたアプリの開発方法とデバイスプラグインの開発方法のマニュアルを記載しています。
 ## 目次
 
-* [[1.1.ApplicationManual]]
-* [[1.2.DevicePluginManual]]
+* [[ApplicationManual]]
+* [[DevicePluginManual]]
