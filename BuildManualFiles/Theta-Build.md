@@ -72,13 +72,13 @@ Workspaceの名称と保存場所は特に問いません。<br>
 
 ダウンロード後、PC上の任意の場所に解凍してください。以下、解凍したフォルダのパスを{THETA SDK}とします。
 
-現在の最新版 (v0.3.0) では、下記のフォルダにSDKのJARファイルが配置されています。
+現在の最新版 (v0.3.0) では、下記のフォルダにSDKのソースファイルが配置されています。
 
 ```
 {THETA SDK}/RICOH_THETA_SDK_for_iOS.0.3.0/lib
 ```
 
-Thetaプロジェクトにlibディレクトリにコピーし、このディレクトリをXcode上でdConnectDeviceThetaのプロジェクトにインポートします。
+Thetaプロジェクトにlibディレクトリをコピーし、このディレクトリのソースコードをXcode上でdConnectDeviceThetaのプロジェクトにインポートします。
 
 ```
 {レポジトリフォルダ}/dConnectDevicePlugin/dConnectDeviceTheta/dConnectDeviceTheta/Classes/lib
