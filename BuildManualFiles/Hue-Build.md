@@ -18,33 +18,33 @@ iOS hueプラグインのBuildに必要なパッケージは以下の通りに�
 ## <a name="section2">2. Xcode側の準備
 iOS DeviceConnectでは複数のXcodeプロジェクトが関わってくるので、それらプロジェクトを一元管理する為の共同作業スペースとしてXcodeのWorkspaceを用意します。
 
-<a href="Hue/image1.png" target="_blank">
-<img src="Hue/image1.png" border="0"
+<a href="img_Hue/image1.png" target="_blank">
+<img src="img_Hue/image1.png" border="0"
  width="263" height="556" alt="" /></a><br>
-Workspaceの名称と保存場所は特に問いません。<br> 
-<a href="Hue/image2.png" target="_blank">
-<img src="Hue/image2.png" border="0"
+Workspaceの名称と保存場所は特に問いません。<br>
+<a href="img_Hue/image2.png" target="_blank">
+<img src="img_Hue/image2.png" border="0"
  width="234" height="218" alt="" /></a><br>
-<a href="Hue/image3.png" target="_blank">
-<img src="Hue/image3.png" border="0"
+<a href="img_Hue/image3.png" target="_blank">
+<img src="img_Hue/image3.png" border="0"
  width="530" height="294" alt="" /></a><br>
- 
+
 ## <a name="section3">3. プロジェクトのImport
 「iOS hueのBuildに必要なパッケージ」で挙げた物のbuildを行う為にまずWorkspaceに「必要なパッケージ」のXcodeプロジェクトをImportする必要があります。
 
 まず、Finder上のdConnectSDKのプロジェクトファイル「DConnectSDK.xcodeproj」を、先ほど用意したWorkspaceのプロジェクトナビゲーターにドラッグ＆ドロップしてプロジェクトをImportする。正しくImportされた場合、ナビゲーターにdConnectSDKプロジェクトのファイル一式が表示されます。<br>
-<a href="Hue/image4.png" target="_blank">
-<img src="Hue/image4.png" border="0"
+<a href="img_Hue/image4.png" target="_blank">
+<img src="img_Hue/image4.png" border="0"
  width="482" height="586" alt="" /></a><br>
- <a href="Hue/image5.png" target="_blank">
-<img src="Hue/image5.png" border="0"
+ <a href="img_Hue/image5.png" target="_blank">
+<img src="img_Hue/image5.png" border="0"
  width="482" height="586" alt="" /></a><br>
 <br>
 
 そしてdConnectSDKと同じ手順でiOS hueデバイスプラグインのプロジェクトファイル「dConnectDeviceHue.xcodeproj」とDCMDevicePluginSDKのプロジェクトファイル「DCMDevicePluginSDK.xcodeproj」をWorkspaceにImportする。最終的にdConnectSDKとiOS hueデバイスプラグインのファイル一式がナビゲーターに表示されれば完了である。<br>
 <br>
- <a href="Hue/image6.png" target="_blank">
-<img src="Hue/image6.png" border="0"
+ <a href="img_Hue/image6.png" target="_blank">
+<img src="img_Hue/image6.png" border="0"
  width="259" height="376" alt="" /></a><br>
 <br>
 
@@ -60,13 +60,13 @@ Workspaceの名称と保存場所は特に問いません。<br>
 
 そして作業しているXcodeのWorkspace内でのbuildターゲットの切り替え方法だが、Xcodeのウィンドウの左上、RunやStopボタンの右にあるのが現在選択されているターゲットであり、そのターゲットをクリックする事で表示されるWorkspace内のbuildターゲット一覧から対象のbuildターゲットを選択する事でbuildターゲットの切り替えを行う事ができます。
 <br>
- <a href="Hue/image7.png" target="_blank">
-<img src="Hue/image7.png" border="0"
+ <a href="img_Hue/image7.png" target="_blank">
+<img src="img_Hue/image7.png" border="0"
  width="326" height="80" alt="" /></a><br>
 <br>
 <br>
- <a href="Hue/image8.png" target="_blank">
-<img src="Hue/image8.png" border="0"
+ <a href="img_Hue/image8.png" target="_blank">
+<img src="img_Hue/image8.png" border="0"
  width="468" height="344" alt="" /></a><br>
 <br>
 
@@ -78,17 +78,17 @@ Workspaceの名称と保存場所は特に問いません。<br>
  <br>
 <br>
 
-<a href="Hue/image9.png" target="_blank">
-<img src="Hue/image9.png" border="0"
+<a href="img_Hue/image9.png" target="_blank">
+<img src="img_Hue/image9.png" border="0"
  width="151" height="184" alt="" /></a><br>
-<a href="Hue/image10.png" target="_blank">
-<img src="Hue/image10.png" border="0"
+<a href="img_Hue/image10.png" target="_blank">
+<img src="img_Hue/image10.png" border="0"
  width="203" height="184" alt="" /></a><br>
 
 buildターゲットDConnectSDK_frameworkを選択したらBuild Phaseタブを選択し、表示されたbuildの各フェーズの内、スクリプトを走らせるフェーズを表示します。そのスクリプトの内、CONFIGURATIONbuild環境変数を”Debug”なり”Release”なりに設定する事でDebug・Releasebuildを切り替える事ができます（何も設定されていない場合はDebugbuildになります）。<br>
 
-<a href="Hue/image11.png" target="_blank">
-<img src="Hue/image11.png" border="0"
+<a href="img_Hue/image11.png" target="_blank">
+<img src="img_Hue/image11.png" border="0"
  width="474" height="273" alt="" /></a><br>
 
 ## <a name="section5">5. buildされたパッケージの確認
