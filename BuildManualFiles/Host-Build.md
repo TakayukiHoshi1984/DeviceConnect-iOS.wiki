@@ -17,15 +17,15 @@ iOS HostプラグインのBuildに必要なパッケージは以下の通りに�
 ## <a name="section2">2. Xcode側の準備
 iOS DeviceConnectでは複数のXcodeプロジェクトが関わってくるので、それらプロジェクトを一元管理する為の共同作業スペースとしてXcodeのWorkspaceを用意します。<br>
 
-<a href="Host/image1.png" target="_blank">
-<img src="Host/image1.png" border="0"
+<a href="img_Host/image1.png" target="_blank">
+<img src="img_Host/image1.png" border="0"
  width="263" height="556" alt="" /></a><br>
 Workspaceの名称と保存場所は特に問いません。<br> 
-<a href="Host/image2.png" target="_blank">
-<img src="Host/image2.png" border="0"
+<a href="img_Host/image2.png" target="_blank">
+<img src="img_Host/image2.png" border="0"
  width="234" height="218" alt="" /></a><br>
-<a href="Host/image3.png" target="_blank">
-<img src="Host/image3.png" border="0"
+<a href="img_Host/image3.png" target="_blank">
+<img src="img_Host/image3.png" border="0"
  width="530" height="294" alt="" /></a><br>
 
 
@@ -33,18 +33,18 @@ Workspaceの名称と保存場所は特に問いません。<br>
 「iOS HostのBuildに必要なパッケージ」で挙げた物のbuildを行う為にまずWorkspaceに「必要なパッケージ」のXcodeプロジェクトをImportする必要があります。<br>
 <br>
 まず、Finder上のdConnectSDKのプロジェクトファイル「DConnectSDK.xcodeproj」を、先ほど用意したWorkspaceのプロジェクトナビゲーターにドラッグ＆ドロップしてプロジェクトをImportする正しくImportされた場合、ナビゲーターにdConnectSDKプロジェクトのファイル一式が表示されます。<br>
-<a href="Host/image4.png" target="_blank">
-<img src="Host/image4.png" border="0"
+<a href="img_Host/image4.png" target="_blank">
+<img src="img_Host/image4.png" border="0"
  width="482" height="586" alt="" /></a><br>
- <a href="Host/image5.png" target="_blank">
-<img src="Host/image5.png" border="0"
+ <a href="img_Host/image5.png" target="_blank">
+<img src="img_Host/image5.png" border="0"
  width="482" height="586" alt="" /></a><br>
 <br>
 
 そしてdConnectSDKと同じ手順でiOS Hostデバイスプラグインのプロジェクトファイル「dConnectDeviceHost.xcodeproj」をWorkspaceにImportする最終的にdConnectSDKとiOS Hostデバイスプラグインのファイル一式がナビゲーターに表示されれば完了です。<br>
 <br>
- <a href="Host/image6.png" target="_blank">
-<img src="Host/image6.png" border="0"
+ <a href="img_Host/image6.png" target="_blank">
+<img src="img_Host/image6.png" border="0"
  width="259" height="376" alt="" /></a><br>
 <br>
 
@@ -59,13 +59,13 @@ Workspaceの名称と保存場所は特に問いません。<br>
 
 そして作業しているXcodeのWorkspace内でのbuildターゲットの切り替え方法だが、Xcodeのウィンドウの左上、RunやStopボタンの右にあるのが現在選択されているターゲットであり、そのターゲットをクリックする事で表示されるWorkspace内のbuildターゲット一覧から対象のbuildターゲットを選択する事でbuildターゲットの切り替えを行う事ができます。
 <br>
- <a href="Host/image7.png" target="_blank">
-<img src="Host/image7.png" border="0"
+ <a href="img_Host/image7.png" target="_blank">
+<img src="img_Host/image7.png" border="0"
  width="326" height="80" alt="" /></a><br>
 <br>
 <br>
- <a href="Host/image8.png" target="_blank">
-<img src="Host/image8.png" border="0"
+ <a href="img_Host/image8.png" target="_blank">
+<img src="img_Host/image8.png" border="0"
  width="468" height="344" alt="" /></a><br>
 <br>
 
@@ -76,19 +76,19 @@ Workspaceの名称と保存場所は特に問いません。<br>
 更にbuildターゲットの各種build情報を表示させるが、buildターゲットの一覧が非表示の際はその一覧を表示させた上で、フレームワーク（.framework拡張子ファイル）のbuildターゲットであるDConnectSDK_frameworkを選択し各種build設定を表示します。<br>
 <br>
 
-<a href="Host/image9.png" target="_blank">
-<img src="Host/image9.png" border="0"
+<a href="img_Host/image9.png" target="_blank">
+<img src="img_Host/image9.png" border="0"
  width="151" height="184" alt="" /></a><br>
-<a href="Host/image10.png" target="_blank">
-<img src="Host/image10.png" border="0"
+<a href="img_Host/image10.png" target="_blank">
+<img src="img_Host/image10.png" border="0"
  width="203" height="184" alt="" /></a><br>
 
 buildターゲットDConnectSDK_frameworkを選択したらBuild Phaseタブを選択し、表示されたbuildの各フェーズの内、スクリプトを走らせるフェーズを表示します。そのスクリプトの内、CONFIGURATIONbuild環境変数を”Debug”なり”Release”なりに設定する事でDebug・Releasebuildを切り替える事ができます（何も設定されていない場合はDebugbuildになります）。<br>
 
-<a href="Host/image11.png" target="_blank">
-<img src="Host/image11.png" border="0"
+<a href="img_Host/image11.png" target="_blank">
+<img src="img_Host/image11.png" border="0"
  width="474" height="273" alt="" /></a><br>
- 
+
 ## <a name="section5">5. Buildされたパッケージの確認
 DConnectSDKとiOS Hostデバイスプラグインのプロジェクトが入ったディレクトリの下に、必要に応じて以下のような名称のディレクトリが生成されます。
 
@@ -115,4 +115,3 @@ iOS Hostデバイスプラグイン
 	- build/Debug-resources/dConnectDeviceHost_resources.bundle
 
 アプリを開発する際は、上記フレームワークとリンクさせ、バンドルをコピーさせるようにアプリのbuildターゲットで設定してください。
-
