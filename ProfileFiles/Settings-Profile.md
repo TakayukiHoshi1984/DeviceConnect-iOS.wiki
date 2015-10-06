@@ -84,12 +84,11 @@
 |サービスID|serviceId|NSString*|-|取得対象デバイス|
 |API名|api|NSString*|-|gotapi|
 |プロファイル名|profile|NSString*|-|settings|
-|インターフェース名|interface|NSString*|-|sound|
-|取得対象属性|attribute|NSString*|-|volume|
+|取得対象属性|attribute|NSString*|-|date|
 
 ### レスポンス
 |論理名|物理名|データ型|省略|設定値|
-|:--|:--|:--|:--|:--|	
+|:--|:--|:--|:--|:--|
 |処理結果|result|int|-|0:正常応答<br>0以外:異常応答|
 |属性値|date|NSString*|-|RFC 3339 例: "2014-01-01T00:00:00+0900"|
 
@@ -109,8 +108,7 @@
 |サービスID|serviceId|NSString*|-|取得対象デバイス|
 |API名|api|NSString*|-|gotapi|
 |プロファイル名|profile|NSString*|-|settings|
-|インターフェース名|interface|NSString*|-|sound|
-|取得対象属性|attribute|NSString*|-|volume|
+|取得対象属性|attribute|NSString*|-|date|
 |日時|date|NSString*|-|RFC 3339 例: "2014-01-01T00:00:00+0900"|
 
 ### レスポンス
@@ -133,8 +131,8 @@
 |サービスID|serviceId|NSString*|-|取得対象デバイス|
 |API名|api|NSString*|-|gotapi|
 |プロファイル名|profile|NSString*|-|settings|
-|インターフェース名|interface|NSString*|-|sound|
-|取得対象属性|attribute|NSString*|-|volume|
+|インターフェース名|interface|NSString*|-|display|
+|取得対象属性|attribute|NSString*|-|light|
 
 ### レスポンス
 |論理名|物理名|データ型|省略|設定値|
@@ -159,8 +157,8 @@
 |サービスID|serviceId|NSString*|-|取得対象デバイス|
 |API名|api|NSString*|-|gotapi|
 |プロファイル名|profile|NSString*|-|settings|
-|インターフェース名|interface|NSString*|-|sound|
-|取得対象属性|attribute|NSString*|-|volume|
+|インターフェース名|interface|NSString*|-|display|
+|取得対象属性|attribute|NSString*|-|light|
 |属性値|level|double|-|ライト明度を割合で示す 範囲 (0.0 <= level <= 1.0)|
 
 ### レスポンス
@@ -183,8 +181,8 @@
 |サービスID|serviceId|NSString*|-|取得対象デバイス|
 |API名|api|NSString*|-|gotapi|
 |プロファイル名|profile|NSString*|-|settings|
-|インターフェース名|interface|NSString*|-|sound|
-|取得対象属性|attribute|NSString*|-|volume|
+|インターフェース名|interface|NSString*|-|display|
+|取得対象属性|attribute|NSString*|-|sleep|
 
 ### レスポンス
 |論理名|物理名|データ型|省略|設定値|
@@ -208,12 +206,11 @@
 |サービスID|serviceId|NSString*|-|取得対象デバイス|
 |API名|api|NSString*|-|gotapi|
 |プロファイル名|profile|NSString*|-|settings|
-|インターフェース名|interface|NSString*|-|sound|
-|取得対象属性|attribute|NSString*|-|volume|
+|インターフェース名|interface|NSString*|-|display|
+|取得対象属性|attribute|NSString*|-|sleep|
 |設定値|time|int|-|消灯するまでの時間 (ミリ秒)|
 
 ### レスポンス
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
 |処理結果|result|int|-|0:正常応答<br>0以外:異常応答|
-
