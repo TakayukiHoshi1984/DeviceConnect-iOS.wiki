@@ -359,8 +359,7 @@ VideoChatの接続を行う。
     <td colspan="2" text-align="center">oncall</td>
     <td>NSArray*</td>
     <td>-</td>
-    <td>通話を開始したデバイスの情報の配列。<br>
-    グループチャット開始時は通話相手のデバイスが複数になるので配列になっている。</td>
+    <td>通話を開始したデバイスの情報の配列。</td>
   </tr>
   <tr>
     <td>属性値</td>
