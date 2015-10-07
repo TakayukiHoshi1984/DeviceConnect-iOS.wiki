@@ -51,3 +51,4 @@
         * 33 [[Touch|Touch-Profile]]
         * 34 [[TV|TV-Profile]]
         * 35 [[Vibration|Vibration-Profile]]
+        * 35 [[VideoChat|VideoChat-Profile]]
