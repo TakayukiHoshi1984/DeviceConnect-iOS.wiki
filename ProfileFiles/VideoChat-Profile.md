@@ -162,8 +162,7 @@ VideoChatの接続を行う。
 |API名|api|NSString*|-|gotapi|
 |プロファイル名|profile|NSString*|-|videochat|
 |アトリビュート名|attribute|NSString*|-|call|
-|接続先アドレスID|addressId|NSString*|○|接続先のアドレス。<br>addressIdとgroupIdの両方を省略した場合はエラーになる。|
-|接続先グループID|groupId|NSString*|○|接続先のグループ。<br>addressIdとgroupIdの両方を省略した場合はエラーになる。|
+|接続先アドレスID|addressId|NSString*|-|接続先のアドレス|
 |映像リソースURI|video|NSString*|○|<ul><li>true: デバイス標準のカメラから取得できる映像を利用する。</li><li>false: 映像リソースを利用しない。</li><li>URI: 指定されたURIにある映像リソースを利用する。</li></ul>省略された場合は、trueと同じ扱い。|
 |音声リソースURI|audio|NSString*|○|<ul><li>true: デバイス標準のマイクから取得できる映像を利用する。</li><li>false: 音声リソースを利用しない。</li><li>URI: 指定されたURIにある音声リソースを利用する。</li></ul>省略された場合は、trueと同じ扱い。|
 |コンフィグ|config|NSString*|○|必要に応じてAPIキー等を格納する文字列|
@@ -193,8 +192,7 @@ VideoChatの接続を行う。
 |API名|api|NSString*|-|gotapi|
 |プロファイル名|profile|NSString*|-|videochat|
 |アトリビュート名|attribute|NSString*|-|call|
-|接続先のアドレスID|addressId|NSString*|○|接続先のアドレス。<br>addressIdとgroupIdの両方を省略した場合はエラーになる。|
-|接続先のグループID|groupId|NSString*|○|接続先のグループ。<br>addressIdとgroupIdの両方を省略した場合はエラーになる。|
+|接続先のアドレスID|addressId|NSString*|-|接続先のアドレス|
 |コンフィグ|config|NSString*|○|必要に応じてAPIキー等を格納する文字列|
 
 
@@ -288,15 +286,8 @@ VideoChatの接続を行う。
     <td>属性値</td>
     <td>addressId</td>
     <td>NSString*</td>
-    <td>○</td>
+    <td>-</td>
     <td>発信元デバイスのアドレス。</td>
-  </tr>
-  <tr>
-    <td>属性値</td>
-    <td>groupId</td>
-    <td>NSString*</td>
-    <td>○</td>
-    <td>発信元デバイスが参加しようとしているグループ。</td>
   </tr>
 </table>
 
@@ -383,7 +374,7 @@ VideoChatの接続を行う。
     <td>属性値</td>
     <td>addressId</td>
     <td>NSString*</td>
-    <td>○</td>
+    <td>-</td>
     <td>発信元デバイスのアドレス。</td>
   </tr>
   <tr>
@@ -477,15 +468,8 @@ VideoChatの接続を行う。
     <td rowspan=4></td>
     <td>addressId</td>
     <td>NSString*</td>
-    <td>○</td>
+    <td>-</td>
     <td>切断されたデバイスのアドレス。</td>
-  </tr>
-  <tr>
-    <td>属性値</td>
-    <td>groupId</td>
-    <td>NSString*</td>
-    <td>○</td>
-    <td>切断されたデバイスが参加していたグループ。</td>
   </tr>
 </table>
 
