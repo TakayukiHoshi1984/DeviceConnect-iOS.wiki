@@ -68,7 +68,7 @@ Device Connect ManagerのバージョンやサポートするAPI一覧、イン�
   </tr>
   <tr>
     <td>属性値</td>
-    <td rowspan="3"></td>
+    <td rowspan="4"></td>
     <td>id</td>
     <td>NSString*</td>
     <td>-</td>
