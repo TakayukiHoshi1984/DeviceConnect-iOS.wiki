@@ -69,21 +69,28 @@ Device Connect ManagerのバージョンやサポートするAPI一覧、イン�
   <tr>
     <td>属性値</td>
     <td rowspan="3"></td>
-    <td >id</td>
+    <td>id</td>
     <td>NSString*</td>
     <td>-</td>
     <td>デバイスプラグインを識別するID。</td>
   </tr>
   <tr>
     <td>属性値</td>
-    <td >name</td>
+    <td>name</td>
     <td>NSString*</td>
     <td>-</td>
     <td>デバイスプラグイン名</td>
   </tr>
   <tr>
     <td>属性値</td>
-    <td >supports</td>
+    <td>version</td>
+    <td>NSString*</td>
+    <td>-</td>
+    <td>デバイスプラグインのバージョン名</td>
+  </tr>
+  <tr>
+    <td>属性値</td>
+    <td>supports</td>
     <td>DConnectArray*</td>
     <td>-</td>
     <td>デバイスプラグインのサポートするプロファイル名の配列。</td>
