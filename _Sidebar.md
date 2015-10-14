@@ -38,7 +38,7 @@
         * 20 [[MediaPlayer|MediaPlayer-Profile]]
         * 21 [[MediaStreamRecording|MediaStreamRecording-Profile]]
         * 22 [[Notification|Notification-Profile]]
-        * 23 [[Omnidirectional Image|OmnidirectionalImage-Profile]]
+        * 23 [[OmnidirectionalImage|OmnidirectionalImage-Profile]]
         * 24 [[Phone|Phone-Profile]]
         * 25 [[PowerMeter|PowerMeter-Profile]]
         * 26 [[Proximity|Proximity-Profile]]
