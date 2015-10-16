@@ -67,6 +67,7 @@ Workspaceの名称と保存場所は特に問いません。<br>
 ### <a name="section3.2">3.2. 外部SDKのImport
 
 下記のページにて、所定の手順に従い、iOS用のSDKをダウンロードしてください。
+※開発当時は0.2.1バージョンを使用しています。
 
 <a href="https://developers.theta360.com/ja/docs/sdk/download.html">https://developers.theta360.com/ja/docs/sdk/download.html</a>
 
