@@ -13,7 +13,7 @@
     * 9 [[Theta|Theta-Build]]
     * 10 [[AllJoyn|AllJoyn-Build]]
 1. [[Device Connect iOS Message API Specification]]
-    * 1 [[Team Definition]]
+    * 1 [[Term Definition]]
     * 2 [[Specification]]
     * 3 [[Profiles]]
         * 1 [[AirConditioner|Airconditioner-Profile]]
