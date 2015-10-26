@@ -18,17 +18,47 @@ iOS AllJoynプラグインのBuildに必要なパッケージは以下の通り�
 |:--|:--|
 |DConnectSDK|dConnectSDKライブラリやリソース。|
 |dConnectDeviceAllJoyn|iOS AllJoynデバイスプラグイン。|
-|DCMDevicePluginSDK|共通化された拡張プロファイルを持つライブラリ。|
+
 
 ### <a name="section1.2"> 1.2. 外部SDK</a><br>
 |項目|説明|
 |:--|:--|
 |AllJoyn Core SDK for iOS|iOS端末からAllJoyn機器にアクセスするためのAPIを提供するSDK。|
 
+AllJoyn 15.04の場合<br>
+1）<a href="https://allseenalliance.org/framework/download">AllJoyn公式ダウンロードページ</a>より、iOS AllJoyn SDKをダウンロードする。<br>
+<a href="img_AllJoyn/image12.png" target="_blank">
+<img src="img_AllJoyn/image12.png" border="0"
+ width="632" height="137" alt="" /></a><br><br>
+ 
+2)ダウンロードした/build/darwinディレクトリを/dConnectDevicePlugin/dConnectDeviceAllJoyn/deps/AllJoyn直下にコピーする。<br>
+<a href="img_AllJoyn/image13.png" target="_blank">
+<img src="img_AllJoyn/image13.png" border="0"
+ width="1005" height="440" alt="" /></a><br>
+<br>
+3)CocoaPodsコマンドをインストールする。<br><br>
+4)OpenSSLのaファイルをビルドするために、ターミナルにて以下のディレクトリに移動する。<br>
+
+```
+cd {DeviceConnect-iOSが配置されているディレクトリ}/dConnectDevicePlugin/dConnectDeviceAllJoyn/deps/CocoaPods
+```
+
+pod installを実行する。
+
+```
+pod install
+```
+
+以下のディレクトリにlibcrypto.aとlibssl.aが生成されれば成功。
+<a href="img_AllJoyn/image14.png" target="_blank">
+<img src="img_AllJoyn/image14.png" border="0"
+ width="1027" height="386" alt="" /></a><br>
+<br>
+
 
 
 ## <a name="section2">2. Xcode側の準備
-iOS DeviceConnectでは複数のXcodeプロジェクトが関わってくるため、それらプロジェクトを一元管理する為の共同作業スペースとしてXcodeのWorkspaceを用意します。
+iOS DeviceConnectでは複数のXcodeプロジェクトが関わってくるため、それらプロジェクトを一元管理する為の共同作業スペースとしてXcodeのWorkspaceを用意します。<br>
 <a href="img_AllJoyn/image1.png" target="_blank">
 <img src="img_AllJoyn/image1.png" border="0"
  width="263" height="556" alt="" /></a><br>
