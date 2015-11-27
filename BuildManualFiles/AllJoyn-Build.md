@@ -34,7 +34,7 @@ AllJoyn 15.04の場合<br>
 2)ダウンロードした/build/darwinディレクトリを/dConnectDevicePlugin/dConnectDeviceAllJoyn/deps/AllJoyn直下にコピーする。<br>
 <a href="img_AllJoyn/image13.png" target="_blank">
 <img src="img_AllJoyn/image13.png" border="0"
- width="1005" height="440" alt="" /></a><br>
+ width="1005" height="330" alt="" /></a><br>
 <br>
 3)CocoaPodsコマンドをインストールする。<br><br>
 4)OpenSSLのaファイルをビルドするために、ターミナルにて以下のディレクトリに移動する。<br>
@@ -52,7 +52,7 @@ pod install
 以下のディレクトリにlibcrypto.aとlibssl.aが生成されれば成功。
 <a href="img_AllJoyn/image14.png" target="_blank">
 <img src="img_AllJoyn/image14.png" border="0"
- width="1027" height="386" alt="" /></a><br>
+ width="1027" height="275" alt="" /></a><br>
 <br>
 
 
