@@ -5,3 +5,4 @@ Device Connectのプロファイルの説明を記載しています。
 1. [[Term Definition]]
 1. [[Specification]]
 1. [[Profiles]]
+1. [[Reserved Word]]
