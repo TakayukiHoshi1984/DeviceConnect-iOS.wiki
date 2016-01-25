@@ -67,33 +67,40 @@ http://www.w3.org/TR/2013/CR-proximity-20131001/
     <td>近接センサーデータ</td>
   </tr>
   <tr>
-    <td>属性値</td>
-    <td rowspan=4></td>
-    <td >value</td>
+    <td>近接距離</td>
+    <td rowspan=5></td>
+    <td>value</td>
     <td>double</td>
-    <td>-</td>
+    <td>○</td>
     <td>cm単位の距離。</td>
   </tr>
   <tr>
-    <td>属性値</td>
-    <td >min</td>
+    <td>近接距離最小値</td>
+    <td>min</td>
     <td>double</td>
-    <td>-</td>
+    <td>○</td>
     <td>cm単位の距離。</td>
   </tr>
   <tr>
-    <td>属性値</td>
-    <td >max</td>
+    <td>近接距離最大値</td>
+    <td>max</td>
     <td>double</td>
-    <td>-</td>
+    <td>○</td>
     <td>cm単位の距離。</td>
   </tr>
   <tr>
-    <td>属性値</td>
-    <td >threshold</td>
+    <td>閾値</td>
+    <td>threshold</td>
     <td>double</td>
-    <td>-</td>
+    <td>○</td>
     <td>cm単位の距離の閾値。</td>
+  </tr>
+  <tr>
+    <td>距離識別子</td>
+    <td>range</td>
+    <td>NSString</td>
+    <td>○</td>
+    <td>距離に応じた文字列。IMMEDIATE,NEAR,FAR,UNKNOWN</td>
   </tr>
 </table>
 
@@ -152,9 +159,9 @@ http://www.w3.org/TR/2013/CR-proximity-20131001/
     <td>近接センサーデータ</td>
   </tr>
   <tr>
-    <td>属性値</td>
+    <td>近接の有無</td>
     <td></td>
-    <td >near</td>
+    <td>near</td>
     <td>BOOL</td>
     <td>-</td>
     <td>ユーザがデバイスに近接しているかどうか。<br>true: 近接している<br>false: 近接していない</td>
