@@ -5,6 +5,7 @@
 * [3. プロジェクトのImport](#section3)
 * [4. 必要なパッケージのBuild](#section4)
 * [5. Buildされたパッケージの確認](#section5)
+* [6. Application IDの取得](#section6)
 
 ## <a name="section1">1. Buildに必要なパッケージ
 iOS ChromeCastプラグインのBuildに必要なパッケージは以下の通りになります。
@@ -117,3 +118,17 @@ iOS ChromeCastデバイスプラグイン<br>
 
 
 アプリを開発する際は、上記フレームワークとリンクさせ、バンドルをコピーさせるようにアプリのbuildターゲットで設定します。
+
+
+## <a name="section6">6. Application IDの取得</a>
+
+[ChromeCast Developerサイト](https://developers.google.com/cast/)にて、ChromeCastの開発者登録を行い、ApplicationIDをdConnectDeviceChromeCastのDPCastManager.mに記述する。
+
+```
+#import "DPChromecastManager.h"
+#import <GoogleCast/GoogleCast.h>
+#import "GCIPUtil.h"
+#import "HTTPServer.h"
+
+static NSString *const kReceiverAppID = @"[YOUR APPLICATION ID]";
+```
