@@ -36,14 +36,14 @@ Workspaceの名称と保存場所は特に問いません。<br>
 <img src="img_dConnectBrowserForIOS9/image4.png" border="0"
  width="457" height="429" alt="" /></a><br>
 
-dConnectBrowserForIOS9は、デバイスプラグインのFrameworkとbundleを各デバイスプラグインのbinというディレクトリに格納されているframeworkファイルとbundleファイルを参照してください。そのため、各デバイスプラグインに更新があった場合は、buildディレクトリに生成されるframeworkやbundleをbinフォルダにコピーしなければ更新があったファイルが参照されないため、注意してください。
+dConnectBrowserForIOS9は、デバイスプラグインのFrameworkとbundleを各デバイスプラグインのbinというディレクトリに格納されているframeworkファイルとbundleファイルを参照してください。そのため、各デバイスプラグインに更新があった場合は、buildディレクトリに生成されるframeworkやbundleをbinフォルダにコピーしなければ更新があったファイルが参照されないため、注意してください。<br>
  <a href="img_dConnectBrowserForIOS9/image5.png" target="_blank">
 <img src="img_dConnectBrowserForIOS9/image5.png" border="0"
  width="443" height="209" alt="" /></a><br>
 <br>
 
 
-そして、dConnectBrowserForIOS9.xcodeprojファイルをworkspaceにドラッグアンドドロップしてください。基本的には、dConnectBrowserForIOS9のプロジェクトファイルのみでも動作するが、DConnectSDKや各デバイスプラグインを一緒に編集したいといった場合は、以下のような手順でインポートを行ってください。
+そして、dConnectBrowserForIOS9.xcodeprojファイルをworkspaceにドラッグアンドドロップしてください。基本的には、dConnectBrowserForIOS9のプロジェクトファイルのみでも動作するが、DConnectSDKや各デバイスプラグインを一緒に編集したいといった場合は、以下のような手順でインポートを行ってください。<br>
 <a href="img_dConnectBrowserForIOS9/image6.png" target="_blank">
 <img src="img_dConnectBrowserForIOS9/image6.png" border="0"
  width="482" height="586" alt="" /></a><br>
@@ -79,7 +79,7 @@ dConnectBrowserForIOS9では、App Groupsを使用しますので、Provisioning
 
 <a href="img_dConnectBrowserForIOS9/image11.png" target="_blank">
 <img src="img_dConnectBrowserForIOS9/image11.png" border="0"
- width="160" height="20" alt="" /></a><br>
+ width="321" height="41" alt="" /></a><br>
 <a href="img_dConnectBrowserForIOS9/image9.png" target="_blank">
 <img src="img_dConnectBrowserForIOS9/image9.png" border="0"
  width="475" height="150" alt="" /></a><br>
@@ -88,7 +88,6 @@ dConnectBrowserForIOS9では、App Groupsを使用しますので、Provisioning
  width="490" height="229" alt="" /></a><br>
 <a href="img_dConnectBrowserForIOS9/image12.png" target="_blank">
 <img src="img_dConnectBrowserForIOS9/image12.png" border="0"
- width="160" height="20" alt="" /></a><br>
-<a href="img_dConnectBrowserForIOS9/image9.png" target="_blank">
+ width="321" height="41" alt="" /></a><br>
 
 また、各プロジェクトにはDebugとReleaseというbuild設定があります。Debugbuild設定は開発段階のデバッグに適したパッケージのbuildを行い、Releasebuild設定はデバッグ情報を除いて処理速度や成果物のデータサイズが快適化される形式でのパッケージのbuildを行い、エラーが発生しなければiOSの実機上でdConnectBrowserForIOS9のアプリが実行されます。
