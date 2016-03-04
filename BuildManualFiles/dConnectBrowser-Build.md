@@ -16,7 +16,7 @@ iOS DConnectBrowserプラグインのBuildに必要なパッケージは以下�
 **※必要なデバイスプラグインのライブラリなどについては、各デバイスプラグインのBuildマニュアルを参照したください。**
 
 ## <a name="section2">2. Xcode側の準備
-iOS DeviceConnectでは複数のXcodeプロジェクトが関わってくるので、それらプロジェクトを一元管理する為の共同作業スペースとしてXcodeのWorkspaceを用意します。
+iOS DeviceConnectでは複数のXcodeプロジェクトが関わってくるので、それらプロジェクトを一元管理する為の共同作業スペースとしてXcodeのWorkspaceを用意します。<br>
 <a href="img_dConnectBrowser/image1.png" target="_blank">
 <img src="img_dConnectBrowser/image1.png" border="0"
  width="263" height="556" alt="" /></a><br>
@@ -29,20 +29,20 @@ Workspaceの名称と保存場所は特に問いません。<br>
  width="530" height="294" alt="" /></a><br>
 
 ## <a name="section3">3. プロジェクトのImport
-「iOS DConnectBrowserのBuildに必要なパッケージ」で挙げた物のbuildを行う為にまずWorkspaceに「必要なパッケージ」のXcodeプロジェクトをImportする必要があります。基本的に、ただ実行するだけであれば、以下のようなディレクトリ構造でdConnectBrowser.xcodeprojファイルをWorkspace上にドラッグアンドドロップするだけで構いません。その場合、ディレクトリ構造が納品物のままの状態であることに注意してください。つまり、以下のようなディレクトリ構造になっている必要があります。その理由として、dConnectBrowserから、各デバイスプラグインのframwork&bundleまで相対的なパス指定が行われているためです。
+「iOS DConnectBrowserのBuildに必要なパッケージ」で挙げた物のbuildを行う為にまずWorkspaceに「必要なパッケージ」のXcodeプロジェクトをImportする必要があります。基本的に、ただ実行するだけであれば、以下のようなディレクトリ構造でdConnectBrowser.xcodeprojファイルをWorkspace上にドラッグアンドドロップするだけで構いません。その場合、ディレクトリ構造が納品物のままの状態であることに注意してください。<br>つまり、以下のようなディレクトリ構造になっている必要があります。その理由として、dConnectBrowserから、各デバイスプラグインのframwork&bundleまで相対的なパス指定が行われているためです。
 <br>
 <a href="img_dConnectBrowser/image4.png" target="_blank">
 <img src="img_dConnectBrowser/image4.png" border="0"
  width="457" height="429" alt="" /></a><br>
 
-dConnectBrowserは、デバイスプラグインのFrameworkとbundleを各デバイスプラグインのbinというディレクトリに格納されているframeworkファイルとbundleファイルを参照してください。そのため、各デバイスプラグインに更新があった場合は、buildディレクトリに生成されるframeworkやbundleをbinフォルダにコピーしなければ更新があったファイルが参照されないため、注意してください。
+dConnectBrowserは、デバイスプラグインのFrameworkとbundleを各デバイスプラグインのbinというディレクトリに格納されているframeworkファイルとbundleファイルを参照してください。そのため、各デバイスプラグインに更新があった場合は、buildディレクトリに生成されるframeworkやbundleをbinフォルダにコピーしなければ更新があったファイルが参照されないため、注意してください。<br>
  <a href="img_dConnectBrowser/image5.png" target="_blank">
 <img src="img_dConnectBrowser/image5.png" border="0"
  width="443" height="209" alt="" /></a><br>
 <br>
 
 
-そして、dConnectBrowser.xcodeprojファイルをworkspaceにドラッグアンドドロップしてください。基本的には、dConnectBrowserのプロジェクトファイルのみでも動作するが、DConnectSDKや各デバイスプラグインを一緒に編集したいといった場合は、以下のような手順でインポートを行ってください。
+そして、dConnectBrowser.xcodeprojファイルをworkspaceにドラッグアンドドロップしてください。基本的には、dConnectBrowserのプロジェクトファイルのみでも動作するが、DConnectSDKや各デバイスプラグインを一緒に編集したいといった場合は、以下のような手順でインポートを行ってください。<br>
 <a href="img_dConnectBrowser/image6.png" target="_blank">
 <img src="img_dConnectBrowser/image6.png" border="0"
  width="482" height="586" alt="" /></a><br>
