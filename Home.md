@@ -54,4 +54,8 @@
         * 35 [[TV|TV-Profile]]
         * 36 [[Vibration|Vibration-Profile]]
         * 37 [[VideoChat|VideoChat-Profile]]
+        * 39 [[ECG|ECG-Profile]]
+        * 40 [[StressEstimation|StressEstimation-Profile]]
+        * 41 [[PoseEstimation|PoseEstimation-Profile]]
+        * 42 [[WalkState|WalkState-Profile]]
 * [[Reserved Word]]

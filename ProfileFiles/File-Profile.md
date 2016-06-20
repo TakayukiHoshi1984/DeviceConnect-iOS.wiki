@@ -35,7 +35,7 @@ http://dev.w3.org/2009/dap/file-system/file-dir-sys.html
 |プロファイル名|profile|NSString*|-|file|
 |取得対象属性|attribute|NSString*|-|send|
 |ファイル名|fileName|NSString*|-|ファイル名|
-|ファイルタイプ|type|number|-|作成するファイルのタイプを指定する。1:ディレクトリが指定された場合は、mediaの省略が可能|
+|ファイルタイプ|type|int|-|作成するファイルのタイプを指定する。1:ディレクトリが指定された場合は、mediaの省略が可能|
 |URI|uri|NSString*|-|ContentProviderのURI。このURIに送信するデータを格納する。|
 
 ### レスポンス
