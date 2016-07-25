@@ -13,6 +13,7 @@
     * 9 [[Sphero|Sphero-Build]]
     * 10 [[Theta|Theta-Build]]
     * 11 [[AllJoyn|AllJoyn-Build]]
+    * 12 [[Hitoe|Hitoe-Build]]
 1. [[Device Connect iOS Message API Specification]]
     * 1 [[Term Definition]]
     * 2 [[Specification]]

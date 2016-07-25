@@ -13,3 +13,4 @@
 * [[Sphero|Sphero-Build]]
 * [[Theta|Theta-Build]]
 * [[AllJoyn|AllJoyn-Build]]
+* [[Hitoe|Hitoe-Build]]
