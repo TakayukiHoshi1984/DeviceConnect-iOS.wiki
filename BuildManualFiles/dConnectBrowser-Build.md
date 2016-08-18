@@ -29,7 +29,7 @@ Workspaceの名称と保存場所は特に問いません。<br>
  width="530" height="294" alt="" /></a><br>
 
 ## <a name="section3">3. プロジェクトのImport
-「iOS DConnectBrowserのBuildに必要なパッケージ」で挙げた物のbuildを行う為にまずWorkspaceに「必要なパッケージ」のXcodeプロジェクトをImportする必要があります。基本的に、ただ実行するだけであれば、以下のようなディレクトリ構造でdConnectBrowser.xcodeprojファイルをWorkspace上にドラッグアンドドロップするだけで構いません。その場合、ディレクトリ構造が納品物のままの状態であることに注意してください。<br>つまり、以下のようなディレクトリ構造になっている必要があります。その理由として、dConnectBrowserから、各デバイスプラグインのframwork&bundleまで相対的なパス指定が行われているためです。
+「iOS DConnectBrowserのBuildに必要なパッケージ」で挙げた物のbuildを行う為にまずWorkspaceに「必要なパッケージ」のXcodeプロジェクトをImportする必要があります。基本的に、ただ実行するだけであれば、以下のようなディレクトリ構造でdConnectBrowser.xcodeprojファイルをWorkspace上にドラッグアンドドロップするだけで構いません。その場合、ディレクトリ構造がGitHubからCloneしたときのままの状態であることに注意してください。<br>つまり、以下のようなディレクトリ構造になっている必要があります。その理由として、dConnectBrowserから、各デバイスプラグインのframwork&bundleまで相対的なパス指定が行われているためです。
 <br>
 <a href="img_dConnectBrowser/image4.png" target="_blank">
 <img src="img_dConnectBrowser/image4.png" border="0"
