@@ -4,7 +4,12 @@
 * [1. Buildに必要なパッケージ](#section1)
 * [2. Xcode側の準備](#section2)
 * [3. プロジェクトのImport](#section3)
-* [4. 必要なパッケージのBuild](#section4)
+* [4. 外部ライブラリのImport](#section4)
+* [5. 独自のAppGroupIdを使用する場合](#section5)
+	* [5.1 dConnectBrowserForIOS9](#section5_1)
+	* [5.2 BookmarkShare](#section5_2)
+	* [5.3 BookmarkDBFramework](#section5_3)
+* [6. 必要なパッケージのBuild](#section5)
 
 ## <a name="section1">1. Buildに必要なパッケージ
 iOS dConnectBrowserForIOS9のBuildに必要なパッケージは以下の通りになります。
@@ -60,7 +65,53 @@ dConnectBrowserForIOS9は、デバイスプラグインのFrameworkとbundleを�
  width="259" height="152" alt="" /></a><br>
 <br>
 
-## <a name="section4">4. 必要なパッケージのbuild
+## <a name="section4">4. 外部ライブラリのImport
+
+下記のページにて、所定の手順に従い、ライブラリをダウンロードしてください。
+
+<a href="https://github.com/zootreeves/Objective-C-HMTL-Parser">https://github.com/zootreeves/Objective-C-HMTL-Parser</a>
+
+dConnectBrowserForIOS9プロジェクトの以下の場所にObjective-C-HMTL-Parser内のソースコードをコピーします。
+
+```
+{レポジトリフォルダ}dConnectSDK/dConnectBrowserForIOS9/dConnectBrowserForIOS9/libs/Objective-C-HMTL-Parser/
+```
+
+以上により、外部SDKへの依存関係が解決されます。
+
+## <a name="section5">6. 独自のAppGroupIdを使用する場合
+　独自のAppGroupIdを使用する場合は、以下の三箇所を独自のAppGroupIdに修正する必要がある。
+　
+### <a name="section5_1">5.1 dConnectBrowserForIOS9
+<a href="img_dConnectBrowserForIOS9/image13.png" target="_blank">
+<img src="img_dConnectBrowserForIOS9/image13.png" border="0"
+ width="515" height="321" alt="" /></a><br>
+ 
+ まずは、dConnectBrowserForIOS9のTARGETから、Capabilitiesを選択し、App Groupsを確認します。
+ その箇所に、独自に作成したAppGroupIdが表示されていると思いますので、そちらを選択してください。
+ 
+### <a name="section5_2">5.2 BookmarkShare
+<a href="img_dConnectBrowserForIOS9/image14.png" target="_blank">
+<img src="img_dConnectBrowserForIOS9/image14.png" border="0"
+ width="515" height="321" alt="" /></a><br>
+ 
+ 次に、BookmarkShareのTARGETから、Capabilitiesを選択し、App Groupsを確認します。
+ その箇所に、独自に作成したAppGroupIdが表示されていると思いますので、そちらを選択してください。
+
+### <a name="section5_3">5.3 BookmarkDBFramework
+次に、BookmarkDBFrameworkのGHDataManager.mというファイルを開いてください。
+そのファイルの、303行目に独自のAppGroupIdを設定してください。
+
+```
+- (NSURL *)applicationDocumentsDirectory
+{
+    return [[NSFileManager defaultManager] containerURLForSecurityApplicationGroupIdentifier:@"group.com.deviceconnect.dConnectBrowserForIOS9"];
+}
+```
+
+以上により、独自のAppGroupIDによる動作を行うことができます。
+
+## <a name="section6">6. 必要なパッケージのbuild
 「プロジェクトのImport」で必要なパッケージをbuildする為のプロジェクトをImportしたことで、プロジェクトのファイル一式に加え、Workspaceにbuildターゲットという物が追加されます。必要なパッケージの内、どれをbuildするかを選択するのに今回使うのがbuildターゲットとなります。<br>
 　各デバイスプラグインのbuildについては、各デバイスプラグインのbuildマニュアルを参照してください。<br>
 <br>
