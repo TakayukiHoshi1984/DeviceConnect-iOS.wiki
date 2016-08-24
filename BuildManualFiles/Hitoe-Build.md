@@ -11,9 +11,13 @@
 * [5. Buildされたパッケージの確認](#section5)
 * [6. アプリ側での設定](#section6)
 
+## <a name="section0">0. Hitoeプラグインの注意事項
+**hitoeAPI.frameworkは、Xcode7.2.1以下でのみ動作する。**
+**Hitoeと接続中にiOS端末のBluetoothをOFFにすると、アプリのプロセスをキルし、もう一度接続作業を行わないとデータの送受信ができない。**
+
+
 ## <a name="section1">1. Buildに必要なパッケージ
 iOS HitoeプラグインのBuildに必要なパッケージは以下の通りです。<br>
-**hitoeAPI.frameworkは、Xcode7.2.1以下でのみ動作する。**
 
 ### <a name="section1.1"> 1.1. Device Connect SDK</a><br>
 
