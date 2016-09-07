@@ -1,6 +1,8 @@
 
 ## 目次
 * [1. Buildに必要なパッケージ](#section1)
+   * [1.1. Device Connect SDK](#section1.1)
+   * [1.2. 外部SDK](#section1.2)
 * [2. Xcode側の準備](#section2)
 * [3. プロジェクトのImport](#section3)
 * [4. 必要なパッケージのBuild](#section4)
@@ -9,11 +11,38 @@
 
 ## <a name="section1">1. Buildに必要なパッケージ
 iOS ChromeCastプラグインのBuildに必要なパッケージは以下の通りになります。
+### <a name="section1.1"> 1.1. Device Connect SDK</a><br>
 
 |プロジェクト|説明|
 |:--|:--|
 |DConnectSDK|dConnectSDKライブラリやリソース。|
 |dConnectDeviceChromeCast|iOS ChromeCastデバイスプラグイン。|
+
+### <a name="section1.2"> 1.2. 外部SDK</a><br>
+|項目|説明|
+|:--|:--|
+|GoogleCast SDK for iOS|iOS端末からChromeCast機器にアクセスするためのAPIを提供するSDK。|
+
+1)CocoaPodsコマンドをインストールする。<br><br>
+2)GoogleCastのFrameworkファイルをダウンロードするために、ターミナルにて以下のディレクトリに移動する。<br>
+
+```
+cd {DeviceConnect-iOSが配置されているディレクトリ}/dConnectDevicePlugin/dConnectDeviceChromecast/deps/CocoaPods
+```
+
+pod installを実行する。
+
+```
+pod install
+```
+
+3)以下のディレクトリに、GoogleCast.frameworkが生成されていれば成功。
+
+<a href="img_ChromeCast/image12.png" target="_blank">
+<img src="img_ChromeCast/image12.png" border="0"
+ width="1027" height="275" alt="" /></a><br>
+<br>
+
 
 ## <a name="section2">2. Xcode側の準備
 iOS DeviceConnectでは複数のXcodeプロジェクトが関わってくるので、それらプロジェクトを一元管理する為の共同作業スペースとしてXcodeのWorkspaceを用意します。<br>
