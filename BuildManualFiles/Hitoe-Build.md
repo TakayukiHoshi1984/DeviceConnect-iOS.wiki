@@ -108,7 +108,7 @@ Workspaceの名称と保存場所は特に問いません。<br>
 <br>
  <a href="img_Hitoe/image8.png" target="_blank">
 <img src="img_Hitoe/image8.png" border="0"
- width="468" height="344" alt="" /></a><br>
+ width="450" height="344" alt="" /></a><br>
 <br>
 
 あとは先ほど示したbuildターゲットのbuild順序でbuildを行う。buildを行うにはRunボタンを押すか、ショートカット⌘+Bを使う等して実行する事ができます。
