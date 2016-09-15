@@ -40,7 +40,7 @@ pod install
 
 <a href="img_ChromeCast/image12.png" target="_blank">
 <img src="img_ChromeCast/image12.png" border="0"
- width="513" height="300" alt="" /></a><br>
+ width="1200" height="250" alt="" /></a><br>
 <br>
 
 
