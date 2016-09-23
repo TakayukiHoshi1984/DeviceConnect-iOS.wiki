@@ -2,6 +2,7 @@
 
 ## 目次
 
+* [[Device Plug-in Xcode Support Version]]
 * [[dConnectBrowser|dConnectBrowser-Build]]
 * [[dConnectBrowserForIOS9|dConnectBrowserForIOS9-Build]]
 * [[ChromeCast|ChromeCast-Build]]
