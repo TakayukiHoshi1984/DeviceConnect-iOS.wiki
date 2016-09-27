@@ -29,7 +29,7 @@
 |操作内容|-|DConnectMessageAction|-| DConnectMessageActionPost|
 |サービスID|serviceId|NSString*|-|取得対象スマートデバイス|
 |API名|api|NSString*|-|gotapi|
-|プロファイル名|profile|NSString*|-|drive_controller|
+|プロファイル名|profile|NSString*|-|driveController|
 |取得対象属性|attribute|NSString*|-|move|
 |角度|angle|int|-|デバイスの方向(degree)<br>0~360|
 |速度|speed|double|-|デバイスの動く速度<br>0.0~1.0|
@@ -54,7 +54,7 @@
 |操作内容|-|DConnectMessageAction|-| DConnectMessageActionDelete|
 |サービスID|serviceId|NSString*|-|取得対象スマートデバイス|
 |API名|api|NSString*|-|gotapi|
-|プロファイル名|profile|NSString*|-|drive_controller|
+|プロファイル名|profile|NSString*|-|driveController|
 |取得対象属性|attribute|NSString*|-|stop|
 
 ### レスポンス
@@ -78,7 +78,7 @@
 |操作内容|-|DConnectMessageAction|-| DConnectMessageActionPut|
 |サービスID|serviceId|NSString*|-|取得対象スマートデバイス|
 |API名|api|NSString*|-|gotapi|
-|プロファイル名|profile|NSString*|-|drive_controller|
+|プロファイル名|profile|NSString*|-|driveController|
 |取得対象属性|attribute|NSString*|-|rotate|
 |角度|angle|int|-|デバイスの方向(degree)<br>0~360|
 

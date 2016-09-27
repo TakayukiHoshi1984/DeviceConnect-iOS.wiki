@@ -29,7 +29,7 @@ ROI画像の受信を開始するAPI。
 |操作内容|-|DConnectMessageAction|-|DConnectMessageActionPut|
 |サービスID|serviceId|NSString*|-|本APIを提供するサービスのID|
 |API名|api|NSString*|-|gotapi|	
-|プロファイル名|profile|NSString*|-|omnidirectional_image|	
+|プロファイル名|profile|NSString*|-|omnidirectionalImage|	
 |取得対象属性|attribute|NSString*|-|roi|
 |全方位パノラマ画像URI|source|NSString*|-|ROI画像に変換する全方位パノラマ画像のURI|
 
@@ -53,7 +53,7 @@ ROI画像の設定を変更する。
 |操作内容|-|DConnectMessageAction|-|DConnectMessageActionPut|
 |サービスID|serviceId|string|-|本APIを提供するサービスのID|
 |API名|api|NSString*|-|gotapi|	
-|プロファイル名|profile|NSString*|-|omnidirectional_image|
+|プロファイル名|profile|NSString*|-|omnidirectionalImage|
 |インターフェース名|interface|NSString*|-|roi|
 |取得対象属性|attribute|NSString*|-|settings|
 |ROI画像URI|uri|NSString*|-|ROI画像のURI|
@@ -92,7 +92,7 @@ ROI画像の受信を終了する。
 |操作内容|-|DConnectMessageAction|-|DConnectMessageActionDelete|
 |サービスID|serviceId|NSString*|-|本APIを提供するサービスのID|
 |API名|api|NSString*|-|gotapi|
-|プロファイル名|profile|NSString*|-|omnidirectional_image|
+|プロファイル名|profile|NSString*|-|omnidirectionalImage|
 |インターフェース名|interface|NSString*|-|roi|
 |取得対象属性|attribute|NSString*|-|settings|
 |ROI画像URI|uri|NSString*|-|ROI画像のURI|

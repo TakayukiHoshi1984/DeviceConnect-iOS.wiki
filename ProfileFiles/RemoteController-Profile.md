@@ -26,7 +26,7 @@
 |操作内容|-|DConnectMessageAction|-|DConnectMessageActionGet|
 |サービスID|serviceId|NSString*|-|取得対象デバイス|
 |API名|api|NSString*|-|gotapi|
-|プロファイル名|profile|NSString*|-|remote_controller|
+|プロファイル名|profile|NSString*|-|remoteController|
 
 ### レスポンス
 |論理名|物理名|データ型|省略|設定値|
@@ -51,7 +51,7 @@
 |操作内容|-|DConnectMessageAction|-|DConnectMessageActionPost|
 |サービスID|serviceId|NSString*|-|取得対象デバイス|
 |API名|api|NSString*|-|gotapi|
-|プロファイル名|profile|NSString*|-|remote_controller|
+|プロファイル名|profile|NSString*|-|remoteController|
 |メッセージ(赤外線など)|message|NSString*|-|赤外線などの信号。|
 
 ### レスポンス
