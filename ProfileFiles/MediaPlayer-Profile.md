@@ -2,22 +2,22 @@
 ## 目次
 |API|機能概要|
 |:--|:--|
-|[Media Player Media API](#media_player_media_put)|スマートデバイスの再生コンテンツ（再生対象の音楽、映像）を変更する。メディア再生中にmediaIdを再指定した場合は、新たに指定されたメディアの再生が始まる事とする。|
-|[Media Player Media API](#media_player_media_get)|スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の情報を取得する。|
-|[Media Player MediaList API](#media_player_list)|スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の一覧を取得する。|
-|[Media Player Status API](#media_player_status)|スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の再生状態（音声・映像の再生・一時停止・ミュート）を取得する。再生中のメディアが無い場合はエラーを返却する。|
-|[Media Player Play API](#media_player_play)|スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の再生状態を再生中に変更する。再生中のメディアが無い場合はエラーを返却する。停止状態以外の状態で呼び出された場合はエラーを返却する。|
-|[Media Player Stop API](#media_player_stop)|スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の再生状態を停止に変更する。再生中のメディアが無い場合はエラーを返却する。再生中以外の状態で呼び出された場合はエラーを返却する。|
-|[Meida Player Pause API](#media_player_pause)|スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の再生状態を一時停止に変更する。再生中のメディアが無い場合はエラーを返却する。再生中以外の状態で呼び出された場合はエラーを返却する。|
-|[Media Player Resume API](#media_player_resume)|スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の再生状態を再生中に変更する。再生中のメディアが無い場合はエラーを返却する。一時停止以外の状態で呼び出された場合はエラーを返却する。|
-|[Media Player Seek API](#media_player_seek_put)|スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の再生位置を変更する。再生中のメディアが無い場合はエラーを返却する。|
-|[Media Player Seek API](#media_player_seek_get)|スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の再生位置を取得する。再生中のメディアが無い場合はエラーを返却する。|
-|[Media Player Volume API](#media_player_volume_put)|スマートデバイスのメディアプレイヤーの再生音量を変更する。システム全体の音量を変更したい場合はSettingsプロファイルのVolume Settings APIを用いる事。|
-|[Media Player Volume API](#media_player_volume_get)|スマートデバイスのメディアプレイヤーの再生音量を取得する。システム全体の音量を取得したい場合はSettingsプロファイルのVolume Settings APIを用いる事。|
-|[Media Player Mute API](#media_player_mute_put)|スマートデバイスのメディアプレイヤー再生音量のミュートを有効にする。|
-|[Media Player Mute API](#media_player_mute_delete)|スマートデバイスのメディアプレイヤー再生音量のミュートを解除する。|
-|[Media Player Mute API](#media_player_mute_get)|スマートデバイスのメディアプレイヤー再生音量のミュート状態を取得する。|
-|[Media Player Status Change Event API](#media_player_status_change_event)|スマートデバイスのコンテンツ再生状態の変化（音声または映像の再生・一時停止・ミュート、再生コンテンツ変更、音量変更）通知を受領する。再生位置の変化はイベント通知対象ではないが、先述のコンテンツ再生状態の変化通知の際、再生位置が併せて通知される。|
+|[Media Player Media API](#mediaPlayer_media_put)|スマートデバイスの再生コンテンツ（再生対象の音楽、映像）を変更する。メディア再生中にmediaIdを再指定した場合は、新たに指定されたメディアの再生が始まる事とする。|
+|[Media Player Media API](#mediaPlayer_media_get)|スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の情報を取得する。|
+|[Media Player MediaList API](#mediaPlayer_list)|スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の一覧を取得する。|
+|[Media Player Status API](#mediaPlayer_status)|スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の再生状態（音声・映像の再生・一時停止・ミュート）を取得する。再生中のメディアが無い場合はエラーを返却する。|
+|[Media Player Play API](#mediaPlayer_play)|スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の再生状態を再生中に変更する。再生中のメディアが無い場合はエラーを返却する。停止状態以外の状態で呼び出された場合はエラーを返却する。|
+|[Media Player Stop API](#mediaPlayer_stop)|スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の再生状態を停止に変更する。再生中のメディアが無い場合はエラーを返却する。再生中以外の状態で呼び出された場合はエラーを返却する。|
+|[Meida Player Pause API](#mediaPlayer_pause)|スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の再生状態を一時停止に変更する。再生中のメディアが無い場合はエラーを返却する。再生中以外の状態で呼び出された場合はエラーを返却する。|
+|[Media Player Resume API](#mediaPlayer_resume)|スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の再生状態を再生中に変更する。再生中のメディアが無い場合はエラーを返却する。一時停止以外の状態で呼び出された場合はエラーを返却する。|
+|[Media Player Seek API](#mediaPlayer_seek_put)|スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の再生位置を変更する。再生中のメディアが無い場合はエラーを返却する。|
+|[Media Player Seek API](#mediaPlayer_seek_get)|スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の再生位置を取得する。再生中のメディアが無い場合はエラーを返却する。|
+|[Media Player Volume API](#mediaPlayer_volume_put)|スマートデバイスのメディアプレイヤーの再生音量を変更する。システム全体の音量を変更したい場合はSettingsプロファイルのVolume Settings APIを用いる事。|
+|[Media Player Volume API](#mediaPlayer_volume_get)|スマートデバイスのメディアプレイヤーの再生音量を取得する。システム全体の音量を取得したい場合はSettingsプロファイルのVolume Settings APIを用いる事。|
+|[Media Player Mute API](#mediaPlayer_mute_put)|スマートデバイスのメディアプレイヤー再生音量のミュートを有効にする。|
+|[Media Player Mute API](#mediaPlayer_mute_delete)|スマートデバイスのメディアプレイヤー再生音量のミュートを解除する。|
+|[Media Player Mute API](#mediaPlayer_mute_get)|スマートデバイスのメディアプレイヤー再生音量のミュート状態を取得する。|
+|[Media Player Status Change Event API](#mediaPlayer_status_change_event)|スマートデバイスのコンテンツ再生状態の変化（音声または映像の再生・一時停止・ミュート、再生コンテンツ変更、音量変更）通知を受領する。再生位置の変化はイベント通知対象ではないが、先述のコンテンツ再生状態の変化通知の際、再生位置が併せて通知される。|
 
 ## 機能概要
 スマートデバイス上のメディアの再生状態の変更要求を通知するAPI。
@@ -25,7 +25,7 @@
 ## 参考API
 なし
 
-## <a name="media_player_media_put">Media Player Media API PUT
+## <a name="mediaPlayer_media_put">Media Player Media API PUT
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
 |Media Player Media API|2.0.0|同期I/F|
@@ -40,7 +40,7 @@
 |操作内容|-|DConnectMessageAction|-|DConnectMessageActionPut|
 |サービスID|serviceId|NSString*|-|取得対象デバイス|
 |API名|api|NSString*|-|gotapi|
-|プロファイル名|profile|NSString*|-|media_player|
+|プロファイル名|profile|NSString*|-|mediaPlayer|
 |取得対象属性|attribute|NSString*|-|media|
 |メディアID|mediaId|NSString*|-|メディアを識別するID。メディアIDは同プロファイルのMediaList APIで取得する。|
 
@@ -49,7 +49,7 @@
 |:--|:--|:--|:--|:--|
 |処理結果|result|int|-|0:正常応答<br>0以外:異常応答|
 
-## <a name="media_player_media_get">Media Player Media API GET
+## <a name="mediaPlayer_media_get">Media Player Media API GET
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
 |Media Player Media API|2.0.0|同期I/F|
@@ -63,7 +63,7 @@
 |操作内容|-|DConnectMessageAction|-|DConnectMessageActionGet|
 |サービスID|serviceId|NSString*|-|取得対象デバイス|
 |API名|api|NSString*|-|gotapi|
-|プロファイル名|profile|NSString*|-|media_player|
+|プロファイル名|profile|NSString*|-|mediaPlayer|
 |取得対象属性|attribute|NSString*|-|media|
 |メディアID|mediaId|NSString*|-|メディアを識別するID。メディアIDは同プロファイルのMediaList APIで取得する。|
 
@@ -174,7 +174,7 @@
 </table>
 
 
-## <a name="media_player_list">Media Player Media List API
+## <a name="mediaPlayer_list">Media Player Media List API
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
 |Media Player MediaList API|2.0.0|同期I/F|
@@ -188,8 +188,8 @@
 |操作内容|-|DConnectMessageAction|-|DConnectMessageActionGet|
 |サービスID|serviceId|NSString*|-|取得対象デバイス|
 |API名|api|NSString*|-|gotapi|
-|プロファイル名|profile|NSString*|-|media_player|
-|取得対象属性|attribute|NSString*|-|media_list|
+|プロファイル名|profile|NSString*|-|mediaPlayer|
+|取得対象属性|attribute|NSString*|-|mediaList|
 |メディアID|mediaId|NSString*|-|メディアを識別するID。メディアIDはFile Profileで取得する。|
 |検索条件|query|NSString*|○|例) sound|検索する文字列。部分一致検索を行い、一致対象はレスポンスパラメータのタイトル名（title）、制作者名（creators/creator）。	|
 |検索するMIMEタイプ|mimeType|NSString*|○|例) video%2F|検索するメディアの種別（MIMEタイプ）。部分一致検索を行う。|
@@ -324,7 +324,7 @@
   </tr>
 </table>
 
-## <a name="media_player_status">Media Player Status API
+## <a name="mediaPlayer_status">Media Player Status API
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
 |Media Player Status API|2.0.0|同期I/F|
@@ -339,8 +339,8 @@
 |操作内容|-|DConnectMessageAction|-|DConnectMessageActionGet|
 |サービスID|serviceId|NSString*|-|取得対象デバイス|
 |API名|api|NSString*|-|gotapi|
-|プロファイル名|profile|NSString*|-|media_player|
-|取得対象属性|attribute|NSString*|-|play_status|
+|プロファイル名|profile|NSString*|-|mediaPlayer|
+|取得対象属性|attribute|NSString*|-|playStatus|
 
 ### レスポンス
 |論理名|物理名|データ型|省略|設定値|
@@ -350,7 +350,7 @@
 
 
 
-## <a name="media_player_play">Media Player Play API
+## <a name="mediaPlayer_play">Media Player Play API
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
 |Media Player Play API|2.0.0|同期I/F|
@@ -366,7 +366,7 @@
 |操作内容|-|DConnectMessageAction|-|DConnectMessageActionPut|
 |サービスID|serviceId|NSString*|-|取得対象デバイス|
 |API名|api|NSString*|-|gotapi|
-|プロファイル名|profile|NSString*|-|media_player|
+|プロファイル名|profile|NSString*|-|mediaPlayer|
 |取得対象属性|attribute|NSString*|-|play|
 
 ### レスポンス
@@ -375,7 +375,7 @@
 |処理結果|result|int|-|0:正常応答<br>0以外:異常応答|
 
 
-## <a name="media_player_stop">Media Player Stop API
+## <a name="mediaPlayer_stop">Media Player Stop API
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
 |Media Player Stop API|2.0.0|同期I/F|
@@ -391,7 +391,7 @@
 |操作内容|-|DConnectMessageAction|-|DConnectMessageActionPut|
 |サービスID|serviceId|NSString*|-|取得対象デバイス|
 |API名|api|NSString*|-|gotapi|
-|プロファイル名|profile|NSString*|-|media_player|
+|プロファイル名|profile|NSString*|-|mediaPlayer|
 |取得対象属性|attribute|NSString*|-|stop|
 
 ### レスポンス
@@ -401,7 +401,7 @@
 
 
 
-## <a name="media_player_pause">Media Player Pause API
+## <a name="mediaPlayer_pause">Media Player Pause API
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
 |Media Player Pause API|2.0.0|同期I/F|
@@ -417,7 +417,7 @@
 |操作内容|-|DConnectMessageAction|-|DConnectMessageActionPut|
 |サービスID|serviceId|NSString*|-|取得対象デバイス|
 |API名|api|NSString*|-|gotapi|
-|プロファイル名|profile|NSString*|-|media_player|
+|プロファイル名|profile|NSString*|-|mediaPlayer|
 |取得対象属性|attribute|NSString*|-|pause|
 
 ### レスポンス
@@ -426,7 +426,7 @@
 |処理結果|result|int|-|0:正常応答<br>0以外:異常応答|
 
 
-## <a name="media_player_resume">Media Player Resume API
+## <a name="mediaPlayer_resume">Media Player Resume API
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
 |Media Player Resume API|2.0.0|同期I/F|
@@ -442,7 +442,7 @@
 |操作内容|-|DConnectMessageAction|-|DConnectMessageActionPut|
 |サービスID|serviceId|NSString*|-|取得対象デバイス|
 |API名|api|NSString*|-|gotapi|
-|プロファイル名|profile|NSString*|-|media_player|
+|プロファイル名|profile|NSString*|-|mediaPlayer|
 |取得対象属性|attribute|NSString*|-|resume|
 
 ### レスポンス
@@ -451,7 +451,7 @@
 |処理結果|result|int|-|0:正常応答<br>0以外:異常応答|
 
 
-## <a name="media_player_seek_put">Media Player Seek API PUT
+## <a name="mediaPlayer_seek_put">Media Player Seek API PUT
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
 |Media Player Seek API|2.0.0|同期I/F|
@@ -466,7 +466,7 @@
 |操作内容|-|DConnectMessageAction|-|DConnectMessageActionPut|
 |サービスID|serviceId|NSString*|-|取得対象デバイス|
 |API名|api|NSString*|-|gotapi|
-|プロファイル名|profile|NSString*|-|media_player|
+|プロファイル名|profile|NSString*|-|mediaPlayer|
 |取得対象属性|attribute|NSString*|-|seek|
 |再生位置|pos|double|-|秒単位。最大値はMedia API（GET）やMediaList APIで取得できるパラメータ duration に相当する。<br>範囲(0 ≤ pos ≤ duration)|
 
@@ -476,7 +476,7 @@
 |処理結果|result|int|-|0:正常応答<br>0以外:異常応答|
 
 
-## <a name="media_player_seek_get">Media Player Seek API GET
+## <a name="mediaPlayer_seek_get">Media Player Seek API GET
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
 |Media Player Seek API|2.0.0|同期I/F|
@@ -491,7 +491,7 @@
 |操作内容|-|NSString*|-|DConnectMessageActionGet|
 |サービスID|serviceId|NSString*|-|取得対象デバイス|
 |API名|api|NSString*|-|gotapi|
-|プロファイル名|profile|NSString*|-|media_player|
+|プロファイル名|profile|NSString*|-|mediaPlayer|
 |取得対象属性|attribute|NSString*|-|seek|
 
 ### レスポンス
@@ -500,7 +500,7 @@
 |処理結果|result|int|-|0:正常応答<br>0以外:異常応答|
 |再生位置|pos|double|-|秒単位。最大値はMedia API（GET）やMediaList APIで取得できるパラメータ duration に相当する。範囲(0 ≤ pos ≤ duration)|
 
-## <a name="media_player_volume_put">Media Player Volume API PUT
+## <a name="mediaPlayer_volume_put">Media Player Volume API PUT
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
 |Media Player Volume API|2.0.0|同期I/F|
@@ -515,7 +515,7 @@
 |操作内容|-|DConnectMessageAction|-|DConnectMessageActionPut|
 |サービスID|serviceId|NSString*|-|取得対象デバイス|
 |API名|api|NSString*|-|gotapi|
-|プロファイル名|profile|NSString*|-|media_player|
+|プロファイル名|profile|NSString*|-|mediaPlayer|
 |取得対象属性|attribute|NSString*|-|volume|
 |設定したいメディア再生音量|volume|double|-|メディアの再生音量を0から1の割合で表す。<br>範囲 (0.0 <= voleme <= 1.0)|
 
@@ -525,7 +525,7 @@
 |処理結果|result|int|-|0:正常応答<br>0以外:異常応答|
 
 
-## <a name="media_player_volume_get">Media Player Volume API GET
+## <a name="mediaPlayer_volume_get">Media Player Volume API GET
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
 |Media Player Volume API|2.0.0|同期I/F|
@@ -540,7 +540,7 @@
 |操作内容|-|DConnectMessageAction|-|DConnectMessageActionGet|
 |サービスID|serviceId|NSString*|-|取得対象デバイス|
 |API名|api|NSString*|-|gotapi|
-|プロファイル名|profile|NSString*|-|media_player|
+|プロファイル名|profile|NSString*|-|mediaPlayer|
 |取得対象属性|attribute|NSString*|-|volume|
 
 ### レスポンス
@@ -549,7 +549,7 @@
 |処理結果|result|int|-|0:正常応答<br>0以外:異常応答|
 |設定したいメディア再生音量|volume|double|-|メディアの再生音量を0から1の割合で表す。<br>範囲 (0.0 <= voleme <= 1.0)|	
 
-## <a name="media_player_mute_put">Media Player Mute API PUT
+## <a name="mediaPlayer_mute_put">Media Player Mute API PUT
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
 |Media Player Mute API|2.0.0|同期I/F|
@@ -563,7 +563,7 @@
 |操作内容|-|DConnectMessageAction|-|DConnectMessageActionPut|
 |サービスID|serviceId|NSString*|-|取得対象デバイス|
 |API名|api|NSString*|-|gotapi|
-|プロファイル名|profile|NSString*|-|media_player|
+|プロファイル名|profile|NSString*|-|mediaPlayer|
 |取得対象属性|attribute|NSString*|-|mute|
 
 ### レスポンス
@@ -571,7 +571,7 @@
 |:--|:--|:--|:--|:--|
 |処理結果|result|int|-|0:正常応答<br>0以外:異常応答|
 
-## <a name="media_player_mute_delete">Media Player Mute API DELETE
+## <a name="mediaPlayer_mute_delete">Media Player Mute API DELETE
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
 |Media Player Mute API|2.0.0|同期I/F|
@@ -585,7 +585,7 @@
 |操作内容|-|DConnectMessageAction|-|DConnectMessageActionDelete|
 |サービスID|serviceId|NSString*|-|取得対象デバイス|
 |API名|api|NSString*|-|gotapi|
-|プロファイル名|profile|NSString*|-|media_player|
+|プロファイル名|profile|NSString*|-|mediaPlayer|
 |取得対象属性|attribute|NSString*|-|mute|
 
 ### レスポンス
@@ -594,7 +594,7 @@
 |処理結果|result|int|-|0:正常応答<br>0以外:異常応答|
 
 
-## <a name="media_player_mute_get">Media Player Mute API GET
+## <a name="mediaPlayer_mute_get">Media Player Mute API GET
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
 |Media Player Mute API|2.0.0|同期I/F|
@@ -608,7 +608,7 @@
 |操作内容|-|DConnectMessageAction|-|DConnectMessageActionGet|
 |サービスID|serviceId|NSString*|-|取得対象デバイス|
 |API名|api|NSString*|-|gotapi|
-|プロファイル名|profile|NSString*|-|media_player|
+|プロファイル名|profile|NSString*|-|mediaPlayer|
 |取得対象属性|attribute|NSString*|-|mute|
 
 ### レスポンス
@@ -617,7 +617,7 @@
 |処理結果|result|int|-|0:正常応答<br>0以外:異常応答|
 |ミュート状態|mute|BOOL|-|再生音量のミュート状態を表す。<br>true: ミュート有り<br>false: ミュート無し|
 
-## <a name="media_player_status_change_event">Media Player Status Change Event API
+## <a name="mediaPlayer_status_change_event">Media Player Status Change Event API
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
 |Media Player Status Change Event API|2.0.0|非同期I/F(イベントI/F)|
@@ -647,7 +647,7 @@
     <td colspan="2" text-align="center">profile</td>
     <td>NSString*</td>
     <td>-</td>
-    <td>media_player</td>
+    <td>mediaPlayer</td>
   </tr>
   <tr>
     <td>コールバック名</td>

@@ -29,7 +29,7 @@ http://nodejs.org/api/fs.html
 |操作内容|-|DConnectMessageAction|-|DConnectMessageActionGet|
 |サービスID|serviceId|NSString*|-|取得対象スマートデバイス|
 |API名|api|NSString*|-|gotapi|	
-|プロファイル名|profile|NSString*|-|file_descriptor|
+|プロファイル名|profile|NSString*|-|fileDescriptor|
 |取得対象属性|attribute|NSString*|-|open|
 |ファイルパス|path|NSString*|-|ファイルが存在するパス。ルートはデバイスプラグインごとに異なる。ディレクトリを指定した場合はエラーを返す。|
 |フラグ|flag|NSString*|-|"r"読み込みのみ<br>"rw" 読み込み＆書き込み"|
@@ -54,7 +54,7 @@ http://nodejs.org/api/fs.html
 |操作内容|-|DConnectMessageAction|-|DConnectMessageActionPut|
 |サービスID|serviceId|NSString*|-|取得対象スマートデバイス|
 |API名|api|NSString*|-|gotapi|	
-|プロファイル名|profile|NSString*|-|file_descriptor|
+|プロファイル名|profile|NSString*|-|fileDescriptor|
 |取得対象属性|attribute|NSString*|-|open|
 |ファイルパス|path|NSString*|-|ファイルが存在するパス。ルートはデバイスプラグインごとに異なる。ディレクトリを指定した場合はエラーを返す。|
 
@@ -78,7 +78,7 @@ http://nodejs.org/api/fs.html
 |操作内容|-|DConnectMessageAction|-|DConnectMessageActionGet|
 |サービスID|serviceId|NSString*|-|取得対象スマートデバイス|
 |API名|api|NSString*|-|gotapi|	
-|プロファイル名|profile|NSString*|-|file_descriptor|
+|プロファイル名|profile|NSString*|-|fileDescriptor|
 |取得対象属性|attribute|NSString*|-|read|
 |ファイルパス|path|NSString*|-|ファイルが存在するパス。ルートはデバイスプラグインごとに異なる。ディレクトリを指定した場合はエラーを返す。|
 |読み込みサイズ|length|long|-|一度の読み込みで取得する最大サイズ。length > 0|
@@ -106,7 +106,7 @@ http://nodejs.org/api/fs.html
 |操作内容|-|DConnectMessageAction|-|DConnectMessageActionPut|
 |サービスID|serviceId|NSString*|-|取得対象スマートデバイス|
 |API名|api|NSString*|-|gotapi|	
-|プロファイル名|profile|NSString*|-|file_descriptor|
+|プロファイル名|profile|NSString*|-|fileDescriptor|
 |取得対象属性|attribute|NSString*|-|write|
 |ファイルパス|path|NSString*|-|ファイルが存在するパス。ルートはデバイスプラグインごとに異なる。ディレクトリを指定した場合はエラーを返す。|
 |URI|uri|NSString*|-|書き込むデータを保存したファイルのContentProviderのURI|
@@ -147,7 +147,7 @@ http://nodejs.org/api/fs.html
     <td colspan="2" text-align="center">profile</td>
     <td>NSString*</td>
     <td>-</td>
-    <td>file_descriptor</td>
+    <td>fileDescriptor</td>
   </tr>
   <tr>
     <td>コールバック名</td>

@@ -39,7 +39,7 @@ W3Cではスマートデバイスの動画撮影または音声録音の開始�
 |操作内容|-|DConnectMessageAction|-|DConnectMessageActionGet|
 |サービスID|serviceId|NSString*|-|取得対象デバイス|
 |API名|api|NSString*|-|gotapi|
-|プロファイル名|profile|NSString*|-|mediastream_recording|
+|プロファイル名|profile|NSString*|-|mediastreamRecording|
 |取得対象属性|attribute|NSString*|-|mediarecorder|
 
 ### レスポンス
@@ -131,7 +131,7 @@ W3Cではスマートデバイスの動画撮影または音声録音の開始�
 |操作内容|-|DConnectMessageAction|-|DConnectMessageActionPost|
 |サービスID|serviceId|NSString*|-|取得対象デバイス|
 |API名|api|NSString*|-|gotapi|
-|プロファイル名|profile|NSString*|-|mediastream_recording|
+|プロファイル名|profile|NSString*|-|mediastreamRecording|
 |取得対象属性|attribute|NSString*|-|takephoto|
 |ターゲット|target|NSString*|○|レコーダーを識別するID。省略された場合にはデフォルトのレコーダーを使用する。デバイスが音声・動画の両方のレコーダーをサポートする場合、どちらのレコーダーが使用されるかどうかはデバイスプラグイン依存とする。|
 
@@ -157,7 +157,7 @@ MediaStreamRecording Stopされない場合は各デバイスが撮影できる�
 |操作内容|-|DConnectMessageAction|-|DConnectMessageActionPost|
 |サービスID|serviceId|NSString*|-|取得対象デバイス|
 |API名|api|NSString*|-|gotapi|
-|プロファイル名|profile|NSString*|-|mediastream_recording|
+|プロファイル名|profile|NSString*|-|mediastreamRecording|
 |取得対象属性|attribute|NSString*|-|record|
 |ターゲット|target|NSString*|○|レコーダーを識別するID。省略された場合にはデフォルトのレコーダーを使用する。デバイスが音声・動画の両方のレコーダーをサポートする場合、どちらのレコーダーが使用されるかどうかはデバイスプラグイン依存とする。|
 |タイムスライス|timeslice|long|○|動画・音声入力などから得られた1フレームを新たに出力先メディアに書き出すまでの待ち時間。単位はミリ秒。1000/timesliceが出力メディアの固定フレームレート（フレーム/秒）に相当する。省略された場合には、デバイス毎の挙動でフレーム書き出しを行う。|
@@ -183,7 +183,7 @@ MediaStreamRecording Stopされない場合は各デバイスが撮影できる�
 |操作内容|-|DConnectMessageAction|-|DConnectMessageActionPut|
 |サービスID|serviceId|NSString*|-|取得対象デバイス|
 |API名|api|NSString*|-|gotapi|
-|プロファイル名|profile|NSString*|-|mediastream_recording|
+|プロファイル名|profile|NSString*|-|mediastreamRecording|
 |取得対象属性|attribute|NSString*|-|pause|
 |ターゲット|target|NSString*|○|レコーダーを識別するID。省略された場合にはデフォルトのレコーダーを使用する。デバイスが音声・動画の両方のレコーダーをサポートする場合、どちらのレコーダーが使用されるかどうかはデバイスプラグイン依存とする。|
 
@@ -208,7 +208,7 @@ MediaStreamRecording Stopされない場合は各デバイスが撮影できる�
 |操作内容|-|DConnectMessageAction|-|DConnectMessageActionPut|
 |サービスID|serviceId|NSString*|-|取得対象デバイス|
 |API名|api|NSString*|-|gotapi|
-|プロファイル名|profile|NSString*|-|mediastream_recording|
+|プロファイル名|profile|NSString*|-|mediastreamRecording|
 |取得対象属性|attribute|NSString*|-|resume|
 |ターゲット|target|NSString*|○|レコーダーを識別するID。省略された場合にはデフォルトのレコーダーを使用する。デバイスが音声・動画の両方のレコーダーをサポートする場合、どちらのレコーダーが使用されるかどうかはデバイスプラグイン依存とする。|
 
@@ -233,7 +233,7 @@ MediaStreamRecording Stopされない場合は各デバイスが撮影できる�
 |操作内容|-|DConnectMessageAction|-|DConnectMessageActionPut|
 |サービスID|serviceId|NSString*|-|取得対象デバイス|
 |API名|api|NSString*|-|gotapi|
-|プロファイル名|profile|NSString*|-|mediastream_recording|
+|プロファイル名|profile|NSString*|-|mediastreamRecording|
 |取得対象属性|attribute|NSString*|-|stop|
 |ターゲット|target|NSString*|○|レコーダーを識別するID。省略された場合にはデフォルトのレコーダーを使用する。デバイスが音声・動画の両方のレコーダーをサポートする場合、どちらのレコーダーが使用されるかどうかはデバイスプラグイン依存とする。|
 
@@ -258,7 +258,7 @@ MediaStreamRecording Stopされない場合は各デバイスが撮影できる�
 |操作内容|-|DConnectMessageAction|-|DConnectMessageActionPut|
 |サービスID|serviceId|NSString*|-|取得対象デバイス|
 |API名|api|NSString*|-|gotapi|
-|プロファイル名|profile|NSString*|-|mediastream_recording|
+|プロファイル名|profile|NSString*|-|mediastreamRecording|
 |取得対象属性|attribute|NSString*|-|mutetrack|
 |ターゲット|target|NSString*|○|レコーダーを識別するID。省略された場合にはデフォルトのレコーダーを使用する。デバイスが音声・動画の両方のレコーダーをサポートする場合、どちらのレコーダーが使用されるかどうかはデバイスプラグイン依存とする。|
 
@@ -283,7 +283,7 @@ MediaStreamRecording Stopされない場合は各デバイスが撮影できる�
 |操作内容|-|DConnectMessageAction|-|DConnectMessageActionPut|
 |サービスID|serviceId|NSString*|-|取得対象デバイス|
 |API名|api|NSString*|-|gotapi|
-|プロファイル名|profile|NSString*|-|mediastream_recording|
+|プロファイル名|profile|NSString*|-|mediastreamRecording|
 |取得対象属性|attribute|NSString*|-|unmutetrack|
 |ターゲット|target|NSString*|○|レコーダーを識別するID。省略された場合にはデフォルトのレコーダーを使用する。デバイスが音声・動画の両方のレコーダーをサポートする場合、どちらのレコーダーが使用されるかどうかはデバイスプラグイン依存とする。|
 
@@ -307,7 +307,7 @@ MediaStreamRecording Stopされない場合は各デバイスが撮影できる�
 |操作内容|-|DConnectMessageAction|-|DConnectMessageActionGet|
 |サービスID|serviceId|NSString*|-|取得対象デバイス|
 |API名|api|NSString*|-|gotapi|
-|プロファイル名|profile|NSString*|-|mediastream_recording|
+|プロファイル名|profile|NSString*|-|mediastreamRecording|
 |取得対象属性|attribute|NSString*|-|options|
 |ターゲット|target|NSString*|○|レコーダーを識別するID。省略された場合にはデフォルトのレコーダーを使用する。デバイスが音声・動画の両方のレコーダーをサポートする場合、どちらのレコーダーが使用されるかどうかはデバイスプラグイン依存とする。|
 
@@ -395,7 +395,7 @@ MediaStreamRecording Stopされない場合は各デバイスが撮影できる�
 |操作内容|-|DConnectMessageAction|-|DConnectMessageActionPut|
 |サービスID|serviceId|NSString*|-|取得対象デバイス|
 |API名|api|NSString*|-|gotapi|
-|プロファイル名|profile|NSString*|-|mediastream_recording|
+|プロファイル名|profile|NSString*|-|mediastreamRecording|
 |取得対象属性|attribute|NSString*|-|options|
 |ターゲット|target|NSString*|○|レコーダーを識別するID。省略された場合にはデフォルトのレコーダーを使用する。デバイスが音声・動画の両方のレコーダーをサポートする場合、どちらのレコーダーが使用されるかどうかはデバイスプラグイン依存とする。|
 |動画録画するときの横幅|imageWidth|int|-|単位はピクセル。|
@@ -438,7 +438,7 @@ MediaStreamRecording Stopされない場合は各デバイスが撮影できる�
     <td colspan="2" text-align="center">profile</td>
     <td>NSString*</td>
     <td>-</td>
-    <td>mediastream_recording</td>
+    <td>mediastreamRecording</td>
   </tr>
   <tr>
     <td>コールバック名</td>
@@ -509,7 +509,7 @@ MediaStreamRecording Stopされない場合は各デバイスが撮影できる�
     <td colspan="2" text-align="center">profile</td>
     <td>NSString*</td>
     <td>-</td>
-    <td>mediastream_recording</td>
+    <td>mediastreamRecording</td>
   </tr>
   <tr>
     <td>コールバック名</td>
@@ -580,7 +580,7 @@ MediaStreamRecording Stopされない場合は各デバイスが撮影できる�
     <td colspan="2" text-align="center">profile</td>
     <td>NSString*</td>
     <td>-</td>
-    <td>mediastream_recording</td>
+    <td>mediastreamRecording</td>
   </tr>
   <tr>
     <td>コールバック名</td>
