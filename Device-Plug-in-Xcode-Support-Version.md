@@ -14,5 +14,5 @@ DeviceConnectのデバイスプラグインは、下記に記すXcode以外で�
 |Theta|8.0|
 |AllJoyn|8.0|
 |Linking|8.0|
-|Hitoe|7.2.1|
+|Hitoe|7.2.1以下|
 |AWSIoT|8.0|
