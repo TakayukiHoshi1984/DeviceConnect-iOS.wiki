@@ -16,6 +16,7 @@
     * 12 [[AllJoyn|AllJoyn-Build]]
     * 13 [[Hitoe|Hitoe-Build]]
     * 14 [[Linking|Linking-Build]]
+    * 15 [[AWSIoT|AWSIoT-Build]]
 1. [[Device Connect iOS Message API Specification]]
     * 1 [[Term Definition]]
     * 2 [[Specification]]
