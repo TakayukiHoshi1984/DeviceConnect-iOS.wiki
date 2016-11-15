@@ -3,6 +3,8 @@
 * [1. Buildに必要なパッケージ](#section1)
 * [2. Xcode側の準備](#section2)
 * [3. プロジェクトのImport](#section3)
+  * [3.1. DConnectSDKのImport](#section3.1)
+  * [3.2. 外部SDKのImport](#section3.2)
 * [4. 必要なパッケージのBuild](#section4)
 * [5. Buildされたパッケージの確認](#section5)
 
