@@ -30,6 +30,8 @@ Workspaceの名称と保存場所は特に問いません。<br>
  width="530" height="294" alt="" /></a><br>
 
 ## <a name="section3">3. プロジェクトのImport
+### <a name="section3.1">3.1. DConnectSDKのImport
+
 「iOS hueのBuildに必要なパッケージ」で挙げた物のbuildを行う為にまずWorkspaceに「必要なパッケージ」のXcodeプロジェクトをImportする必要があります。
 
 まず、Finder上のdConnectSDKのプロジェクトファイル「DConnectSDK.xcodeproj」を、先ほど用意したWorkspaceのプロジェクトナビゲーターにドラッグ＆ドロップしてプロジェクトをImportする。正しくImportされた場合、ナビゲーターにdConnectSDKプロジェクトのファイル一式が表示されます。<br>
@@ -47,6 +49,19 @@ Workspaceの名称と保存場所は特に問いません。<br>
 <img src="img_Hue/image6.png" border="0"
  width="259" height="376" alt="" /></a><br>
 <br>
+
+### <a name="section3.2">3.2. 外部SDKのImport
+
+下記のページにて、所定の手順に従い、iOS用のSDKをダウンロードしてください。
+
+<a href="https://github.com/PhilipsHue/PhilipsHueSDK-iOS-OSX">https://github.com/PhilipsHue/PhilipsHueSDK-iOS-OSX</a>
+
+ダウンロード後、HueSDK_iOS.frameworkを以下の場所に配置してください。
+
+```
+{DeviceConnect-iOSルートディレクトリ}/dConnectDevicePlugin/dConnectDeviceHue
+```
+
 
 ## <a name="section4"> 4. 必要なパッケージのbuild
 「プロジェクトのImport」で必要なパッケージをbuildする為のプロジェクトをImportしたことで、プロジェクトのファイル一式に加え、Workspaceにbuildターゲットという物が追加されます。必要なパッケージの内、どれをbuildするかを選択するのに今回使うのがbuildターゲットとなります。<br>
