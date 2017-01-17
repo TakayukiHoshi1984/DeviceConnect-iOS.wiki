@@ -317,7 +317,8 @@
 |AirConditioner Get ECHONET Lite  Property API|2.0.0|同期I/F|
 
 ### 概要
-スマートデバイスがサポートしているECHONET Lite 機器オブジェクトプロパティの設定内容を取得する。（必須プロパティのみ）
+スマートデバイスがサポートしているECHONET Lite 機器オブジェクトプロパティの設定内容を取得する（必須プロパティのみ）。<br>
+※enlproperty:ECHONET Lite Propertyのこと。
 
 ### リクエスト
 |論理名|物理名|データ型|省略|設定値|
@@ -381,7 +382,8 @@
 |AirConditioner Set ECHONET Lite Property API|2.0.0|同期I/F|
 
 ### 概要
-スマートデバイスがサポートしているECHONET Lite 機器オブジェクトプロパティに設定を行う。（必須プロパティのみ）
+スマートデバイスがサポートしているECHONET Lite 機器オブジェクトプロパティに設定を行う（必須プロパティのみ）。<br>
+※enlproperty:ECHONET Lite Propertyのこと。
 
 ### リクエスト
 |論理名|物理名|データ型|省略|設定値|
