@@ -14,7 +14,8 @@
 |[TV Set ECHONET Lite Property API](#tv_set_echonet_lite_property)|該当デバイスがサポートしているECHONET Lite 機器オブジェクトプロパティに設定を行う。（必須プロパティのみ）|
 
 ## 機能概要
-スマートデバイスが持つTV機器を操作する機能を提供するAPI。
+スマートデバイスが持つTV機器を操作する機能を提供するAPI。<br>
+※TV:television
 
 ## 参考API
 なし
@@ -225,7 +226,8 @@
 |TV Get ECHONET Lite Property API|2.0.0|同期I/F|
 
 ### 概要
-スマートデバイスがサポートしているECHONET Lite 機器オブジェクトプロパティの設定内容を取得する。（必須プロパティのみ）
+スマートデバイスがサポートしているECHONET Lite 機器オブジェクトプロパティの設定内容を取得する（必須プロパティのみ）。<br>
+※enlproperty:ECHONET Lite Propertyのこと。
 
 ### リクエスト
 |論理名|物理名|データ型|省略|設定値|
@@ -290,7 +292,8 @@
 |TV Set ECHONET Lite Property API|2.0.0|同期I/F|
 
 ### 概要
-該当デバイスがサポートしているECHONET Lite 機器オブジェクトプロパティに設定を行う。（必須プロパティのみ）
+該当デバイスがサポートしているECHONET Lite 機器オブジェクトプロパティに設定を行う（必須プロパティのみ）。<br>
+※enlproperty:ECHONET Lite Propertyのこと。
 
 ### リクエスト
 |論理名|物理名|データ型|省略|設定値|
