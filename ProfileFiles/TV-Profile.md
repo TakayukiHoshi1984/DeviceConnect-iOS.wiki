@@ -18,7 +18,8 @@
 ※TV:television
 
 ## 参考API
-なし
+### ECHONET Lite
+http://echonet.jp/spec_g/
 
 ## <a name="tv_get_power_status">TV Get Power Status API
 
