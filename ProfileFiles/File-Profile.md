@@ -128,7 +128,7 @@ http://dev.w3.org/2009/dap/file-system/file-dir-sys.html
   </tr>
   <tr>
     <td>属性値</td>
-    <td rowspan="5"></td>
+    <td rowspan="6"></td>
     <td >path</td>
     <td>NSString*</td>
     <td>-</td>
