@@ -110,7 +110,7 @@
 |サービスID|serviceId|NSString*|-|取得対象スマートデバイス|
 |API名|api|NSString*|-|gotapi|
 |プロファイル名|profile|NSString*|-|light|
-|ライトID|lightId|NSString*|-|対象ライト|
+|ライトID|lightId|NSString*|○|操作の対象となるライト。省略された場合、デフォルトのライトが選択される。|
 |ライトの明るさ|brightness|NSString*|○|ライトの明るさを0.0-1.0で表す。|
 |ライトの色|color|NSString*|○|RGB形式の16進数で指定。|
 |ライトの点滅間隔|flashing|NSString*|○|点滅間隔をカンマ区切りの msecで点灯、消灯を繰り返し指定できる。このパラメータを指定しなかった場合は、 常時点灯。|
@@ -137,7 +137,7 @@
 |サービスID|serviceId|NSString*|-|取得対象スマートデバイス|
 |API名|api|NSString*|-|gotapi|
 |プロファイル名|profile|NSString*|-|light|
-|ライトID|lightId|NSString*|-|対象ライト|
+|ライトID|lightId|NSString*|○|操作の対象となるライト。省略された場合、デフォルトのライトが選択される。|
 
 ### レスポンス
 |論理名|物理名|データ型|省略|設定値|
@@ -162,7 +162,7 @@
 |サービスID|serviceId|NSString*|-|取得対象スマートデバイス|
 |API名|api|NSString*|-|gotapi|
 |プロファイル名|profile|NSString*|-|light|
-|ライトID|lightId|NSString*|-|対象ライト|
+|ライトID|lightId|NSString*|○|操作の対象となるライト。省略された場合、デフォルトのライトが選択される。|
 |ライト名|name|NSString*|○|ライト名|
 |ライトの明るさ|brightness|NSString*|○|ライトの明るさを0.0-1.0で表す。|
 |ライトの色|color|NSString*|○|RGB形式の16進数で指定。|
