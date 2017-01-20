@@ -1,3 +1,18 @@
+この文書のキーワード
+* 「しなければならない（ MUST ）」
+* 「してはならない（ MUST NOT ）」
+* 「要求されている（ REQUIRED ）」
+* 「することになる（ SHALL ）」
+* 「することはない（ SHALL NOT ）」
+* 「する必要がある（ SHOULD ）」
+* 「しないほうがよい（ SHOULD NOT ）」
+* 「推奨される（ RECOMMENDED ）」
+* 「してもよい（ MAY ）」
+* 「選択できる（ OPTIONAL ）」
+
+は、[RFC 2119](https://www.ipa.go.jp/security/rfc/RFC2119JA.html)に記述されているように解釈される。
+
+
 ## API仕様
 Device Connect iOS Message APIはDevice Connect RESTful APIで定義されたAPIを、iOS Messageで読み替えたAPIとする。
 
