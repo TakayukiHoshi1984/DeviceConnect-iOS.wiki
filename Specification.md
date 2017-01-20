@@ -112,3 +112,47 @@ ProfileのAPI仕様書において、リクエストに対するレスポンス�
 |15|認証時にクライアントIDを発見できなかったエラー|
 |16|デバイス状態異常エラー|
 |17|サーバー状態異常エラー|
+
+## リソースへのアクセス方法
+DeviceConnectManagerとデバイスプラグイン間のやりとりは、DConnectMessageで行なっているが、ファイルなどのバイナリのやりとりはAssets-Libraryあるいはファイルを用いて処理を行う。<br>
+<br>
+iOS側ではこの問題はないが、仕様を合わせるためにAssets-Libraryあるいはファイルを使用してリソースのやりとりを行う。<br>
+<br>
+また、一度のやりとりで送信・受信できるバイナリの個数は1個とする。
+
+### リソースの受信
+デバイスにあるリソースをUIアプリから取得する場合の処理の流れを説明する。<br>
+ここでのリソースは、デバイスが持っているデータであり、カメラであれば写真データあるいは動画データである。ここでは、配信中のストリーミングデータなどは扱わない。<br>
+<br>
+ファイルのリストは、File List APIで取得することができる。<br>
+詳しくは、FileProfileのWikiを参照すること。<br>
+
+#### 受信の流れ
+1. デバイスプラグインは、デバイスから取得したデータを端末内のフォルダにファイルとして保存し、そのURIを返却する。
+2. DeviceConnectManagerでは、返却されたURIをFilesプロファイルで取得できるURIに変換しUIアプリに返却する。<br>
+**※Filesプロファイルについては、[こちら](https://github.com/TakayukiHoshi1984/DeviceConnect-JS/wiki/Specification#%E3%83%AA%E3%82%BD%E3%83%BC%E3%82%B9%E3%81%B8%E3%81%AE%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E6%96%B9%E6%B3%95)を参照。**
+
+3. UIアプリは、返却されたURIに対してデータを取得することで、ファイルのデータを取得することができる。
+
+以下に大まかなシーケンス図を示す。<br>
+<a href="img_Specification/resource_receive.png" target="_blank">
+<img src="img_Specification/resource_receive.png" border="0"
+ width="862" height="608" alt="" /></a><br>
+
+### リソースの送信
+UIアプリからデバイスへバイナリデータを送信する場合の処理の流れを説明する。
+
+#### 送信の流れ
+1. UIアプリからDeviceConnectManagerへはマルチパートを使いデータを送信する(すでにアップロードしたデータのURIを渡すことでもデータの送信が可能)。
+2. DeviceConnectManagerは、送られてきたマルチパートのデータを解析し、バイナリデータ部分をAssets-Libraryあるいはファイルに保存してURIを作成する。
+3. 作成したURIをDeviceConnectメッセージに格納し、デバイスプラグインへ通知する。
+4. デバイスプラグインでは、Assets-Libraryあるいはファイルを経由してバイナリデータを取得し、デバイスに送信する。
+
+|マルチパートサンプル|
+|:--|
+|Content-Type: multipart/form-data;<br>boundary=----WebKitFormBoundaryp7MA4YWxkTrZu0gW<br>----WebKitFormBoundaryE19zNvXGzXaLvS5C<br>Content-Disposition: form-data; name="accessToken"<br><br>xxxxx<br>----WebKitFormBoundaryE19zNvXGzXaLvS5C<br>Content-Disposition: form-data; name="serviceId"<br><br>localhost.deviceconnect.org<br>----WebKitFormBoundaryE19zNvXGzXaLvS5C<br>Content-Disposition: form-data; name="path"<br><br>/test/test.png<br>----WebKitFormBoundaryE19zNvXGzXaLvS5C<br>Content-Disposition: form-data; name="mimeType"<br>image/png<br>----WebKitFormBoundaryE19zNvXGzXaLvS5C<br>Content-Disposition: form-data; name="data"; filename="ic_launcher.png"<br>Content-Type: image/png<br>＜binary省略＞<br>----WebKitFormBoundaryE19zNvXGzXaLvS5C|
+
+以下に大まかなシーケンス図を示す。<br>
+<a href="img_Specification/resource_send.png" target="_blank">
+<img src="img_Specification/resource_send.png" border="0"
+ width="862" height="608" alt="" /></a><br>
