@@ -1,3 +1,8 @@
+# はじめに
+　Device ConnectAPIはスマートフォン上で仮想サーバとして動作するWebAPIで、様々なウェアラブルデバイスやIoTデバイスをWebブラウザやアプリから統一的な記述で簡単に利用することができる。<br>
+ 本ページで定義されているAPIをDevice Connect iOS Message APIといい、Device Connect RESTful APIで定義されたAPIを、iOS Messageで読み替えたAPIとする。<br>
+ Device Connect iOSはiOS版のDeviceConnectのプラットフォームである。
+
 この文書のキーワード
 
 * 「しなければならない（ MUST ）」
@@ -15,8 +20,6 @@
 
 
 ## API仕様
-Device Connect iOS Message APIはDevice Connect RESTful APIで定義されたAPIを、iOS Messageで読み替えたAPIとする。
-
 ## Messageリクエスト例
 ### 概要
 ProfileのAPI仕様書において、リクエストMessageは、RESTfulで定義されたデータをDevice Connectシステム試作開発_抽象IFに基づきDConnectMessageのフォーマットに変換する。
