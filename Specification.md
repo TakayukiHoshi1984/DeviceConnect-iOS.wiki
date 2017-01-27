@@ -1,4 +1,5 @@
 この文書のキーワード
+
 * 「しなければならない（ MUST ）」
 * 「してはならない（ MUST NOT ）」
 * 「要求されている（ REQUIRED ）」
@@ -127,47 +128,108 @@ ProfileのAPI仕様書において、リクエストに対するレスポンス�
 |15|認証時にクライアントIDを発見できなかったエラー|
 |16|デバイス状態異常エラー|
 |17|サーバー状態異常エラー|
+|18|リクエストの発行元が不正|
+|19|リクエストURLが不正|
+|20|Profile名が不正|
 
-## リソースへのアクセス方法
-DeviceConnectManagerとデバイスプラグイン間のやりとりは、DConnectMessageで行なっているが、ファイルなどのバイナリのやりとりはAssets-Libraryあるいはファイルを用いて処理を行う。<br>
+# リソースへのアクセス方法
+ DeviceConnectでは、リソースへのアクセス方法として、Webサーバを利用する場合とfilesプロファイルを利用する場合の二つの場合がある。ここでは、それぞれの場合のリソースへのアクセス方法について説明する。
+## Webサーバで起動する
+### リソースの受信
+　Device Connect APIでは、レスポンスにURIを返却して、アプリから直接デバイスプラグインが立ち上げたサーバにアクセスして、リソースを提供することができる。<br>
+　以下にWebサーバを利用したリソースの受信についての流れを記す。
+#### 受信の流れ
+1. デバイスプラグインは、デバイスから取得したデータをWebサーバのドキュメントルートとして用意されている、端末内のフォルダにファイルとして保存し、そのURIを返却する。
+2. UIアプリは、返却されたURIに対してデータを取得することで、ファイルのデータを取得することができる。
+
+<a href="img_Specification/android_ios_js_receive_webserver_sequence.png" target="_blank">
+<img src="img_Specification/android_ios_js_receive_webserver_sequence.png" border="0"
+ width="574" height="405" alt="" /></a><br>
+
+
+### リソースの送信
+　DeviceConnectAPIでは、クライアント側にサーバを用意する機能を持たないため、Webサーバによるリソースの送信は非推奨としている。
+
+## Filesプロファイルを使用する
+ デDeviceConnectManagerとデバイスプラグイン間のやりとりは、DConnectMessageで行なっているが、ファイルなどのバイナリのやりとりはAssets-Libraryあるいはファイルを用いて処理を行う。<br>
 <br>
 iOS側ではこの問題はないが、仕様を合わせるためにAssets-Libraryあるいはファイルを使用してリソースのやりとりを行う。<br>
 <br>
-また、一度のやりとりで送信・受信できるバイナリの個数は1個とする。
-
+また、一度のやりとりで送信・受信できるバイナリの個数は1個とする。<br>
+　ここでは、FilesプロファイルをNSFileHandle or AssetsLibraryという形で表現している。NSFileHandle or AssetsLibraryは、iOS側のFilesProfileを実現しているクラスで、デバイスプラグインで一時的にファイルを保持する機能を持つ。NSFileHandleあるいは、AssetsLibraryを使用してファイルの送受信を行なっている。<br>
+　
 ### リソースの受信
 デバイスにあるリソースをUIアプリから取得する場合の処理の流れを説明する。<br>
 ここでのリソースは、デバイスが持っているデータであり、カメラであれば写真データあるいは動画データである。ここでは、配信中のストリーミングデータなどは扱わない。<br>
 <br>
 ファイルのリストは、File List APIで取得することができる。<br>
-詳しくは、FileProfileのWikiを参照すること。<br>
+詳しくは、[FileProfile](https://github.com/DeviceConnect/DeviceConnect-iOS/wiki/File-Profile)のWikiを参照すること。<br>
 
 #### 受信の流れ
 1. デバイスプラグインは、デバイスから取得したデータを端末内のフォルダにファイルとして保存し、そのURIを返却する。
-2. DeviceConnectManagerでは、返却されたURIをFilesプロファイルで取得できるURIに変換しUIアプリに返却する。<br>
-**※Filesプロファイルについては、[こちら](https://github.com/TakayukiHoshi1984/DeviceConnect-JS/wiki/Specification#%E3%83%AA%E3%82%BD%E3%83%BC%E3%82%B9%E3%81%B8%E3%81%AE%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E6%96%B9%E6%B3%95)を参照。**
-
+2. DeviceConnectManagerでは、返却されたURIをFilesプロファイルで取得できるURIに変換しUIアプリに返却する。
 3. UIアプリは、返却されたURIに対してデータを取得することで、ファイルのデータを取得することができる。
 
-以下に大まかなシーケンス図を示す。<br>
-<a href="img_Specification/resource_receive.png" target="_blank">
-<img src="img_Specification/resource_receive.png" border="0"
- width="862" height="508" alt="" /></a><br>
+<a href="img_Specification/ios_files_receive_sequence.png" target="_blank">
+<img src="img_Specification/ios_files_receive_sequence.png" border="0"
+ width="574" height="405" alt="" /></a><br>
 
 ### リソースの送信
 UIアプリからデバイスへバイナリデータを送信する場合の処理の流れを説明する。
 
 #### 送信の流れ
 1. UIアプリからDeviceConnectManagerへはマルチパートを使いデータを送信する(すでにアップロードしたデータのURIを渡すことでもデータの送信が可能)。
-2. DeviceConnectManagerは、送られてきたマルチパートのデータを解析し、バイナリデータ部分をAssets-Libraryあるいはファイルに保存してURIを作成する。
+2. DeviceConnectManagerは、送られてきたマルチパートのデータを解析し、バイナリデータ部分をFileProviderに保存してURIを作成する。
 3. 作成したURIをDeviceConnectメッセージに格納し、デバイスプラグインへ通知する。
-4. デバイスプラグインでは、Assets-Libraryあるいはファイルを経由してバイナリデータを取得し、デバイスに送信する。
+4. デバイスプラグインでは、FileProviderを経由してバイナリデータを取得し、デバイスに送信する。
 
 |マルチパートサンプル|
 |:--|
 |Content-Type: multipart/form-data;<br>boundary=----WebKitFormBoundaryp7MA4YWxkTrZu0gW<br>----WebKitFormBoundaryE19zNvXGzXaLvS5C<br>Content-Disposition: form-data; name="accessToken"<br><br>xxxxx<br>----WebKitFormBoundaryE19zNvXGzXaLvS5C<br>Content-Disposition: form-data; name="serviceId"<br><br>localhost.deviceconnect.org<br>----WebKitFormBoundaryE19zNvXGzXaLvS5C<br>Content-Disposition: form-data; name="path"<br><br>/test/test.png<br>----WebKitFormBoundaryE19zNvXGzXaLvS5C<br>Content-Disposition: form-data; name="mimeType"<br>image/png<br>----WebKitFormBoundaryE19zNvXGzXaLvS5C<br>Content-Disposition: form-data; name="data"; filename="ic_launcher.png"<br>Content-Type: image/png<br>＜binary省略＞<br>----WebKitFormBoundaryE19zNvXGzXaLvS5C|
 
 以下に大まかなシーケンス図を示す。<br>
-<a href="img_Specification/resource_send.png" target="_blank">
-<img src="img_Specification/resource_send.png" border="0"
- width="862" height="508" alt="" /></a><br>
+<a href="img_Specification/ios_files_send_sequence.png" target="_blank">
+<img src="img_Specification/ios_files_send_sequence.png" border="0"
+  width="574" height="405" alt="" /></a><br>
+ 
+# イベント
+　デバイスの情報を、デバイスプラグインを通じて、非同期でHTMLアプリへ配信する機能である。<br>
+例えば、ネットワーク検知情報、センサーイベント情報、楽曲再生状態変更(再生/一時停止/再開/停止)情報などの配信情報を指す。イベントの受信を開始するためには、それぞれのプロファイルで定義されているEvent APIをHTMLアプリ側で実行する。<br>
+　イベントは、WebSocketを通して配信される。WebSocketを開く時に、識別子としてアクセストークンの指定が必要になる。アクセストークンの値は、基本的に[Authorization](https://github.com/DeviceConnect/DeviceConnect-iOS/wiki/Authorization-Profile)で取得した値を指定することが推奨される。ただし、Authorizationを使用していない場合のアクセストークンの値は、可能なかぎり長くランダムな文字列とすることが推奨される。<br>
+　WebSocketを開く時に指定したアクセストークンは、イベントの配信先の識別子とするために、イベントを登録・解除するときにも指定が必要となる。ただし、WebSocketを閉じる時には必要ない。<br>
+　アクセストークンを取り直した場合には、WebSocketも作り直す必要があるため、注意すること。<br>
+　
+#### イベント配信の流れ
+1. UIアプリ側でイベントを受け取るためのWebSocketを開く。
+2. DeviceConnectManagerにイベントの配信登録をする。
+3. イベントの配信登録を受け取ったデバイスプラグインはデバイスに対してイベント配信要求をする。
+4. WebSocketを通じて、デバイスからデータを受け取ったデバイスプラグインが配信しているデータを受け取る。
+5. イベントを停止する場合は、DeviceConnectManagerにイベントの配信解除をする。
+6. イベントの配信解除を受け取ったデバイスプラグインは、デバイスに対してイベント配信停止要求をする。
+7. イベントの配信を完全に終了する場合は、WebSocketを閉じる。
+<a href="img_Specification/event_sequence.png" target="_blank">
+<img src="img_Specification/event_sequence.png" border="0"
+ width="574" height="405" alt="" /></a><br>
+ イベントのフォーマットについては、[こちら](https://github.com/DeviceConnect/DeviceConnect-iOS/wiki/Event-Profile)を参照。
+
+
+
+# ストリーミング
+Device Connect APIでは、レスポンスにURIを返却して、アプリから直接デバイスプラグインが立ち上げたサーバにアクセスして、自由なデータのやり取りを提供する。<br>
+例えば、カメラのプレビュー画像を取得し続け、Webサーバを通して配信することができる。<br>
+[PUT /mediaStreamRecording/preview](https://github.com/DeviceConnect/DeviceConnect-iOS/wiki/MediaStreamRecording-Profile#mediastream_preview_put)により、Previewの開始を行う。<br>
+[DELETE /mediaStreamRecording/preview](https://github.com/DeviceConnect/DeviceConnect-iOS/wiki/MediaStreamRecording-Profile#mediastream_preview_delete)により、Previewの停止を行う。<br>
+
+#### ストリーミングの流れ
+1. UIアプリ側でDeviceConnectManagerにストリーミング開始要求をする。
+3. ストリーミング開始要求を受け取ったデバイスプラグインはデバイスに対してストリーミングの開始を要求をする。
+4. Webサーバを通じてストリーミングデータの配信を行う。
+5. デバイスプラグインは、DeviceConnectManagerを経由してUIアプリにストリーミング先のURIを返す。
+6. UIアプリは、受け取ったURIにアクセスし、ストリーミングデータを取得する。
+7. ストリーミングを停止する場合は、UIアプリ側でDeviceConnectManagerにストリーミング終了要求をする。
+8. 終了要求を受け取ったデバイスプラグインは、ストリーミングを停止する。
+以下にPreviewの流れを記す。
+<a href="img_Specification/streaming_sequence.png" target="_blank">
+<img src="img_Specification/streaming_sequence.png" border="0"
+ width="574" height="405" alt="" /></a><br>
+
