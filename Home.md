@@ -51,7 +51,7 @@
         * 28 [[RemoteController|RemoteController-Profile]]
         * 29 [[ServiceDiscovery|ServiceDiscovery-Profile]]
         * 30 [[ServiceInformation|ServiceInformation-Profile]]
-        * 31 [[Settings|Settings-Profile]]
+        * 31 [[Setting|Setting-Profile]]
         * 32 [[Sphero|Sphero-Profile]]
         * 33 [[System|System-Profile]]
         * 34 [[Temperature|Temperature-Profile]]
