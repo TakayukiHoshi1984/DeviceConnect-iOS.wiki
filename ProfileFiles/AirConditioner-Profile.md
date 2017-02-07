@@ -107,13 +107,13 @@ http://echonet.jp/spec_g/
 |サービスID|serviceId|NSString*|-|取得対象デバイス|
 |API名|api|NSString*|-|gotapi|
 |プロファイル名|profile|NSString*|-|airconditioner|
-|取得対象属性|attribute|NSString*|-|operationpowersaving|
+|取得対象属性|attribute|NSString*|-|powersaving|
 
 ### レスポンス
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
 |処理結果|result|int|-|0:正常応答<br>0以外:異常応答|
-|節電動作設定|operationpowersaving|NSString*|-|PowerSaving：節電動作中<br>Normal：通常動作中<br>Unknown：不明|
+|節電動作設定|powersaving|NSString*|-|PowerSaving：節電動作中<br>Normal：通常動作中<br>Unknown：不明|
 
 ## <a name="airconditioner_set_operation_power_saving">AirConditioner Set Operation Power Saving API
 
@@ -131,8 +131,8 @@ http://echonet.jp/spec_g/
 |サービスID|serviceId|NSString*|-|取得対象デバイス|
 |API名|api|NSString*|-|gotapi|
 |プロファイル名|profile|NSString*|-|airconditioner|
-|取得対象属性|attribute|NSString*|-|operationpowersaving|
-|節電動作設定|operationpowersaving|NSString*|-|PowerSaving：節電動作中<br>Normal：通常動作中|
+|取得対象属性|attribute|NSString*|-|powersaving|
+|節電動作設定|powersaving|NSString*|-|PowerSaving：節電動作中<br>Normal：通常動作中|
 
 ### レスポンス
 |論理名|物理名|データ型|省略|設定値|
@@ -155,13 +155,13 @@ http://echonet.jp/spec_g/
 |サービスID|serviceId|NSString*|-|取得対象デバイス|
 |API名|api|NSString*|-|gotapi|
 |プロファイル名|profile|NSString*|-|airconditioner|
-|取得対象属性|attribute|NSString*|-|operationmodesetting|
+|取得対象属性|attribute|NSString*|-|modesetting|
 
 ### レスポンス
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
 |処理結果|result|int|-|0:正常応答<br>0以外:異常応答|
-|運転モード設定|operationmodesetting|NSString*|-|Automatic:自動<br>Cooling:冷房<br>Heating:暖房<br>Dehumidification:除湿<br>AirCirculator:送風<br>Other:その他|
+|運転モード設定|modesetting|NSString*|-|Automatic:自動<br>Cooling:冷房<br>Heating:暖房<br>Dehumidification:除湿<br>AirCirculator:送風<br>Other:その他|
 
 ## <a name="airconditioner_set_operation_mode_setting">AirConditioner Set Operation Mode Setting API
 
@@ -179,8 +179,8 @@ http://echonet.jp/spec_g/
 |サービスID|serviceId|NSString*|-|取得対象デバイス|
 |API名|api|NSString*|-|gotapi|
 |プロファイル名|profile|NSString*|-|airconditioner|
-|取得対象属性|attribute|NSString*|-|operationmodesetting|
-|運転モード設定|operationmodesetting|NSString*|-|Automatic:自動<br>Cooling:冷房<br>Heating:暖房<br>Dehumidification:除湿<br>AirCirculator:送風<br>Other:その他|
+|取得対象属性|attribute|NSString*|-|modesetting|
+|運転モード設定|modesetting|NSString*|-|Automatic:自動<br>Cooling:冷房<br>Heating:暖房<br>Dehumidification:除湿<br>AirCirculator:送風<br>Other:その他|
 
 ### レスポンス
 |論理名|物理名|データ型|省略|設定値|
@@ -227,13 +227,13 @@ http://echonet.jp/spec_g/
 |サービスID|serviceId|NSString*|-|取得対象スマートデバイス|
 |API名|api|NSString*|-|gotapi|
 |プロファイル名|profile|NSString*|-|airconditioner|
-|取得対象属性|attribute|NSString*|-|temperaturevalue|
+|取得対象属性|attribute|NSString*|-|temperature|
 
 ### レスポンス
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
 |処理結果|result|int|-|0:正常応答<br>0以外:異常応答|
-|温度設定値|temperaturevalue|double|-|0〜50 (℃)|
+|温度設定値|temperature|double|-|0〜50 (℃)|
 
 ## <a name="airconditioner_set_temperature_value">AirConditioner Set Temperature Value API
 
@@ -251,8 +251,8 @@ http://echonet.jp/spec_g/
 |サービスID|serviceId|NSString*|-|取得対象スマートデバイス|
 |API名|api|NSString*|-|gotapi|
 |プロファイル名|profile|NSString*|-|airconditioner|
-|取得対象属性|attribute|NSString*|-|temperaturevalue|
-|温度設定値|temperaturevalue|double|-|0〜50 (℃)|
+|取得対象属性|attribute|NSString*|-|temperature|
+|温度設定値|temperature|double|-|0〜50 (℃)|
 
 ### レスポンス
 |論理名|物理名|データ型|省略|設定値|
@@ -275,13 +275,13 @@ http://echonet.jp/spec_g/
 |サービスID|serviceId|NSString*|-|取得対象スマートデバイス|
 |API名|api|NSString*|-|gotapi|
 |プロファイル名|profile|NSString*|-|airconditioner|
-|取得対象属性|attribute|NSString*|-|airflowvalue|
+|取得対象属性|attribute|NSString*|-|airflow|
 
 ### レスポンス
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
 |処理結果|result|int|-|0:正常応答<br>0以外:異常応答|
-|風量設定値|airflowvalue|double|-|0.0〜1.0|
+|風量設定値|airflow|double|-|0.0〜1.0|
 |風量自動モード設定|airflowauto|boolean|-|“true” : 自動モード有効<br>“false” : 自動モード無効|
 
 ## <a name="airconditioner_set_air_flow_value">AirConditioner Set Air Flow Value API
@@ -300,8 +300,8 @@ http://echonet.jp/spec_g/
 |サービスID|serviceId|NSString*|-|取得対象スマートデバイス|
 |API名|api|NSString*|-|gotapi|
 |プロファイル名|profile|NSString*|-|airconditioner|
-|取得対象属性|attribute|NSString*|-|airflowvalue|
-|風量設定値|airflowvalue|double|○(注1)|0.0〜1.0|
+|取得対象属性|attribute|NSString*|-|airflow|
+|風量設定値|airflow|double|○(注1)|0.0〜1.0|
 |風量自動モード設定|airflowauto|boolean|○(注2)|“true” : 自動モード有効<br>“false” : 自動モード無効|
 ※(注1) 風量自動モード設定を"true"設定した時のみ省略可。<br>
 ※(注2) 省略時及びfalse設定時は、「風量設定値」が反映される。
