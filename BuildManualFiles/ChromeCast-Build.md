@@ -41,8 +41,8 @@ pod install
 3)以下のディレクトリに、GoogleCast.frameworkが生成されていれば成功。
 
 <div>
-    <a href="img_ChromeCast/image12.png" target="_blank">
-        <img src="img_ChromeCast/image12.png" border="0" width="540" alt="" />
+    <a href="BuildManualFiles/img_ChromeCast/image12.png" target="_blank">
+        <img src="BuildManualFiles/img_ChromeCast/image12.png" border="0" width="540" alt="" />
     </a>
 </div>
 
@@ -51,22 +51,22 @@ pod install
 iOS DeviceConnectでは複数のXcodeプロジェクトが関わってくるので、それらプロジェクトを一元管理する為の共同作業スペースとしてXcodeのWorkspaceを用意します。
 
 <div>
-    <a href="img_ChromeCast/image1.png" target="_blank">
-        <img src="img_ChromeCast/image1.png" border="0" width="200" alt="" />
+    <a href="BuildManualFiles/img_ChromeCast/image1.png" target="_blank">
+        <img src="BuildManualFiles/img_ChromeCast/image1.png" border="0" width="200" alt="" />
     </a>
 </div>
 
 Workspaceの名称と保存場所は特に問いません。
 
 <div>
-    <a href="img_ChromeCast/image2.png" target="_blank">
-        <img src="img_ChromeCast/image2.png" border="0" width="234" alt="" />
+    <a href="BuildManualFiles/img_ChromeCast/image2.png" target="_blank">
+        <img src="BuildManualFiles/img_ChromeCast/image2.png" border="0" width="234" alt="" />
     </a>
 </div>
 
 <div>
-    <a href="img_ChromeCast/image3.png" target="_blank">
-        <img src="img_ChromeCast/image3.png" border="0" width="530" alt="" />
+    <a href="BuildManualFiles/img_ChromeCast/image3.png" target="_blank">
+        <img src="BuildManualFiles/img_ChromeCast/image3.png" border="0" width="530" alt="" />
     </a>
 </div>
 
@@ -78,11 +78,11 @@ Workspaceの名称と保存場所は特に問いません。
 正しくImportされた場合、ナビゲーターにdConnectSDKプロジェクトのファイル一式が表示されます。
 
 <div>
-    <a href="img_ChromeCast/image4.png" target="_blank">
-        <img src="img_ChromeCast/image4.png" border="0" width="240" alt="" />
+    <a href="BuildManualFiles/img_ChromeCast/image4.png" target="_blank">
+        <img src="BuildManualFiles/img_ChromeCast/image4.png" border="0" width="240" alt="" />
     </a>
-    <a href="img_ChromeCast/image5.png" target="_blank">
-        <img src="img_ChromeCast/image5.png" border="0" width="240" alt="" />
+    <a href="BuildManualFiles/img_ChromeCast/image5.png" target="_blank">
+        <img src="BuildManualFiles/img_ChromeCast/image5.png" border="0" width="240" alt="" />
     </a>
 </div>
 
@@ -91,8 +91,8 @@ Workspaceの名称と保存場所は特に問いません。
 最終的にdConnectSDKとiOS ChromeCastデバイスプラグインのファイル一式がナビゲーターに表示されれば完了です。
 
 <div>
-    <a href="img_ChromeCast/image6.png" target="_blank">
-        <img src="img_ChromeCast/image6.png" border="0" width="259" alt="" />
+    <a href="BuildManualFiles/img_ChromeCast/image6.png" target="_blank">
+        <img src="BuildManualFiles/img_ChromeCast/image6.png" border="0" width="259" alt="" />
     </a>
 </div>
 
@@ -112,8 +112,8 @@ buildの依存関係を解決する形でのbuildターゲットのbuild順序�
 そして作業しているXcodeのWorkspace内でのbuildターゲットの切り替え方法であるが、Xcodeのウィンドウの左上、RunやStopボタンの右にあるのが現在選択されているターゲットであり、そのターゲットをクリックする事で表示されるWorkspace内のbuildターゲット一覧から対象のbuildターゲットを選択する事でbuildターゲットの切り替えを行う事ができます。
 
 <div>
-    <a href="img_ChromeCast/image7.png" target="_blank">
-        <img src="img_ChromeCast/image7.png" border="0" width="326" alt="" />
+    <a href="BuildManualFiles/img_ChromeCast/image7.png" target="_blank">
+        <img src="BuildManualFiles/img_ChromeCast/image7.png" border="0" width="326" alt="" />
     </a>
 </div>
 
@@ -122,8 +122,8 @@ buildの依存関係を解決する形でのbuildターゲットのbuild順序�
 buildを行うにはRunボタンを押すか、ショートカット⌘+Bを使う等して実行する事ができる。
 
 <div>
-    <a href="img_ChromeCast/image8.png" target="_blank">
-        <img src="img_ChromeCast/image8.png" border="0" width="320" alt="" />
+    <a href="BuildManualFiles/img_ChromeCast/image8.png" target="_blank">
+        <img src="BuildManualFiles/img_ChromeCast/image8.png" border="0" width="320" alt="" />
     </a>
 </div>
 
@@ -134,14 +134,14 @@ buildを行うにはRunボタンを押すか、ショートカット⌘+Bを使�
 更にbuildターゲットの各種build情報を表示させるのであるが、buildターゲットの一覧が非表示の際はその一覧を表示させた上で、フレームワーク（.framework拡張子ファイル）のbuildターゲットであるDConnectSDK_frameworkを選択し各種build設定を表示します。
 
 <div>
-    <a href="img_ChromeCast/image9.png" target="_blank">
-        <img src="img_ChromeCast/image9.png" border="0" width="151" alt="" />
+    <a href="BuildManualFiles/img_ChromeCast/image9.png" target="_blank">
+        <img src="BuildManualFiles/img_ChromeCast/image9.png" border="0" width="151" alt="" />
     </a>
 </div>
 
 <div>
-    <a href="img_ChromeCast/image10.png" target="_blank">
-        <img src="img_ChromeCast/image10.png" border="0" width="203" alt="" />
+    <a href="BuildManualFiles/img_ChromeCast/image10.png" target="_blank">
+        <img src="BuildManualFiles/img_ChromeCast/image10.png" border="0" width="203" alt="" />
     </a>
 </div>
 
@@ -150,8 +150,8 @@ buildターゲットDConnectSDK_frameworkを選択したらBuild Phaseタブを�
 そのスクリプトの内、CONFIGURATION build環境変数を”Debug”なり”Release”なりに設定する事でDebug・Release buildを切り替える事ができます（何も設定されていない場合はDebug buildになります）。
 
 <div>
-    <a href="img_ChromeCast/image11.png" target="_blank">
-        <img src="img_ChromeCast/image11.png" border="0" width="474" alt="" />
+    <a href="BuildManualFiles/img_ChromeCast/image11.png" target="_blank">
+        <img src="BuildManualFiles/img_ChromeCast/image11.png" border="0" width="474" alt="" />
     </a>
 </div>
 

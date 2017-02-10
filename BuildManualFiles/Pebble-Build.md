@@ -24,20 +24,20 @@ iOS PebbleプラグインのBuildに必要なパッケージは以下の通り�
 iOS DeviceConnectでは複数のXcodeプロジェクトが関わってくるので、それらプロジェクトを一元管理する為の共同作業スペースとしてXcodeのWorkspaceを用意します。
 
 <div>
-    <a href="img_Pebble/image1.png" target="_blank">
-        <img src="img_Pebble/image1.png" border="0" width="200" ¥alt="" />
+    <a href="BuildManualFiles/img_Pebble/image1.png" target="_blank">
+        <img src="BuildManualFiles/img_Pebble/image1.png" border="0" width="200" ¥alt="" />
     </a>
 </div>
 Workspaceの名称と保存場所は特に問いません。
 
 <div>
-    <a href="img_Pebble/image2.png" target="_blank">
-        <img src="img_Pebble/image2.png" border="0" width="234" alt="" />
+    <a href="BuildManualFiles/img_Pebble/image2.png" target="_blank">
+        <img src="BuildManualFiles/img_Pebble/image2.png" border="0" width="234" alt="" />
     </a>
 </div>
 <div>
-    <a href="img_Pebble/image3.png" target="_blank">
-        <img src="img_Pebble/image3.png" border="0" width="530" alt="" />
+    <a href="BuildManualFiles/img_Pebble/image3.png" target="_blank">
+        <img src="BuildManualFiles/img_Pebble/image3.png" border="0" width="530" alt="" />
     </a>
 </div>
 
@@ -48,11 +48,11 @@ Workspaceの名称と保存場所は特に問いません。
 
 正しくImportされた場合、ナビゲーターにdConnectSDKプロジェクトのファイル一式が表示されます。
 <div>
-    <a href="img_Pebble/image4.png" target="_blank">
-        <img src="img_Pebble/image4.png" border="0" width="280" alt="" />
+    <a href="BuildManualFiles/img_Pebble/image4.png" target="_blank">
+        <img src="BuildManualFiles/img_Pebble/image4.png" border="0" width="280" alt="" />
     </a>
-    <a href="img_Pebble/image5.png" target="_blank">
-        <img src="img_Pebble/image5.png" border="0" width="280" alt="" />
+    <a href="BuildManualFiles/img_Pebble/image5.png" target="_blank">
+        <img src="BuildManualFiles/img_Pebble/image5.png" border="0" width="280" alt="" />
     </a>
 </div>
 
@@ -61,8 +61,8 @@ Workspaceの名称と保存場所は特に問いません。
 最終的にdConnectSDKとiOS Pebbleデバイスプラグインのファイル一式がナビゲーターに表示されれば完了です。
 
 <div>
-    <a href="img_Pebble/image6.png" target="_blank">
-        <img src="img_Pebble/image6.png" border="0" width="265" alt="" />
+    <a href="BuildManualFiles/img_Pebble/image6.png" target="_blank">
+        <img src="BuildManualFiles/img_Pebble/image6.png" border="0" width="265" alt="" />
     </a>
 </div>
 
@@ -83,13 +83,13 @@ buildの依存関係を解決する形でのbuildターゲットのbuild順序�
 そして作業しているXcodeのWorkspace内でのbuildターゲットの切り替え方法は、Xcodeのウィンドウの左上、RunやStopボタンの右にあるのが現在選択されているターゲットであり、そのターゲットをクリックする事で表示されるWorkspace内のbuildターゲット一覧から対象のbuildターゲットを選択する事でbuildターゲットの切り替えを行う事ができます。
 
 <div>
-    <a href="img_Pebble/image7.png" target="_blank">
-        <img src="img_Pebble/image7.png" border="0" width="326" alt="" />
+    <a href="BuildManualFiles/img_Pebble/image7.png" target="_blank">
+        <img src="BuildManualFiles/img_Pebble/image7.png" border="0" width="326" alt="" />
     </a>
 </div>
 <div>
-    <a href="img_Pebble/image8.png" target="_blank">
-        <img src="img_Pebble/image8.png" border="0" width="280" alt="" />
+    <a href="BuildManualFiles/img_Pebble/image8.png" target="_blank">
+        <img src="BuildManualFiles/img_Pebble/image8.png" border="0" width="280" alt="" />
     </a>
 </div>
 
@@ -102,13 +102,13 @@ buildの依存関係を解決する形でのbuildターゲットのbuild順序�
 更にbuildターゲットの各種build情報を表示させますが、buildターゲットの一覧が非表示の際はその一覧を表示させた上で、フレームワーク（.framework拡張子ファイル）のbuildターゲットであるDConnectSDK_frameworkを選択し各種build設定を表示します。
 
 <div>
-    <a href="img_Pebble/image9.png" target="_blank">
-        <img src="img_Pebble/image9.png" border="0" width="151" alt="" />
+    <a href="BuildManualFiles/img_Pebble/image9.png" target="_blank">
+        <img src="BuildManualFiles/img_Pebble/image9.png" border="0" width="151" alt="" />
     </a>
 </div>
 <div>
-    <a href="img_Pebble/image10.png" target="_blank">
-        <img src="img_Pebble/image10.png" border="0" width="203" alt="" />
+    <a href="BuildManualFiles/img_Pebble/image10.png" target="_blank">
+        <img src="BuildManualFiles/img_Pebble/image10.png" border="0" width="203" alt="" />
     </a>
 </div>
 
@@ -117,8 +117,8 @@ buildターゲットDConnectSDK_frameworkを選択したらBuild Phaseタブを�
 そのスクリプトの内、CONFIGURATION Build環境変数を”Debug”なり”Release”なりに設定する事でDebug・Release Buildを切り替える事ができます（何も設定されていない場合はDebug Buildになります）。<br>
 
 <div>
-    <a href="img_Pebble/image11.png" target="_blank">
-        <img src="img_Pebble/image11.png" border="0" width="320" alt="" />
+    <a href="BuildManualFiles/img_Pebble/image11.png" target="_blank">
+        <img src="BuildManualFiles/img_Pebble/image11.png" border="0" width="320" alt="" />
     </a>
 </div>
 
@@ -161,32 +161,32 @@ AppleStore からダウンロードした Pebble アプリにて、開発用の�
 
 PebbleAppは、ターミナル上でbuildします。
 <div>
-    <a href="img_Pebble/image12.png" target="_blank">
-        <img src="img_Pebble/image12.png" border="0" width="240" alt="" />
+    <a href="BuildManualFiles/img_Pebble/image12.png" target="_blank">
+        <img src="BuildManualFiles/img_Pebble/image12.png" border="0" width="240" alt="" />
     </a>
 </div>
 iOSの画面にあるPebbleをタップ
 <div>
-    <a href="img_Pebble/image13.png" target="_blank">
-        <img src="img_Pebble/image13.png" border="0" width="240" alt="" />
+    <a href="BuildManualFiles/img_Pebble/image13.png" target="_blank">
+        <img src="BuildManualFiles/img_Pebble/image13.png" border="0" width="240" alt="" />
     </a>
 </div>
 DeveloperModeを有効化
 <div>
-    <a href="img_Pebble/image14.png" target="_blank">
-        <img src="img_Pebble/image14.png" border="0" width="240" alt="" />
+    <a href="BuildManualFiles/img_Pebble/image14.png" target="_blank">
+        <img src="BuildManualFiles/img_Pebble/image14.png" border="0" width="240" alt="" />
     </a>
 </div>
 MY PEBBLEをタップ
 <div>
-    <a href="img_Pebble/image15.png" target="_blank">
-        <img src="img_Pebble/image15.png" border="0" width="240" alt="" />
+    <a href="BuildManualFiles/img_Pebble/image15.png" target="_blank">
+        <img src="BuildManualFiles/img_Pebble/image15.png" border="0" width="240" alt="" />
     </a>
 </div>
 DEVELOPERをタップ
 <div>
-    <a href="img_Pebble/image16.png" target="_blank">
-        <img src="img_Pebble/image16.png" border="0" width="240" alt="" />
+    <a href="BuildManualFiles/img_Pebble/image16.png" target="_blank">
+        <img src="BuildManualFiles/img_Pebble/image16.png" border="0" width="240" alt="" />
     </a>
 </div>
 Enabledを有効化

@@ -22,22 +22,22 @@ iOS dConnectBrowserForIOS9のBuildに必要なパッケージは以下の通り�
 iOS DeviceConnectでは複数のXcodeプロジェクトが関わってくるので、それらプロジェクトを一元管理する為の共同作業スペースとしてXcodeのWorkspaceを用意します。<br>
 DeviceConnect.xcworkspaceを使用すれば必要ありませんが、独自にビルドを行う場合は、DeviceConnect.xcworkspaceから各プロジェクトの参照を削除してください。
 <div>
-    <a href="img_dConnectBrowserForIOS9/image1.png" target="_blank">
-        <img src="img_dConnectBrowserForIOS9/image1.png" border="0" width="200" alt="" />
+    <a href="BuildManualFiles/img_dConnectBrowserForIOS9/image1.png" target="_blank">
+        <img src="BuildManualFiles/img_dConnectBrowserForIOS9/image1.png" border="0" width="200" alt="" />
     </a>
 </div>
 
 Workspaceの名称と保存場所は特に問いません。
 
 <div>
-    <a href="img_dConnectBrowserForIOS9/image2.png" target="_blank">
-        <img src="img_dConnectBrowserForIOS9/image2.png" border="0" width="234" alt="" />
+    <a href="BuildManualFiles/img_dConnectBrowserForIOS9/image2.png" target="_blank">
+        <img src="BuildManualFiles/img_dConnectBrowserForIOS9/image2.png" border="0" width="234" alt="" />
     </a>
 </div>
 
 <div>
-    <a href="img_dConnectBrowserForIOS9/image3.png" target="_blank">
-        <img src="img_dConnectBrowserForIOS9/image3.png" border="0" width="530" alt="" />
+    <a href="BuildManualFiles/img_dConnectBrowserForIOS9/image3.png" target="_blank">
+        <img src="BuildManualFiles/img_dConnectBrowserForIOS9/image3.png" border="0" width="530" alt="" />
     </a>
 </div>
 
@@ -48,16 +48,16 @@ Workspaceの名称と保存場所は特に問いません。
 つまり、以下のようなディレクトリ構造になっている必要があります。その理由として、dConnectBrowserForIOS9から、各デバイスプラグインのframwork&bundleまで相対的なパス指定が行われているためです。
 
 <div>
-    <a href="img_dConnectBrowserForIOS9/image4.png" target="_blank">
-        <img src="img_dConnectBrowserForIOS9/image4.png" border="0" width="320" alt="" />
+    <a href="BuildManualFiles/img_dConnectBrowserForIOS9/image4.png" target="_blank">
+        <img src="BuildManualFiles/img_dConnectBrowserForIOS9/image4.png" border="0" width="320" alt="" />
     </a>
 </div>
 
 dConnectBrowserForIOS9は、デバイスプラグインのFrameworkとbundleを各デバイスプラグインのbinというディレクトリに格納されているframeworkファイルとbundleファイルを参照してください。<br>
 そのため、各デバイスプラグインに更新があった場合は、buildディレクトリに生成されるframeworkやbundleをbinフォルダにコピーしなければ更新があったファイルが参照されないため、注意してください。
 <div>
-    <a href="img_dConnectBrowserForIOS9/image5.png" target="_blank">
-        <img src="img_dConnectBrowserForIOS9/image5.png" border="0" width="320" alt="" />
+    <a href="BuildManualFiles/img_dConnectBrowserForIOS9/image5.png" target="_blank">
+        <img src="BuildManualFiles/img_dConnectBrowserForIOS9/image5.png" border="0" width="320" alt="" />
     </a>
 </div>
 
@@ -65,11 +65,11 @@ dConnectBrowserForIOS9は、デバイスプラグインのFrameworkとbundleを�
 基本的には、dConnectBrowserForIOS9のプロジェクトファイルのみでも動作するが、DConnectSDKや各デバイスプラグインを一緒に編集したいといった場合は、以下のような手順でインポートを行ってください。<br>
 
 <div>
-    <a href="img_dConnectBrowserForIOS9/image6.png" target="_blank">
-        <img src="img_dConnectBrowserForIOS9/image6.png" border="0" width="280" alt="" />
+    <a href="BuildManualFiles/img_dConnectBrowserForIOS9/image6.png" target="_blank">
+        <img src="BuildManualFiles/img_dConnectBrowserForIOS9/image6.png" border="0" width="280" alt="" />
     </a>
-    <a href="img_dConnectBrowserForIOS9/image7.png" target="_blank">
-        <img src="img_dConnectBrowserForIOS9/image7.png" border="0" width="280" alt="" />
+    <a href="BuildManualFiles/img_dConnectBrowserForIOS9/image7.png" target="_blank">
+        <img src="BuildManualFiles/img_dConnectBrowserForIOS9/image7.png" border="0" width="280" alt="" />
     </a>
 </div>
 
@@ -77,8 +77,8 @@ dConnectBrowserForIOS9は、デバイスプラグインのFrameworkとbundleを�
 最終的にdConnectSDKとiOS dConnectBrowserForIOS9デバイスプラグインのファイル一式がナビゲーターに表示されれば完了です。
 
 <div>
-    <a href="img_dConnectBrowserForIOS9/image8.png" target="_blank">
-    <img src="img_dConnectBrowserForIOS9/image8.png" border="0" width="259" alt="" />
+    <a href="BuildManualFiles/img_dConnectBrowserForIOS9/image8.png" target="_blank">
+    <img src="BuildManualFiles/img_dConnectBrowserForIOS9/image8.png" border="0" width="259" alt="" />
     </a>
 </div>
 
@@ -101,8 +101,8 @@ dConnectBrowserForIOS9プロジェクトの以下の場所にObjective-C-HMTL-Pa
 　
 ### <a name="section5_1">5.1 dConnectBrowserForIOS9</a>
 <div>
-    <a href="img_dConnectBrowserForIOS9/image13.png" target="_blank">
-        <img src="img_dConnectBrowserForIOS9/image13.png" border="0" width="480" alt="" />
+    <a href="BuildManualFiles/img_dConnectBrowserForIOS9/image13.png" target="_blank">
+        <img src="BuildManualFiles/img_dConnectBrowserForIOS9/image13.png" border="0" width="480" alt="" />
     </a>
 </div>
 
@@ -111,8 +111,8 @@ dConnectBrowserForIOS9プロジェクトの以下の場所にObjective-C-HMTL-Pa
  
 ### <a name="section5_2">5.2 BookmarkShare</a>
 <div>
-    <a href="img_dConnectBrowserForIOS9/image14.png" target="_blank">
-        <img src="img_dConnectBrowserForIOS9/image14.png" border="0" width="480" alt="" />
+    <a href="BuildManualFiles/img_dConnectBrowserForIOS9/image14.png" target="_blank">
+        <img src="BuildManualFiles/img_dConnectBrowserForIOS9/image14.png" border="0" width="480" alt="" />
     </a>
 </div>
 
@@ -150,26 +150,26 @@ dConnectBrowserForIOS9では、App Groupsを使用しますので、Provisioning
 * 3.BookmarkShare:ブックマーク共有用Extension
 
 <div>
-    <a href="img_dConnectBrowserForIOS9/image11.png" target="_blank">
-        <img src="img_dConnectBrowserForIOS9/image11.png" border="0" width="321" alt="" />
+    <a href="BuildManualFiles/img_dConnectBrowserForIOS9/image11.png" target="_blank">
+        <img src="BuildManualFiles/img_dConnectBrowserForIOS9/image11.png" border="0" width="321" alt="" />
     </a>
 </div>
 
 <div>
-    <a href="img_dConnectBrowserForIOS9/image9.png" target="_blank">
-        <img src="img_dConnectBrowserForIOS9/image9.png" border="0" width="320" alt="" />
+    <a href="BuildManualFiles/img_dConnectBrowserForIOS9/image9.png" target="_blank">
+        <img src="BuildManualFiles/img_dConnectBrowserForIOS9/image9.png" border="0" width="320" alt="" />
     </a>
 </div>
 
 <div>
-    <a href="img_dConnectBrowserForIOS9/image10.png" target="_blank">
-        <img src="img_dConnectBrowserForIOS9/image10.png" border="0" width="320" alt="" />
+    <a href="BuildManualFiles/img_dConnectBrowserForIOS9/image10.png" target="_blank">
+        <img src="BuildManualFiles/img_dConnectBrowserForIOS9/image10.png" border="0" width="320" alt="" />
     </a>
 </div>
 
 <div>
-    <a href="img_dConnectBrowserForIOS9/image12.png" target="_blank">
-        <img src="img_dConnectBrowserForIOS9/image12.png" border="0" width="321" alt="" />
+    <a href="BuildManualFiles/img_dConnectBrowserForIOS9/image12.png" target="_blank">
+        <img src="BuildManualFiles/img_dConnectBrowserForIOS9/image12.png" border="0" width="321" alt="" />
     </a>
 </div>
 

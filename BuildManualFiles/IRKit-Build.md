@@ -18,21 +18,21 @@ iOS IRKitプラグインのBuildに必要なパッケージは以下の通りに
 iOS DeviceConnectでは複数のXcodeプロジェクトが関わってくるので、それらプロジェクトを一元管理する為の共同作業スペースとしてXcodeのWorkspaceを用意します。<br>
 
 <div>
-    <a href="img_IRKit/image1.png" target="_blank">
-        <img src="img_IRKit/image1.png" border="0" width="200" alt="" />
+    <a href="BuildManualFiles/img_IRKit/image1.png" target="_blank">
+        <img src="BuildManualFiles/img_IRKit/image1.png" border="0" width="200" alt="" />
     </a>
 </div>
 
 Workspaceの名称と保存場所は特に問いません。<br>
 
 <div>
-    <a href="img_IRKit/image2.png" target="_blank">
-        <img src="img_IRKit/image2.png" border="0" width="234" alt="" />
+    <a href="BuildManualFiles/img_IRKit/image2.png" target="_blank">
+        <img src="BuildManualFiles/img_IRKit/image2.png" border="0" width="234" alt="" />
     </a>
 </div>
 <div>
-    <a href="img_IRKit/image3.png" target="_blank">
-        <img src="img_IRKit/image3.png" border="0" width="530" alt="" />
+    <a href="BuildManualFiles/img_IRKit/image3.png" target="_blank">
+        <img src="BuildManualFiles/img_IRKit/image3.png" border="0" width="530" alt="" />
     </a>
 </div>
 
@@ -43,11 +43,11 @@ Workspaceの名称と保存場所は特に問いません。<br>
 
 正しくImportされた場合、ナビゲーターにdConnectSDKプロジェクトのファイル一式が表示されます。
 <div>
-    <a href="img_IRKit/image4.png" target="_blank">
-        <img src="img_IRKit/image4.png" border="0" width="280" alt="" />
+    <a href="BuildManualFiles/img_IRKit/image4.png" target="_blank">
+        <img src="BuildManualFiles/img_IRKit/image4.png" border="0" width="280" alt="" />
     </a>
-    <a href="img_IRKit/image5.png" target="_blank">
-        <img src="img_IRKit/image5.png" border="0" width="280" alt="" />
+    <a href="BuildManualFiles/img_IRKit/image5.png" target="_blank">
+        <img src="BuildManualFiles/img_IRKit/image5.png" border="0" width="280" alt="" />
     </a>
 </div>
 
@@ -56,8 +56,8 @@ Workspaceの名称と保存場所は特に問いません。<br>
 最終的にdConnectSDKとiOS IRKitデバイスプラグインのファイル一式がナビゲーターに表示されれば完了です。
 
 <div>
-    <a href="img_IRKit/image6.png" target="_blank">
-        <img src="img_IRKit/image6.png" border="0" width="200" alt="" />
+    <a href="BuildManualFiles/img_IRKit/image6.png" target="_blank">
+        <img src="BuildManualFiles/img_IRKit/image6.png" border="0" width="200" alt="" />
     </a>
 </div>
 
@@ -78,13 +78,13 @@ buildの依存関係を解決する形でのbuildターゲットのbuild順序�
 そして作業しているXcodeのWorkspace内でのbuildターゲットの切り替え方法だが、Xcodeのウィンドウの左上、RunやStopボタンの右にあるのが現在選択されているターゲットであり、そのターゲットをクリックする事で表示されるWorkspace内のbuildターゲット一覧から対象のbuildターゲットを選択する事でbuildターゲットの切り替えを行う事ができます。
 
 <div>
-    <a href="img_IRKit/image7.png" target="_blank">
-        <img src="img_IRKit/image7.png" border="0" width="326" alt="" />
+    <a href="BuildManualFiles/img_IRKit/image7.png" target="_blank">
+        <img src="BuildManualFiles/img_IRKit/image7.png" border="0" width="326" alt="" />
     </a>
 </div>
 <div>
-    <a href="img_IRKit/image8.png" target="_blank">
-        <img src="img_IRKit/image8.png" border="0" width="300" alt="" />
+    <a href="BuildManualFiles/img_IRKit/image8.png" target="_blank">
+        <img src="BuildManualFiles/img_IRKit/image8.png" border="0" width="300" alt="" />
     </a>
 </div>
 
@@ -98,13 +98,13 @@ buildを行うにはRunボタンを押すか、ショートカット⌘+Bを使�
 更にbuildターゲットの各種build情報を表示させるが、buildターゲットの一覧が非表示の際はその一覧を表示させた上で、フレームワーク（.framework拡張子ファイル）のbuildターゲットであるDConnectSDK_frameworkを選択し各種build設定を表示してください。
 
 <div>
-    <a href="img_IRKit/image9.png" target="_blank">
-        <img src="img_IRKit/image9.png" border="0" width="151" alt="" />
+    <a href="BuildManualFiles/img_IRKit/image9.png" target="_blank">
+        <img src="BuildManualFiles/img_IRKit/image9.png" border="0" width="151" alt="" />
     </a>
 </div>
 <div>
-    <a href="img_IRKit/image10.png" target="_blank">
-        <img src="img_IRKit/image10.png" border="0" width="203" alt="" />
+    <a href="BuildManualFiles/img_IRKit/image10.png" target="_blank">
+        <img src="BuildManualFiles/img_IRKit/image10.png" border="0" width="203" alt="" />
     </a>
 </div>
 
@@ -113,8 +113,8 @@ buildターゲットDConnectSDK_frameworkを選択したらBuild Phaseタブを�
 そのスクリプトの内、CONFIGURATION build環境変数を”Debug”なり”Release”なりに設定する事でDebug・Release buildを切り替える事ができます（何も設定されていない場合はDebug buildになります）。<br>
 
 <div>
-    <a href="img_IRKit/image11.png" target="_blank">
-        <img src="img_IRKit/image11.png" border="0" width="474" alt="" />
+    <a href="BuildManualFiles/img_IRKit/image11.png" target="_blank">
+        <img src="BuildManualFiles/img_IRKit/image11.png" border="0" width="474" alt="" />
     </a>
 </div>
 
@@ -150,7 +150,7 @@ IRKitでは、API Keyを取得しなければなりません。<br>
 
 プロジェクトのResourcesのdConnectDeviceIRKit-Info.plistの以下の部分を書き換える必要があります。
 <div>
-    <a href="img_IRKit/image12.png" target="_blank">
-        <img src="img_IRKit/image12.png" border="0" width="640" alt="" />
+    <a href="BuildManualFiles/img_IRKit/image12.png" target="_blank">
+        <img src="BuildManualFiles/img_IRKit/image12.png" border="0" width="640" alt="" />
     </a>
 </div>

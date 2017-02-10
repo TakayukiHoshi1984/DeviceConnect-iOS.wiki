@@ -1,4 +1,3 @@
-
 ## 目次
 * [1. Buildに必要なパッケージ](#section1)
    * [1.1. Device Connect SDK](#section1.1)
@@ -32,21 +31,21 @@ iOS LinkingデバイスプラグインのBuildに必要なパッケージは以�
 iOS DeviceConnectでは複数のXcodeプロジェクトが関わってくるため、それらプロジェクトを一元管理する為の共同作業スペースとしてXcodeのWorkspaceを用意します。
 
 <div>
-    <a href="img_Linking/image01.png" target="_blank">
-    	<img src="img_Linking/image01.png" border="0" width="240" alt="" />
+    <a href="BuildManualFiles/img_Linking/image01.png" target="_blank">
+    	<img src="BuildManualFiles/img_Linking/image01.png" border="0" width="240" alt="" />
     </a>
 </div>
 
 Workspaceの名称と保存場所は特に問いません。
 
 <div>
-    <a href="img_Linking/image02.png" target="_blank">
-    	<img src="img_Linking/image02.png" border="0"width="240" alt="" />
+    <a href="BuildManualFiles/img_Linking/image02.png" target="_blank">
+    	<img src="BuildManualFiles/img_Linking/image02.png" border="0"width="240" alt="" />
     </a>
 </div>
 <div>
-    <a href="img_Linking/image03.png" target="_blank">
-    	<img src="img_Linking/image03.png" border="0" width="320" alt="" />
+    <a href="BuildManualFiles/img_Linking/image03.png" target="_blank">
+    	<img src="BuildManualFiles/img_Linking/image03.png" border="0" width="320" alt="" />
     </a>
 </div>
 
@@ -62,8 +61,8 @@ Workspaceの名称と保存場所は特に問いません。
 
 最終的にDConnectSDK、DCMDevicePluginSDKとiOS Linkingデバイスプラグインのファイル一式がナビゲーターに表示されれば完了です。
 <div>
-    <a href="img_Linking/image04.png" target="_blank">
-    	<img src="img_Linking/image04.png" border="0" width="253" alt="" />
+    <a href="BuildManualFiles/img_Linking/image04.png" target="_blank">
+    	<img src="BuildManualFiles/img_Linking/image04.png" border="0" width="253" alt="" />
     </a>
 </div>
 
@@ -83,8 +82,8 @@ Workspaceの名称と保存場所は特に問いません。
 
 Release.zipを解凍し、できたReleaseディレクトリごと、{レポジトリフォルダ}/dConnectDevicePlugin/dConnectDeviceLinking/Libsにコピーします。
 <div>
-    <a href="img_Linking/image05.png" target="_blank">
-    	<img src="img_Linking/image05.png" border="0" width="253" alt="" />
+    <a href="BuildManualFiles/img_Linking/image05.png" target="_blank">
+    	<img src="BuildManualFiles/img_Linking/image05.png" border="0" width="253" alt="" />
     </a>
 </div>
 
@@ -103,13 +102,13 @@ buildの依存関係を解決する形でのbuildターゲットのbuild順序�
 
 そして作業しているXcodeのWorkspace内でのbuildターゲットの切り替え方法は、Xcodeのウィンドウの左上、RunやStopボタンの右にあるのが現在選択されているターゲットであり、そのターゲットをクリックする事で表示されるWorkspace内のbuildターゲット一覧から対象のbuildターゲットを選択する事でbuildターゲットの切り替えを行う事ができます。
 <div>
-    <a href="img_Linking/image06.png" target="_blank">
-    	<img src="img_Linking/image06.png" border="0" width="326" alt="" />
+    <a href="BuildManualFiles/img_Linking/image06.png" target="_blank">
+    	<img src="BuildManualFiles/img_Linking/image06.png" border="0" width="326" alt="" />
     </a>
 </div>
 <div>
-    <a href="img_Linking/image07.png" target="_blank">
-    	<img src="img_Linking/image07.png" border="0" width="380" alt="" />
+    <a href="BuildManualFiles/img_Linking/image07.png" target="_blank">
+    	<img src="BuildManualFiles/img_Linking/image07.png" border="0" width="380" alt="" />
     </a>
 </div>
 
@@ -122,8 +121,8 @@ buildの依存関係を解決する形でのbuildターゲットのbuild順序�
 更にbuildターゲットの各種build情報を表示させるが、buildターゲットの一覧が非表示の際はその一覧を表示させた上で、フレームワーク（.framework拡張子ファイル）のbuildターゲットであるDConnectSDK_frameworkを選択し各種build設定を表示します。
 
 <div>
-    <a href="img_Linking/image08.png" target="_blank">
-    	<img src="img_Linking/image08.png" border="0" width="320" alt="" />
+    <a href="BuildManualFiles/img_Linking/image08.png" target="_blank">
+    	<img src="BuildManualFiles/img_Linking/image08.png" border="0" width="320" alt="" />
     </a>
 </div>
 
@@ -132,8 +131,8 @@ buildターゲットDConnectSDK_frameworkを選択したらBuild Phaseタブを�
 そのスクリプトの内、CONFIGURATION 環境変数を”Debug”なり”Release”なりに設定する事でDebug・Release buildを切り替える事ができます（何も設定されていない場合はDebug buildになります）。
 
 <div>
-    <a href="img_Linking/image09.png" target="_blank">
-    	<img src="img_Linking/image09.png" border="0" width="480" alt="" />
+    <a href="BuildManualFiles/img_Linking/image09.png" target="_blank">
+    	<img src="BuildManualFiles/img_Linking/image09.png" border="0" width="480" alt="" />
     </a>
 </div>
 

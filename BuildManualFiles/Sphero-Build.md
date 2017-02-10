@@ -19,19 +19,19 @@ iOS SpheroプラグインのBuildに必要なパッケージは以下の通り�
 iOS DeviceConnectでは複数のXcodeプロジェクトが関わってくるので、それらプロジェクトを一元管理する為の共同作業スペースとしてXcodeのWorkspaceを用意します。<br>
 
 <div>
-    <a href="img_Sphero/image1.png" target="_blank">
-        <img src="img_Sphero/image1.png" border="0" width="200" alt="" />
+    <a href="BuildManualFiles/img_Sphero/image1.png" target="_blank">
+        <img src="BuildManualFiles/img_Sphero/image1.png" border="0" width="200" alt="" />
     </a>
 </div>
 Workspaceの名称と保存場所は特に問いません。
 <div>
-    <a href="img_Sphero/image2.png" target="_blank">
-        <img src="img_Sphero/image2.png" border="0" width="234" alt="" />
+    <a href="BuildManualFiles/img_Sphero/image2.png" target="_blank">
+        <img src="BuildManualFiles/img_Sphero/image2.png" border="0" width="234" alt="" />
     </a>
 </div>
 <div>
-    <a href="img_Sphero/image3.png" target="_blank">
-        <img src="img_Sphero/image3.png" border="0" width="530" alt="" />
+    <a href="BuildManualFiles/img_Sphero/image3.png" target="_blank">
+        <img src="BuildManualFiles/img_Sphero/image3.png" border="0" width="530" alt="" />
     </a>
 </div>
 
@@ -43,11 +43,11 @@ Workspaceの名称と保存場所は特に問いません。
 正しくImportされた場合、ナビゲーターにdConnectSDKプロジェクトのファイル一式が表示されます。
 
 <div>
-    <a href="img_Sphero/image4.png" target="_blank">
-        <img src="img_Sphero/image4.png" border="0" width="280" alt="" />
+    <a href="BuildManualFiles/img_Sphero/image4.png" target="_blank">
+        <img src="BuildManualFiles/img_Sphero/image4.png" border="0" width="280" alt="" />
     </a>
-    <a href="img_Sphero/image5.png" target="_blank">
-        <img src="img_Sphero/image5.png" border="0" width="280" alt="" />
+    <a href="BuildManualFiles/img_Sphero/image5.png" target="_blank">
+        <img src="BuildManualFiles/img_Sphero/image5.png" border="0" width="280" alt="" />
     </a>
 </div>
 
@@ -56,8 +56,8 @@ Workspaceの名称と保存場所は特に問いません。
 最終的にdConnectSDKとiOS Spheroデバイスプラグインのファイル一式がナビゲーターに表示されれば完了です。
 
 <div>
-    <a href="img_Sphero/image6.png" target="_blank">
-        <img src="img_Sphero/image6.png" border="0" width="259" alt="" />
+    <a href="BuildManualFiles/img_Sphero/image6.png" target="_blank">
+        <img src="BuildManualFiles/img_Sphero/image6.png" border="0" width="259" alt="" />
     </a>
 </div>
 
@@ -79,13 +79,13 @@ Buildの依存関係を解決する形でのBuildターゲットのBuild順序�
 そして作業しているXcodeのWorkspace内でのBuildターゲットの切り替え方法だが、Xcodeのウィンドウの左上、RunやStopボタンの右にあるのが現在選択されているターゲットであり、そのターゲットをクリックする事で表示されるWorkspace内のBuildターゲット一覧から対象のBuildターゲットを選択する事でBuildターゲットの切り替えを行う事がでます。
 
 <div>
-    <a href="img_Sphero/image7.png" target="_blank">
-        <img src="img_Sphero/image7.png" border="0" width="326" alt="" />
+    <a href="BuildManualFiles/img_Sphero/image7.png" target="_blank">
+        <img src="BuildManualFiles/img_Sphero/image7.png" border="0" width="326" alt="" />
     </a>
 </div>
 <div>
-    <a href="img_Sphero/image8.png" target="_blank">
-        <img src="img_Sphero/image8.png" border="0" width="468" alt="" />
+    <a href="BuildManualFiles/img_Sphero/image8.png" target="_blank">
+        <img src="BuildManualFiles/img_Sphero/image8.png" border="0" width="468" alt="" />
     </a>
 </div>
 
@@ -98,13 +98,13 @@ Buildの依存関係を解決する形でのBuildターゲットのBuild順序�
 更にBuildターゲットの各種Build情報を表示させますが、Buildターゲットの一覧が非表示の際はその一覧を表示させた上で、フレームワーク（.framework拡張子ファイル）のBuildターゲットであるDConnectSDK_frameworkを選択し各種Build設定を表示します。 
 
 <div>
-    <a href="img_Sphero/image9.png" target="_blank">
-        <img src="img_Sphero/image9.png" border="0" width="151" alt="" />
+    <a href="BuildManualFiles/img_Sphero/image9.png" target="_blank">
+        <img src="BuildManualFiles/img_Sphero/image9.png" border="0" width="151" alt="" />
     </a>
 </div>
 <div>
-    <a href="img_Sphero/image10.png" target="_blank">
-        <img src="img_Sphero/image10.png" border="0" width="203" alt="" />
+    <a href="BuildManualFiles/img_Sphero/image10.png" target="_blank">
+        <img src="BuildManualFiles/img_Sphero/image10.png" border="0" width="203" alt="" />
     </a>
 </div>
 
@@ -113,8 +113,8 @@ BuildターゲットDConnectSDK_frameworkを選択したらBuild Phaseタブを�
 そのスクリプトの内、CONFIGURATION BUILD環境変数を”Debug”なり”Release”なりに設定する事でDebug・Release Buildを切り替える事ができます（何も設定されていない場合はDebug Buildになります）。<br>
 
 <div>
-    <a href="img_Sphero/image11.png" target="_blank">
-    <img src="img_Sphero/image11.png" border="0" width="474" alt="" />
+    <a href="BuildManualFiles/img_Sphero/image11.png" target="_blank">
+    <img src="BuildManualFiles/img_Sphero/image11.png" border="0" width="474" alt="" />
     </a>
 </div>
 
@@ -164,7 +164,7 @@ Buildに失敗する場合は設定ミスの可能性があるので確認して
 そして、「Supporting Files」フォルダにある「{{アプリ名}}-Info.plist」ファイルに以下のように属性を追加しなければなりません。
 
 <div>
-    <a href="img_Sphero/image12.png" target="_blank">
-        <img src="img_Sphero/image12.png" border="0" width="557" alt="" />
+    <a href="BuildManualFiles/img_Sphero/image12.png" target="_blank">
+        <img src="BuildManualFiles/img_Sphero/image12.png" border="0" width="557" alt="" />
     </a>
 </div>
