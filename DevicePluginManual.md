@@ -1,5 +1,4 @@
 
-
 ## 目次
 * [1.はじめに](#section1)
 * [2. DeviceConnectについて](#section2)
@@ -20,17 +19,17 @@
     * [7.2.1 info項目](#section7.2.1)
     * [7.2.2 paths項目](#section7.2.2)
 
-## <a name="section1">1. はじめに<br>
+## <a name="section1">1. はじめに</a>
 本ドキュメントは、DeviceConnect API 2.0を用いてiOSデバイスプラグインを開発する方法について解説しています。<br>
 iOSそしてObjective-Cに関する一般的な知識を保持している事を前提に解説していきます。<br>
 
-## <a name="section2">2. DeviceConnectについて<br>
+## <a name="section2">2. DeviceConnectについて</a>
 DeviceConnectとは、RESTfulコンセプトを用いて通信先への命令送信や、通信元と通信先の間でのデータ送受信を可能とするプロトコルです。<br>
 各処理にはProfileという形でURIが割り振られ、そのURIに対しHTTPでアクセスしたり、AndroidやiOSなどのプラットフォーム毎に定められたメッセージ通信プロトコルでアクセスしたりする事で処理を行います。<br>
 
 またDeviceConnectにおけるデバイスプラグインとは、DeviceConnectプロトコルに従って作られた処理のリクエストメッセージを受け取って解釈し、実デバイスに対し適切な処理を行わせ、得られた結果をDeviceConnectに従ったレスポンスメッセージとして返却する様な、デバイスとのやり取りを実質的に担うモジュールとなります。<br>
 
-## <a name="section3">3. 前準備
+## <a name="section3">3. 前準備</a>
 [まず事前にiOS版DeviceConnect一式をダウンロードしてください。](https://github.com/DeviceConnect/DeviceConnect-iOS/wiki/DevicePluginTutorial.zip)<br>
 DeviceConnect一式が入ったディレクトリで、このチュートリアルで特に取り扱う物は以下になります。<br>
 
@@ -46,13 +45,13 @@ DeviceConnect一式が入ったディレクトリで、このチュートリア�
 もしお手元にdConnectDevicePlugin以下にあるデバイスプラグインの対応デバイスがあるのでしたら、DeviceConnect対応アプリでデバイスに様々な処理を行わせてみるのも楽しいかもしれません。<br>
 そしてDeviceConnectプロトコルのコンセプトを理解し、様々なデバイスとプログラムスキルに恵まれた方々は是非、新たなDeviceConnect対応アプリ、そしてDeviceConnectデバイスプラグインの開発に挑戦してみてください。<br>
 
-## <a name="section4">4. Get Started<br>
+## <a name="section4">4. Get Started</a>
 
 デバイスプラグイン、そして簡単なDeviceConnect対応アプリを作成・開発するための環境を1から整えるのは簡単な作業ではありません。<br>
 そのため、まずは既に出来上がった作成・開発環境の見本から触れてみてください。<br>
 そうすることでデバイスプラグイン開発における最終的な終着点、作成・開発を行う為に必要な物事とは何かを掴めるはずです。<br>
 
-### <a name="section4.1">4.1. 開発用ワークスペースのチェック
+### <a name="section4.1">4.1. 開発用ワークスペースのチェック</a>
 第2節で挙げたDeviceConnectTutorialには開発用ワークスペースのサンプルが入っています。<br>
 まずXcodeワークスペースであるDeviceConnectDev.xcworkspaceを開いてください。<br>
 開くと以下の様にExampleDevicePluginそしてDevicePluginUIDemoプロジェクトが既にプロジェクトナビゲーターに追加されているのが確認できる筈です。<br>
@@ -63,7 +62,7 @@ ExampleDevicePluginはこのチュートリアルで取り扱うことになる�
 <img src="img_DevicePluginManual/image1.png" border="0"
  width="500" height="297" alt="" /></a><br>
 
-### <a name="section4.2">4.2. ビルドからデモアプリ起動まで<br>
+### <a name="section4.2">4.2. ビルドからデモアプリ起動まで</a>
 DConnectSDKのフレームワークやバンドルは既に同梱してあり、各プロジェクトで既に参照済みとなっています。<br>
 ここでやる事はExampleDevicePluginそしてDevicePluginUIDemoプロジェクトの必要な各ビルドターゲットのビルドです。<br>
 ビルドに際して各ビルドターゲットの依存関係を解決する必要がありますが、既にその対処は済ませてあります。<br>そして依存関係を解決する順番でのビルドは以下の様になります。<br>
@@ -101,10 +100,10 @@ ExampleDevicePluginはデバイスと連携させることなく、SystemやServ
 このアプリではDeviceConnectのセキュリティ機構であるLocal OAuth認証を必要とする場面、例えばVibrationでデバイスを振動させたり、Settingsで日時変更をしたりなどのユーザ認証が必要な場面を用意していません。<br>
 更に詳細なアプリ作成、Local OAuth認証の使い方を知りたい場合は、HTML5/Android/iOSアプリチュートリアルを参照してください。<br>
 
-### <a name="section4.3">4.3. ExampleDevicePluginの説明<br>
+### <a name="section4.3">4.3. ExampleDevicePluginの説明</a>
 ここでは、ExampleDevicePluginの構成について簡単に説明します。<br>
 
-#### <a name="section4.3.1">4.3.1. ディレクトリ構造<br>
+#### <a name="section4.3.1">4.3.1. ディレクトリ構造</a>
 <a href="img_DevicePluginManual/image5.png" target="_blank">
 <img src="img_DevicePluginManual/image5.png" border="0"
  width="500" height="371" alt="" /></a><br>
@@ -114,12 +113,12 @@ ExampleDevicePluginはデバイスと連携させることなく、SystemやServ
 　「公開するヘッダー」は、デバイスプラグインが拡張プロファイルという独自に定義したプロファイルを公開する場合にヘッダーファイルを配置します。<br>
 DeviceConnectでは、「DConnectProfile」を継承することによって独自のプロファイルを作成することが出来ます。<br>
 
-#### <a name="section4.3.2">4.3.2. Classesディレクトリ<br>
+#### <a name="section4.3.2">4.3.2. Classesディレクトリ</a>
 Classesディレクトリには、作成するデバイスプラグインのソースコードがおかれています。<br>
 例えば、デバイスプラグインが実現する機能である各種プロファイルのmファイル、それらプロファイルを登録するデバイスプラグインのmファイル、そして設定画面UIやその他の画面UIを制御する機能を持つmファイルを配置したりします。<br>
 　基本的に、Classesディレクトリ内ではディレクトリの制限は特にありませんので各自わかりやすいように配置してみてください。<br>
 
-##### <a name="section4.3.2.1">4.3.2.1 ExampleBatteryProfile
+##### <a name="section4.3.2.1">4.3.2.1 ExampleBatteryProfile</a>
 ここで、バッテリーの機能を提供するプロファイル実装であるExampleBatteryProfileの仕組みを見てみましょう。<br>
 基本的な仕組みはAndroidなどプラットフォームを問わず同じで、プラグインを継承し用意されているメソッド(addGetPath,addPostPath,addPutPath,addDeletePath)を利用してデバイスプラグインの機能を実装します。<br>
 DeviceConnectの標準プロファイルであるBatteryやDeviceOrientationなどのモック実装が用意されているので、必要なプロファイルがあれば各自そのプロファイルを実装したクラスを再利用して役立ててください。<br>
@@ -158,9 +157,9 @@ DeviceConnectの標準プロファイルであるBatteryやDeviceOrientationな�
 
 @end
 
-````
+```
 
-##### <a name="section4.3.2.2">4.3.2.2 ExampleDevicePlugin<br>
+##### <a name="section4.3.2.2">4.3.2.2 ExampleDevicePlugin</a>
 ExampleDevicePluginは、DConnectDevicePluginを継承しており、そのmファイルの中のinitメソッドの中で以下のようにaddServiceすることによって必要なサービスを登録することができます。この例では最初からサービスを認識させるためにinitで実行していますが、デバイスを接続した時にサービスを認識させる場合は、そのタイミングでaddServiceを実行して下さい。<br>
 SystemプロファイルはここでaddProfileメソッドで登録します。<br>
 
@@ -182,9 +181,9 @@ SystemプロファイルはここでaddProfileメソッドで登録します。<
 
     return self;
 }
-````
+```
 
-##### <a name="section4.3.2.3">4.3.2.3 ExampleService<br>
+##### <a name="section4.3.2.3">4.3.2.3 ExampleService</a>
 ExampleServiceは、DConnectServiceを継承しており、そのmファイルの中のinitメソッドの中で以下のようにaddProfileすることによって必要なプロファイルを追加することができます。<br>
 プロファイルを実装した際、addProfileメソッドで登録を行わない限りDeviceConnectでそのプロファイルが認識されませんので気をつけてください。<br>
 
@@ -212,9 +211,9 @@ ExampleServiceは、DConnectServiceを継承しており、そのmファイル�
 
     return self;
 }
-````
+```
 
-## <a name="section5">5. デバイスプラグイン開発用プロジェクトの作り方
+## <a name="section5">5. デバイスプラグイン開発用プロジェクトの作り方</a>
 デバイスプラグインは、Framework(Cocoa Touch Static Library)として作成します。<br>
 
 <a href="img_DevicePluginManual/image8.png" target="_blank">
@@ -232,14 +231,14 @@ ResourcesやClassesといったディレクトリの作成の仕方などは、F
 　デバイスプラグインは、Frameworkとして作成しますが、設定画面などのResourcesディレクトリにあるファイルに関してはBundleファイルとしてUIアプリに同梱します。<br>
 Bundleに関してもiOSの基本的な知識になりますので、このマニュアルでは解説を割愛します。<br>
 　
-## <a name="section6">6. 多言語化
+## <a name="section6">6. 多言語化</a>
 デバイスプラグイン側でプラグイン名などの文字列やUIを多言語化する場合は、Resourcesファイルに各言語の文字列を定義したLocalizable.stringsファイルを作成したり、各言語用にローカライズされた設定画面用UIのStoryboardを作成したりして、それらを同梱したBundleファイルを用意、アプリ側で状況に応じて読み込むようにしてください。<br>
 　デバイスプラグインで用意した特定言語のリソースが利用されるには、UIアプリ側も同じ言語で多言語化されていなければなりませんので注意してください。<br>
 
-## <a name="section7">7. 独自プロファイル<br>
+## <a name="section7">7. 独自プロファイル</a>
 DConnectSDKにあらかじめ実装されていない新規プロファイルを作成したいときはこの説明を参考に実装して下さい。まずプロファイルクラスを作成してAPIを実装します。次にAPI引数の条件設定（必須／任意、有効範囲など）をJSONファイルを作成して定義します。
 
-### <a name="section7.1">7.1. ExamplePressureProfileクラスの実装<br>
+### <a name="section7.1">7.1. ExamplePressureProfileクラスの実装</a>
 独自プロファイルの実装は、Androidと同様にDConnectProfileクラスを継承します。<br>
 ここではExamplePressureProfileクラスを作成します。<br>
 独自プロファイルの場合も、APIの実装は同じですのでaddGetPath,addPostPath,addPutPath,addDeletePathを使って実装して下さい。<br>
@@ -342,12 +341,13 @@ DConnectSDKにあらかじめ実装されていない新規プロファイルを
 - (NSString *)profileName {
     return @"pressure";
 }
-````
+```
 
-### <a name="section7.2">7.2. ExamplePressureProfileのJSONファイルの実装<br>
+### <a name="section7.2">7.2. ExamplePressureProfileのJSONファイルの実装</a>
 API引数の条件設定（必須／任意、有効範囲など）をJSONファイルを作成して定義します。<br>
 JSONファイル内容は下記の通りで、Swagger仕様に準拠しています。<br>
 主要項目の”info”と”paths”については以降の項目で説明します。<br>
+
 ```json
 {
     "swagger": "2.0",
@@ -485,14 +485,15 @@ JSONファイル内容は下記の通りで、Swagger仕様に準拠していま
         }
     }
 }
-````
+```
 
-#### <a name="section7.2.1">7.2.1. info項目<br>
+#### <a name="section7.2.1">7.2.1. info項目</a>
 JSONファイルの第一階層の”info”は、プロファイルのtitleやversionなどを記述して下さい。<br>
 
-#### <a name="section7.2.1">7.2.1. paths項目<br>
+#### <a name="section7.2.1">7.2.1. paths項目</a>
 JSONファイルの第一階層の”paths”は、API毎のパラメータ項目について、必須／任意であるか、設定範囲（最小値、最大値、最小文字数、最大文字数など）を記述します。
 まず、APIの指定ですが、下記のように”paths”直下のkey値はAPIパスを示し、その下の階層のkey値はHTTPメソッドを示しています。
+
 ```javascript
 {
     "paths": {
@@ -512,9 +513,10 @@ JSONファイルの第一階層の”paths”は、API毎のパラメータ項�
         }
     }
 }
-````
+```
 
 各APIのパラメータ条件は、以下の例のように定義します。<br>
+
 ```javascript
             "get": {
                 "x-type": "one-shot",      // ”one-shot”または”event”
@@ -535,14 +537,17 @@ JSONファイルの第一階層の”paths”は、API毎のパラメータ項�
                     }
                 }
             },
-````
+```
+
 “name” は、パラメータ名を設定します。<br>
 “in”は、クエリとして渡す値の場合は”query”を、入力フォームから渡された値の場合は”formData”を設定して下さい。<br>
 “required”は、このパラメータが必須項目の場合はtrueを、必須項目ではない場合はfalseを設定して下さい。<br>
 “type”は、パラメータに指定できる値の種類を設定します。設定できるのは”string”,”number”,”integer”,”boolean”等です。<br>
 
 type毎の設定例をまとめましたので、こちらを参考に設定して下さい。<br>
+
 `stringの場合`
+
 ```javascript
                     {
                         "name": "serviceId",
@@ -557,8 +562,10 @@ type毎の設定例をまとめましたので、こちらを参考に設定し�
                         "type": "string",
                         "enum": ["in", "out"]
                     },
-````
+```
+
 `numberの場合`
+
 ```javascript
                     {
                         "name": "angle",
@@ -568,8 +575,10 @@ type毎の設定例をまとめましたので、こちらを参考に設定し�
                         "minimum": 0,
                         "maximum": 360
                     },
-````
+```
+
 `integerの場合`
+
 ```javascript
                     {
                         "name": "temperaturevalue",
@@ -579,8 +588,10 @@ type毎の設定例をまとめましたので、こちらを参考に設定し�
                         "minimum": 0,
                         "maximum": 50
                     }
-````
+```
+
 `4.booleanの場合`
+
 ```javascript
                     {
                         "name": "airflowauto",
@@ -588,4 +599,4 @@ type毎の設定例をまとめましたので、こちらを参考に設定し�
                         "required": false,
                         "type": "boolean"
                     }
-````
+```
