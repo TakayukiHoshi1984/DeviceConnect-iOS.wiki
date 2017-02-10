@@ -1,4 +1,3 @@
-
 ## 目次
 * [1. Buildに必要なパッケージ](#section1)
    * [1.1. Device Connect SDK](#section1.1)
@@ -54,8 +53,8 @@ dConnectDeviceAWSIoT.xcworkspaceというワークスペースができて入れ
 
 最終的にDConnectSDK、PodsとiOS AWSIoTデバイスプラグインのファイル一式がナビゲーターに表示されれば完了です。
 <div>
-    <a href="img_AWSIoT/image04.png" target="_blank">
-    	<img src="img_AWSIoT/image04.png" border="0" width="480" alt="" />
+    <a href="BuildManualFiles/img_AWSIoT/image04.png" target="_blank">
+    	<img src="BuildManualFiles/img_AWSIoT/image04.png" border="0" width="480" alt="" />
     </a>
 </di>
 
@@ -74,13 +73,13 @@ buildの依存関係を解決する形でのbuildターゲットのbuild順序�
 そして作業しているXcodeのWorkspace内でのbuildターゲットの切り替え方法は、Xcodeのウィンドウの左上、RunやStopボタンの右にあるのが現在選択されているターゲットであり、そのターゲットをクリックする事で表示されるWorkspace内のbuildターゲット一覧から対象のbuildターゲットを選択する事でbuildターゲットの切り替えを行う事ができます。
 
 <div>
-    <a href="img_AWSIoT/image05.png" target="_blank">
-    	<img src="img_AWSIoT/image05.png" border="0" width="326" alt="" />
+    <a href="BuildManualFiles/img_AWSIoT/image05.png" target="_blank">
+    	<img src="BuildManualFiles/img_AWSIoT/image05.png" border="0" width="326" alt="" />
     </a>
 </div>
 <div>
-    <a href="img_AWSIoT/image06.png" target="_blank">
-    	<img src="img_AWSIoT/image06.png" border="0" width="468" alt="" />
+    <a href="BuildManualFiles/img_AWSIoT/image06.png" target="_blank">
+    	<img src="BuildManualFiles/img_AWSIoT/image06.png" border="0" width="468" alt="" />
     </a>
 </div>
 
@@ -93,8 +92,8 @@ buildの依存関係を解決する形でのbuildターゲットのbuild順序�
 更にbuildターゲットの各種build情報を表示させるが、buildターゲットの一覧が非表示の際はその一覧を表示させた上で、フレームワーク（.framework拡張子ファイル）のbuildターゲットであるDConnectSDK_frameworkを選択し各種build設定を表示します。
 
 <div>
-    <a href="img_Linking/image08.png" target="_blank">
-    	<img src="img_Linking/image08.png" border="0" width="320" alt="" />
+    <a href="BuildManualFiles/img_Linking/image08.png" target="_blank">
+    	<img src="BuildManualFiles/img_Linking/image08.png" border="0" width="320" alt="" />
     </a>
 </div>
 
@@ -102,8 +101,8 @@ buildターゲットDConnectSDK_frameworkを選択したらBuild Phaseタブを�
 そのスクリプトの内、CONFIGURATION 環境変数を”Debug”なり”Release”なりに設定する事でDebug・Release buildを切り替える事ができます（何も設定されていない場合はDebug buildになります）。
 
 <div>
-    <a href="img_Linking/image09.png" target="_blank">
-    	<img src="img_Linking/image09.png" border="0" width="540" alt="" />
+    <a href="BuildManualFiles/img_Linking/image09.png" target="_blank">
+    	<img src="BuildManualFiles/img_Linking/image09.png" border="0" width="540" alt="" />
     </a>
 </div>
 

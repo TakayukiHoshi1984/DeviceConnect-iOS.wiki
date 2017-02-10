@@ -29,16 +29,16 @@ iOS AllJoynプラグインのBuildに必要なパッケージは以下の通り�
 1）<a href="https://allseenalliance.org/framework/download">AllJoyn公式ダウンロードページ</a>より、iOS AllJoyn SDKをダウンロードする。
 
 <div>
-    <a href="img_AllJoyn/image12.png" target="_blank">
-        <img src="img_AllJoyn/image12.png" border="0" width="480" alt="" />
+    <a href="BuildManualFiles/img_AllJoyn/image12.png" target="_blank">
+        <img src="BuildManualFiles/img_AllJoyn/image12.png" border="0" width="480" alt="" />
     </a>
 </div>
  
 2)ダウンロードした/build/darwinディレクトリを/dConnectDevicePlugin/dConnectDeviceAllJoyn/deps/AllJoyn直下にコピーする。
 
 <div>
-    <a href="img_AllJoyn/image13.png" target="_blank">
-        <img src="img_AllJoyn/image13.png" border="0" width="540" alt="" />
+    <a href="BuildManualFiles/img_AllJoyn/image13.png" target="_blank">
+        <img src="BuildManualFiles/img_AllJoyn/image13.png" border="0" width="540" alt="" />
     </a>
 </div>
 
@@ -59,8 +59,8 @@ pod install
 以下のディレクトリにlibcrypto.aとlibssl.aが生成されれば成功。
 
 <div>
-    <a href="img_AllJoyn/image14.png" target="_blank">
-        <img src="img_AllJoyn/image14.png" border="0" width="480" alt="" />
+    <a href="BuildManualFiles/img_AllJoyn/image14.png" target="_blank">
+        <img src="BuildManualFiles/img_AllJoyn/image14.png" border="0" width="480" alt="" />
     </a>
 </div>
 
@@ -69,22 +69,22 @@ pod install
 iOS DeviceConnectでは複数のXcodeプロジェクトが関わってくるため、それらプロジェクトを一元管理する為の共同作業スペースとしてXcodeのWorkspaceを用意します。
 
 <div>
-    <a href="img_AllJoyn/image1.png" target="_blank">
-        <img src="img_AllJoyn/image1.png" border="0" width="180" alt="" />
+    <a href="BuildManualFiles/img_AllJoyn/image1.png" target="_blank">
+        <img src="BuildManualFiles/img_AllJoyn/image1.png" border="0" width="180" alt="" />
     </a>
 </div>
 
 Workspaceの名称と保存場所は特に問いません。
 
 <div>
-    <a href="img_AllJoyn/image2.png" target="_blank">
-        <img src="img_AllJoyn/image2.png" border="0" width="180" alt="" />
+    <a href="BuildManualFiles/img_AllJoyn/image2.png" target="_blank">
+        <img src="BuildManualFiles/img_AllJoyn/image2.png" border="0" width="180" alt="" />
     </a>
 </div>
 
 <div>
-    <a href="img_AllJoyn/image3.png" target="_blank">
-        <img src="img_AllJoyn/image3.png" border="0" width="530" alt="" />
+    <a href="BuildManualFiles/img_AllJoyn/image3.png" target="_blank">
+        <img src="BuildManualFiles/img_AllJoyn/image3.png" border="0" width="530" alt="" />
     </a>
 </div>
 
@@ -96,19 +96,19 @@ Workspaceの名称と保存場所は特に問いません。
 正しくImportされた場合、ナビゲーターにDConnectSDKプロジェクトのファイル一式が表示されます。
 
 <div>
-    <a href="img_AllJoyn/image4.png" target="_blank">
-        <img src="img_AllJoyn/image4.png" border="0" width="240" alt="" />
+    <a href="BuildManualFiles/img_AllJoyn/image4.png" target="_blank">
+        <img src="BuildManualFiles/img_AllJoyn/image4.png" border="0" width="240" alt="" />
     </a>
-    <a href="img_AllJoyn/image5.png" target="_blank">
-        <img src="img_AllJoyn/image5.png" border="0" width="240" alt="" />
+    <a href="BuildManualFiles/img_AllJoyn/image5.png" target="_blank">
+        <img src="BuildManualFiles/img_AllJoyn/image5.png" border="0" width="240" alt="" />
     </a>
 </div>
 
 そしてDConnectSDKと同じ手順で他のプロジェクトファイル（.xcodeproj拡張子）をWorkspaceにImportします。最終的に、必要となる全てのプロジェクトのファイル一式がナビゲーターに表示されれば完了です。
 
 <div>
-    <a href="img_AllJoyn/image6.png" target="_blank">
-        <img src="img_AllJoyn/image6.png" border="0" width="200" alt="" />
+    <a href="BuildManualFiles/img_AllJoyn/image6.png" target="_blank">
+        <img src="BuildManualFiles/img_AllJoyn/image6.png" border="0" width="200" alt="" />
     </a>
 </div>
 
@@ -127,14 +127,14 @@ Buildの依存関係を解決する形でのBuildターゲットのBuild順序�
 そして作業しているXcodeのWorkspace内でのBuildターゲットの切り替え方法は、Xcodeのウィンドウの左上、RunやStopボタンの右にあるのが現在選択されているターゲットであり、そのターゲットをクリックする事で表示されるWorkspace内のBuildターゲット一覧から対象のBuildターゲットを選択する事でBuildターゲットの切り替えを行う事ができます。
 
 <div>
-    <a href="img_AllJoyn/image7.png" target="_blank">
-        <img src="img_AllJoyn/image7.png" border="0" width="280" alt="" />
+    <a href="BuildManualFiles/img_AllJoyn/image7.png" target="_blank">
+        <img src="BuildManualFiles/img_AllJoyn/image7.png" border="0" width="280" alt="" />
     </a>
 </div>
 
 <div>
-    <a href="img_AllJoyn/image8.png" target="_blank">
-        <img src="img_AllJoyn/image8.png" border="0" width="280" alt="" />
+    <a href="BuildManualFiles/img_AllJoyn/image8.png" target="_blank">
+        <img src="BuildManualFiles/img_AllJoyn/image8.png" border="0" width="280" alt="" />
     </a>
 </div>
 
@@ -145,14 +145,14 @@ Buildの依存関係を解決する形でのBuildターゲットのBuild順序�
 更にBuildターゲットの各種Build情報を表示させるが、Buildターゲットの一覧が非表示の際はその一覧を表示させた上で、フレームワーク（.framework拡張子ファイル）のBuildターゲットであるDConnectSDK_frameworkを選択し各種Build設定を表示します。<br>
 
 <div>
-    <a href="img_AllJoyn/image9.png" target="_blank">
-        <img src="img_AllJoyn/image9.png" border="0" width="151" alt="" />
+    <a href="BuildManualFiles/img_AllJoyn/image9.png" target="_blank">
+        <img src="BuildManualFiles/img_AllJoyn/image9.png" border="0" width="151" alt="" />
     </a>
 </div> 
 
 <div>
-    <a href="img_AllJoyn/image10.png" target="_blank">
-        <img src="img_AllJoyn/image10.png" border="0" width="203" alt="" />
+    <a href="BuildManualFiles/img_AllJoyn/image10.png" target="_blank">
+        <img src="BuildManualFiles/img_AllJoyn/image10.png" border="0" width="203" alt="" />
     </a>
 </div>
 
@@ -160,8 +160,8 @@ BuildターゲットDConnectSDK_frameworkを選択したらBuild Phaseタブを�
 そのスクリプトの内、CONFIGURATION Build環境変数を”Debug”なり”Release”なりに設定する事でDebug・Release Buildを切り替える事ができます（何も設定されていない場合はDebug Buildになります）。<br>
 
 <div>
-    <a href="img_AllJoyn/image11.png" target="_blank">
-        <img src="img_AllJoyn/image11.png" border="0" width="600" alt="" />
+    <a href="BuildManualFiles/img_AllJoyn/image11.png" target="_blank">
+        <img src="BuildManualFiles/img_AllJoyn/image11.png" border="0" width="600" alt="" />
     </a>
 </div>
 
