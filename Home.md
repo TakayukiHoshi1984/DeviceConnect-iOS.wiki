@@ -4,7 +4,7 @@
 1. [[開発マニュアル|Development Manual]]
     * 1 [[アプリケーション開発マニュアル|ApplicationManual]]
     * 2 [[デバイスプラグイン開発マニュアル|DevicePluginManual]]
-1. [[ビルどマニュアル|Build Manuals]]
+1. [[ビルドマニュアル|Build Manuals]]
     * 1 [[dConnectBrowserForIOS9|dConnectBrowserForIOS9-Build]]
     * 2 [[AllJoyn|AllJoyn-Build]]
     * 3 [[AWSIoT|AWSIoT-Build]]
