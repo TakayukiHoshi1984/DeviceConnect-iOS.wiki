@@ -56,7 +56,7 @@ dConnectDeviceAWSIoT.xcworkspaceというワークスペースができて入れ
     <a href="BuildManualFiles/img_AWSIoT/image04.png" target="_blank">
     	<img src="BuildManualFiles/img_AWSIoT/image04.png" border="0" width="480" alt="" />
     </a>
-</di>
+</div>
 
 ## <a name="section3">3. 必要なパッケージのbuild</a>
 「プロジェクトのImport」で必要なパッケージをbuildする為のプロジェクトをImportしたことで、プロジェクトのファイル一式に加え、Workspaceにbuildターゲットという物が追加されます。
