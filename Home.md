@@ -2,8 +2,10 @@
 
 # 目次
 1. [[開発マニュアル|Development Manual]]
-    * 1 [[アプリケーション開発マニュアル|ApplicationManual]]
-    * 2 [[デバイスプラグイン開発マニュアル|DevicePluginManual]]
+    * [[アプリケーション開発マニュアル|ApplicationManual]]
+    * プラグイン開発マニュアル
+        * [[プラグイン開発マニュアル v1.0|DevicePluginManual]]
+        * [[プラグイン開発マニュアル v2.0|DevicePluginManual-20]]
 1. [[ビルドマニュアル|Build Manuals]]
     * 1 [[dConnectBrowserForIOS9|dConnectBrowserForIOS9-Build]]
     * 2 [[AllJoyn|AllJoyn-Build]]
