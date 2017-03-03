@@ -119,7 +119,7 @@ MyPlugin のプロジェクトが作成されます。
     </a>
 </div>
 
-メニューから「File」->「Target」を選択します。
+Xcode のメニューから「File」->「Target」を選択します。
 
 <div>
     <a href="img_DevicePluginManual/xcode_05.png">
@@ -210,7 +210,6 @@ CONFIGURATION="Debug"
     </a>
 </div>
 
-
 MyPlugin のプロジェクト設定から Build Phases を開き Link Binary With Libraries の項目に DConnectSDK.framework を追加します。
 
 <div>
@@ -292,12 +291,19 @@ DConnectService::addProfile で追加したプロファイルが、そのサー�
 レスポンスは、非同期に返却することもできます。
 
 ```objective-c
-// GET /gotapi/battery
+// GET /battery
 [self addGetPath:@"/" api:^BOOL(DConnectRequestMessage *request, DConnectResponseMessage *response) {
-    NSString *serviceId = [request stringForKey:@"serviceId"];;
-
-    // TODO ここでAPIを実装してください.
-    [response setErrorToUnknownWithMessage:@"Not implemented yet."];
+    NSString *serviceId = [request stringForKey:@"serviceId"];
+    
+    // 2秒後にレスポンスを返却します。
+    double delayInSeconds = 2.0;
+    dispatch_time_t popTime = dispatch_time(DISPATCH_TIME_NOW, (int64_t)(delayInSeconds * NSEC_PER_SEC));
+    dispatch_after(popTime, dispatch_get_main_queue(), ^(void) {
+        [response setResult:DConnectMessageResultTypeOk];
+        [MyBatteryProfile setLevel:0.5 target:response];
+        [[DConnectManager sharedManager] sendResponse:response];
+    });
+    // 非同期でレスポンスを返却するので、NOを返します。
     return NO;
 }];
 ```
@@ -434,6 +440,37 @@ Swagger2.0の仕様を確認したい場合は、[こちら](http://swagger.io/s
 
 ## <a name="section6_2">6.2. 独自プロファイルを実装</a>
 
+
+```objective-c
+#import "MyEchoProfile.h"
+
+@implementation MyEchoProfile
+
+- (instancetype) init
+{
+    self = [super init];
+
+    // GET /echo
+    [self addGetPath:@"/" api:^BOOL(DConnectRequestMessage *request, DConnectResponseMessage *response) {
+        NSString *serviceId = [request stringForKey:@"serviceId"];
+        NSString *message = [request stringForKey:@"message"];
+
+        [response setResult:DConnectMessageResultTypeOk];
+        [response setString:message forKey:@"message"];
+        
+        return YES;
+    }];
+    return self;
+}
+
+#pragma mark - DConnectProfile Methods -
+
+- (NSString *) profileName {
+    return @"echo";
+}
+
+@end
+```
 
 # <a name="section7">7. 設定画面の実装</a>
 UIViewController を表示します。
@@ -806,9 +843,9 @@ DConnectSDK.framework には CocoaHTTPServer、RoutingHTTPServer などのライ
 #import "MyPlugin.h"
 #import "MyServer.h"
 
-
 @interface MyMediaStreamRecordingProfile ()
 
+// 画像を受け渡すためのWebサーバ
 @property(nonatomic, retain) MyServer *myServer;
 
 @end
@@ -851,7 +888,8 @@ DConnectSDK.framework には CocoaHTTPServer、RoutingHTTPServer などのライ
 サンプルなので、MyServerの停止は、行っていません。<br>
 一度のアクセスが完了した時点で終了にするなどの処理が必要になります。
 
-また、Webサーバへのアクセスに制限をかけていませんので、指定されたURIにアクセスされた場合にデータを取得されてしまいます。<br>
+また、Webサーバへのアクセスに制限をかけていませんので、指定されたURIにアクセスされた場合にデータを取得されてしまいます。
+
 他のアプリからアクセスされたくない場合には、URLパスにハッシュ値などを含めて類推できないようにする必要があります。
 
 # <a name="section10">10. リソースの取得</a>
@@ -864,8 +902,9 @@ DConnectSDK.framework には CocoaHTTPServer、RoutingHTTPServer などのライ
 
 @interface MyCanvasUIViewController : UIViewController
 
+// 画像を表示するためのView
 @property (nonatomic, strong) IBOutlet UIImageView *canvasView;
-
+// 画像を一時的に保持する変数
 @property (nonatomic, strong) UIImage *image;
 
 @end
@@ -898,15 +937,23 @@ DConnectSDK.framework には CocoaHTTPServer、RoutingHTTPServer などのライ
 MyPlugin.storyboard に画像を表示するための UIViewController を作成します。
 
 UIViewController の Custom class を開き、Class を MyCanvasUIViewController に設定します。<br>
-同じ画面にある Storyboard ID に　Canvas を設定します。
-
-UIViewController に UIImageView を追加し、IBOutlet に設定します。
+同じ画面にある Storyboard ID に Canvas を設定します。
 
 <div>
     <a href="img_DevicePluginManual/xcode_22.png">
         <img src="img_DevicePluginManual/xcode_22.png" border="0" width="480" />
-    </a>    
+    </a>
 </div>
+
+UIViewController に UIImageView を追加し、IBOutlet の canvasView に設定します。<br>
+また、画面を閉じるためのボタンを追加して、IBAction の onTouchUpCloseButton に設定します。
+
+<div>
+    <a href="img_DevicePluginManual/xcode_23.png">
+        <img src="img_DevicePluginManual/xcode_23.png" border="0" width="480" />
+    </a>
+</div>
+
 
 
 ##### MyCanvasProfile.m

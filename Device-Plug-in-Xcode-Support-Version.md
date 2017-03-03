@@ -1,8 +1,8 @@
-# デバイスプラグインXcode対応一覧表
-DeviceConnectのデバイスプラグインは、下記に記すXcode以外でのビルド・実行をサポートしていません。
+# プラグインXcode対応一覧表
+DeviceConnectのプラグインは、下記に記すXcode以外でのビルド・実行をサポートしていません。
 
 
-|デバイスプラグイン名|Xcode|
+|プラグイン名|Xcode|
 |:--|:--|
 |ChromeCast|8.0|
 |Host|8.0|
