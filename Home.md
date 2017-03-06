@@ -1,4 +1,9 @@
 # はじめに
+DeviceConnect-iOS は iOS 上に Device Connect システムを実装したプラットフォームになります。
+
+ここでは、iOS版のアプリケーション開発およびプラグイン開発とを説明します。
+
+Device Connect システムの詳細については、[こちら](https://github.com/DeviceConnect/DeviceConnect-Docs/wiki)を参照してください。
 
 # 目次
 1. [[開発マニュアル|Development Manual]]
@@ -7,17 +12,4 @@
         * [[プラグイン開発マニュアル v1.0|DevicePluginManual]]
         * [[プラグイン開発マニュアル v2.0|DevicePluginManual-20]]
 1. [[ビルドマニュアル|Build Manuals]]
-    * [[dConnectBrowserForIOS9|dConnectBrowserForIOS9-Build]]
-    * [[AllJoyn|AllJoyn-Build]]
-    * [[AWSIoT|AWSIoT-Build]]
-    * [[ChromeCast|ChromeCast-Build]]
-    * [[Hitoe|Hitoe-Build]]
-    * [[Host|Host-Build]]
-    * [[Hue|Hue-Build]]
-    * [[IRKit|IRKit-Build]]
-    * [[Linking|Linking-Build]]
-    * [[Pebble|Pebble-Build]]
-    * [[SonyCamera|SonyCamera-Build]]
-    * [[Sphero|Sphero-Build]]
-    * [[Theta|Theta-Build]]
-1. [[プラグイン Xcode Support Version]]
+1. [[プラグイン Xcode Support Version|Device-Plug-in-Xcode-Support-Version]]
