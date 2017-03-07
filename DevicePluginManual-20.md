@@ -50,8 +50,8 @@ LANG="deviceConnectIosPlugin"
 ここでは、iOSプラグインを出力しますので、deviceConnectIosPluginを指定します。<br>
 
 ```
-# プロファイル定義ファイルのディレクトリ
-SPEC_DIR="./sample-profile-specs"
+# プロファイル定義ファイル
+SPEC="./sample-profile-specs/swagger.json"
 ```
 
 プラグインがサポートするAPIの定義ファイルを配置するディレクトリを指定します。
@@ -73,7 +73,7 @@ iOSプラグインのアプリケーション名を指定します。
 ## <a name="section3_3">3.3. DeviceConnect Codegenの実行</a>
 
 ```
-$ DevicePluginManual/ios-plugin.sh
+$ ./ios-plugin.sh
 ```
 
 シェルを実行することで、OUTPUT_DIR で指定したディレクトリにスケルトンコードを出力します。
@@ -279,10 +279,14 @@ DConnectService::addProfile で追加したプロファイルが、そのサー�
 ```objective-c
 // GET /gotapi/battery
 [self addGetPath:@"/" api:^BOOL(DConnectRequestMessage *request, DConnectResponseMessage *response) {
-    NSString *serviceId = [request stringForKey:@"serviceId"];;
+    NSString *serviceId = [request stringForKey:@"serviceId"];
 
     // TODO ここでAPIを実装してください.
-    [response setErrorToUnknownWithMessage:@"Not implemented yet."];
+    [response setResult:DConnectMessageResultTypeOk];
+    [response setBool:false forKey:@"charging"];
+    [response setLongLong:0 forKey:@"dischargingTime"];
+    [response setFloat:0.0f forKey:@"level"];
+    [response setLongLong:0 forKey:@"chargingTime"];
     return YES;
 }];
 ```
@@ -300,7 +304,10 @@ DConnectService::addProfile で追加したプロファイルが、そのサー�
     dispatch_time_t popTime = dispatch_time(DISPATCH_TIME_NOW, (int64_t)(delayInSeconds * NSEC_PER_SEC));
     dispatch_after(popTime, dispatch_get_main_queue(), ^(void) {
         [response setResult:DConnectMessageResultTypeOk];
-        [MyBatteryProfile setLevel:0.5 target:response];
+        [response setBool:false forKey:@"charging"];
+        [response setLongLong:0 forKey:@"dischargingTime"];
+        [response setFloat:0.0f forKey:@"level"];
+        [response setLongLong:0 forKey:@"chargingTime"];
         [[DConnectManager sharedManager] sendResponse:response];
     });
     // 非同期でレスポンスを返却するので、NOを返します。
@@ -334,16 +341,14 @@ setErrorToXXXX には、Device Connect で定義されているエラーを簡�
 {
     "swagger": "2.0",
     "info": {
-        "title": "Echo Profile",
+        "title": "Device Connect API",
         "version": "2.0.0",
         "description": ""
     },
-    "consumes": [
-        "application/x-www-form-urlencoded",
-        "multipart/form-data"
-    ],
+    "consumes": [],
+    "basePath": "/gotapi",
     "paths": {
-        "/": {
+        "/echo": {
             "get": {
                 "x-type": "one-shot",
                 "summary": "Echo",
@@ -371,7 +376,10 @@ setErrorToXXXX には、Device Connect で定義されているエラーを簡�
                     }
                 }
             }
-        }
+        },
+        
+        // ...省略 ...
+        
     },
     "definitions": {
         "EchoResponse": {
@@ -394,40 +402,9 @@ setErrorToXXXX には、Device Connect で定義されているエラーを簡�
                 }
             ]
         },
-        "CommonResponse": {
-            "type": "object",
-            "required": [
-                "result",
-                "product",
-                "version"
-            ],
-            "properties": {
-                "result": {
-                    "type": "integer",
-                    "description": "0:正常応答<br>0以外:異常応答"
-                },
-                "product": {
-                    "type": "string",
-                    "description": ""
-                },
-                "version": {
-                    "type": "string",
-                    "description": ""
-                },
-                "errorCode": {
-                    "type": "string",
-                    "description": ""
-                },
-                "errorMessage": {
-                    "type": "string",
-                    "description": ""
-                },
-                "hmac": {
-                    "type": "string",
-                    "description": ""
-                }
-            }
-        }
+        
+        // ...省略 ...
+        
     }
 }
 ```
@@ -622,6 +599,43 @@ DConnectSystemProfileDataSource を実装したクラスに以下のようにし
 * `request` : リクエストを渡します。 
 
 ```objective-c
+// PUT /gotapi/battery/onChargingChange
+[self addPutPath:@"/onChargingChange" api:^BOOL(DConnectRequestMessage *request, DConnectResponseMessage *response) {
+    NSString *serviceId = [request stringForKey:@"serviceId"];
+    long long interval = [request longLongForKey:@"interval"];
+
+    // TODO ここでAPIを実装してください.
+    DConnectEventManager *mgr = [DConnectEventManager sharedManagerForClass:[MyPlugin class]];
+    DConnectEventError error = [mgr addEventForRequest:request];
+    if (error == DConnectEventErrorNone) {
+        [response setResult:DConnectMessageResultTypeOk];
+
+        // 以下、サンプルのイベントの定期的送信を開始.
+        if (interval == LONG_LONG_MIN) {
+            interval = 1000;
+        }
+        [weakSelf startEventTimer:request interval:interval handler:^{
+            NSArray *events = [mgr eventListForServiceId:serviceId
+                                                 profile:[request profile]
+                                               interface:[request interface]
+                                               attribute:[request attribute]];
+            for (DConnectEvent *event in events) {
+                DConnectMessage *message = [DConnectEventManager createEventMessageWithEvent:event];
+                // サンプルのイベントメッセージを作成.
+                DConnectMessage *battery = [DConnectMessage message];
+                [battery setBool:false forKey:@"charging"];
+                [message setMessage:battery forKey:@"battery"];
+                DConnectDevicePlugin *plugin = (DConnectDevicePlugin *) weakSelf.plugin;
+                [plugin sendEvent:message];
+            }
+        }];
+    } else if (error == DConnectEventErrorInvalidParameter) {
+        [response setErrorToInvalidRequestParameter];
+    } else {
+        [response setErrorToUnknown];
+    }
+    return YES;
+}];
 ```
 
 ## 8.2. イベントの解除
@@ -632,11 +646,53 @@ DConnectSystemProfileDataSource を実装したクラスに以下のようにし
 * `request` : リクエストを渡します。
 
 ```objective-c
+// DELETE /gotapi/battery/onChargingChange
+[self addDeletePath:@"/onChargingChange" api:^BOOL(DConnectRequestMessage *request, DConnectResponseMessage *response) {
+    NSString *serviceId = [request stringForKey:@"serviceId"];
+
+    // TODO ここでAPIを実装してください.
+    DConnectEventManager *mgr = [DConnectEventManager sharedManagerForClass:[MyPlugin class]];
+    DConnectEventError error = [mgr removeEventForRequest:request];
+    if (error == DConnectEventErrorNone) {
+        [response setResult:DConnectMessageResultTypeOk];
+        [weakSelf stopEventTimer:request];
+    } else if (error == DConnectEventErrorInvalidParameter) {
+        [response setErrorToInvalidRequestParameter];
+    } else {
+        [response setErrorToUnknown];
+    }
+    return YES;
+}];
 ```
 
 ## 8.3. イベントの送信
+登録されているイベントは、以下の関数で取得することができます。
+
+> DConnectEventManager::eventListForServiceId:profile:interface:attribute:
+> 
+* 'serviceId' : イベントを発生させるサービスのID。
+* 'profile' : 発生させるイベントのプロファイル名。
+* 'inter' : 発生させるイベントのインターフェース。(省略する場合にはnil)
+* 'attribute' : 発生させるイベントのあトリビュート。(省略する場合にはnil)
+
+送信するイベントを取得し、DConnectEventManager#createEventMessage(Event)でEventからDConnectMessageを作成します。
+
+作成したイベント用DConnectMessageは、DConnectDevicePlugin::sendEventを使用して、送信します。
 
 ```objective-c
+NSArray *events = [mgr eventListForServiceId:serviceId
+                                     profile:[request profile]
+                                   interface:[request interface]
+                                   attribute:[request attribute]];
+for (DConnectEvent *event in events) {
+    DConnectMessage *message = [DConnectEventManager createEventMessageWithEvent:event];
+    // サンプルのイベントメッセージを作成.
+    DConnectMessage *battery = [DConnectMessage message];
+    [battery setBool:false forKey:@"charging"];
+    [message setMessage:battery forKey:@"battery"];
+    DConnectDevicePlugin *plugin = (DConnectDevicePlugin *) weakSelf.plugin;
+    [plugin sendEvent:message];
+}
 ```
 
 # <a name="section9">9. リソースの提供</a>
