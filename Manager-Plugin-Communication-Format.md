@@ -285,9 +285,8 @@ DConnectArray *list = [DConnectArray initWithArray:@[message1, message2]];
 ##### 変換前のDConnectResponseMessageデータ
 
 ```
-intent.putExtra("result", 0);
-intent.putExtra("uri", "/private/var/mobile/Containers/Data/Application/XXXX-XXXXX/abcdef012344567/test.png");
-
+[response setInteger:0 forKey:@"result"];
+[response setString:@"/private/var/mobile/Containers/Data/Application/XXXX-XXXXX/abcdef012344567/test.png" forKey:@"uri"];
 ```
 
 ##### 変換後のJSON
