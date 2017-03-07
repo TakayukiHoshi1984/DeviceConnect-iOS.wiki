@@ -6,6 +6,7 @@ DeviceConnect-iOS は iOS 上に Device Connect システムを実装したプ�
 Device Connect システムの詳細については、[こちら](https://github.com/DeviceConnect/DeviceConnect-Docs/wiki)を参照してください。
 
 # 目次
+1. [[Manager・プラグイン間通信フォーマット|Manager-Plugin-Communication-Format]]
 1. [[開発マニュアル|Development Manual]]
     * [[アプリケーション開発マニュアル|ApplicationManual]]
     * プラグイン開発マニュアル
