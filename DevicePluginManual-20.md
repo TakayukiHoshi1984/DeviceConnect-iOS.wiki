@@ -2,7 +2,7 @@
 本ドキュメントでは、DeviceConnect Codegenを使用した<font color="#ff0000"><b>Device Connectプラグイン</b></font>の開発方法について説明します。
 
 DeviceConnect Codegenは、Swaggerの定義ファイルを元にプラグインのスケルトンコードなどを出力するツールになります。<br>
-詳しくは、[こちら](https://github.com/TakayukiHoshi1984/DeviceConnect-Experiments/DeviceConnectCodegen)をご参照ください。
+詳しくは、[こちら](https://github.com/DeviceConnect/DeviceConnect-Experiments/DeviceConnectCodegen)をご参照ください。
 
 なお、下記に関する知識のある読者を対象とし、これらの解説は省略します。
 
@@ -20,7 +20,7 @@ DeviceConnect Codegenは、Swaggerの定義ファイルを元にプラグイン�
 * Xcode Version 8.2.1
 * DeviceConnect Codegen
 
-DeviceConnect Codegenは、<a href="https://github.com/DeviceConnect/DeviceConnect-Experiments/releases">ここ</a>からインストールをしてください。
+DeviceConnect Codegenは、[ここ](https://github.com/DeviceConnect/DeviceConnect-Experiments/releases)からインストールをしてください。
 
 
 # <a name="section3">3. スケルトーンコードの出力</a>
@@ -31,7 +31,7 @@ DeviceConnect Codegen を使用して、プラグインのスケルトンコー�
 ## <a name="section3_1">3.1. サポートするAPIの決定</a>
 
 sample-profile-specs に使用したいAPIを定義した JSON ファイルを配置します。<br>
-配置する JSON ファイルは、<a href="http://swagger.io/specification/">Swagger2.0</a>でAPIを定義したファイルになります。<br>
+配置する JSON ファイルは、[Swagger2.0](http://swagger.io/specification/)でAPIを定義したファイルになります。<br>
 
 標準で仕様を策定している JSON ファイルは、standard-profile-specs に格納してありますので、こちらからコピーして使用してください。
 
@@ -246,6 +246,13 @@ MyPlugin プロジェクトに bin フォルダが作成され、MyPlugin.framew
 
 # <a name="section4">4. DConnectServiceの実装</a>
 ## 4.1. DConnectServiceの登録
+プラグインが管理するサービスは、DConnectServiceを作成します。
+
+次に、実装したDConnectServiceをDConnectPlugin::serviceProviderで取得できるDConnectServiceProviderに追加することで管理します。
+
+Service Discoveryでサービスが検索された時に、Device Connect Plugin SDKはDConnectServiceProviderに登録されているDConnectServiceの一覧を返却します。<br>
+
+MyPlugin.mで以下のようにしてサービスを追加しています。
 
 ```objective-c
 DConnectService *service = [[DConnectService alloc] initWithServiceId:@"my_service_id" plugin:self];
@@ -256,6 +263,10 @@ DConnectService *service = [[DConnectService alloc] initWithServiceId:@"my_servi
 [service addProfile:[MyDeviceOrientationProfile new]];
 [self.serviceProvider addService:service];
 ```
+複数のサービスを管理する場合には、必要なサービス分だけ追加します。
+
+DConnectServiceは、initWithServiceIdに渡すサービスIDで管理していますので、ユニークな値を指定します。<br>
+また、サービスIDが重複した場合には上書きします。<br>
 
 ## 4.2. DConnectProfileの追加
 DConnectService::addProfile で追加したプロファイルが、そのサービスで使用できるプロファイルになります。<br>
@@ -271,7 +282,10 @@ DConnectService::addProfile で追加したプロファイルが、そのサー�
 # <a name="section5">5. プロファイルの実装</a>
 ここでは、DeviceConnect Codegenで出力したプロファイルの実装方法を説明します。
 
-標準化を行なっている各プロファイルの定義は、[こちら](https://github.com/TakayukiHoshi1984/DeviceConnect-Spec)で行なっています。
+標準化を行なっている各プロファイルの定義は、[こちら](https://github.com/DeviceConnect/DeviceConnect-Spec)で行なっています。
+
+また、各プロファイルの定義は、HTTPリクエストの形式で行われています。<br>
+プラグインにリクエストが配送されてくる時には、DConnectRequestMessageになっていますので、その変換方法については、[こちらのManagerとプラグインの通信について](Manager-Plugin-Communication-Format)を参照してください。
 
 ## <a name="">5.1. 同期でレスポンスを返却</a>
 確認したバッテリーの情報を取得するAPIは、`MyBatteryProfile.m`で登録されている以下の関数で実装しています。
@@ -291,16 +305,29 @@ DConnectService::addProfile で追加したプロファイルが、そのサー�
 }];
 ```
 
+responseに設定している値を変更することで、アプリケーションに返されるレスポンスの値が変更されます。<br>
+実際にlevelの値を以下のように変更してみて確認してください。
+
+```
+[response setFloat:0.5f forKey:@"level"];
+```
+
+3.4. スケルトーンコードの実行で、行った手順を再度を行いバッテリーの値が変更されていれば、修正成功です。
+
 ## <a name="section5_2">5.2. 非同期でレスポンスを返却</a>
 レスポンスは、非同期に返却することもできます。
+
+関数の返り値を`NO`にして、非同期に `DConnectManager::sendResponse` を使用してレスポンスを返却します。
+
+以下のサンプルでは、1秒後にレスポンスを返却します。
 
 ```objective-c
 // GET /battery
 [self addGetPath:@"/" api:^BOOL(DConnectRequestMessage *request, DConnectResponseMessage *response) {
     NSString *serviceId = [request stringForKey:@"serviceId"];
     
-    // 2秒後にレスポンスを返却します。
-    double delayInSeconds = 2.0;
+    // 1秒後にレスポンスを返却します。
+    double delayInSeconds = 1.0;
     dispatch_time_t popTime = dispatch_time(DISPATCH_TIME_NOW, (int64_t)(delayInSeconds * NSEC_PER_SEC));
     dispatch_after(popTime, dispatch_get_main_queue(), ^(void) {
         [response setResult:DConnectMessageResultTypeOk];
@@ -308,12 +335,19 @@ DConnectService::addProfile で追加したプロファイルが、そのサー�
         [response setLongLong:0 forKey:@"dischargingTime"];
         [response setFloat:0.0f forKey:@"level"];
         [response setLongLong:0 forKey:@"chargingTime"];
+        
+        // レスポンスを返却
         [[DConnectManager sharedManager] sendResponse:response];
     });
     // 非同期でレスポンスを返却するので、NOを返します。
     return NO;
 }];
 ```
+処理に時間がかかり即座にレスポンスを返却できない場合には、上記のように非同期で処理を行い、最後にレスポンスを返却することができます。
+
+ただし、Device Connect Managerは、プラグインから30秒以内返答がない場合に、アプリケーションにタイムアウトエラーを返却します。
+
+プラグインは、出来るだけ速くレスポンスを返却するようにしてください。
 
 ## <a name="section5_3">5.3. エラーレスポンスを返却</a>
 エラーレスポンスを返却したい場合には、`DConnectResponseMessage::setErrorToXXXX`を使用します。<br>
@@ -330,6 +364,8 @@ setErrorToXXXX には、Device Connect で定義されているエラーを簡�
     return YES;
 }];
 ```
+
+プラグインは、エラーに合わせてエラーコードとエラーメッセージを指定して返却するようにしてください。
 
 # <a name="section6">6. 独自プロファイルの実装</a>
 ここでは、送信したメッセージを返却するだけの簡単なプロファイルを作成します。
@@ -409,7 +445,7 @@ setErrorToXXXX には、Device Connect で定義されているエラーを簡�
 }
 ```
 
-DeviceConnect Codegenで生成されたプロジェクトに新たに MyEchoProfile.h と MyEchoProfile.m が作成されています。<Br>
+DeviceConnect Codegenで生成されたプロジェクトに新たに MyEchoProfile.h と MyEchoProfile.m が作成されています。<br>
 作成されたファイルを MyPlugin プロジェクトに追加します。
 
 echo.jsonは、Swagger2.0の仕様に沿って作成しています。<br>
@@ -417,6 +453,7 @@ Swagger2.0の仕様を確認したい場合は、[こちら](http://swagger.io/s
 
 ## <a name="section6_2">6.2. 独自プロファイルを実装</a>
 
+##### MyEchoProfile.m
 
 ```objective-c
 #import "MyEchoProfile.h"
@@ -427,18 +464,21 @@ Swagger2.0の仕様を確認したい場合は、[こちら](http://swagger.io/s
 {
     self = [super init];
 
-    // GET /echo
+    __weak MyEchoProfile *weakSelf = self;
+
+    // GET /gotapi/echo
     [self addGetPath:@"/" api:^BOOL(DConnectRequestMessage *request, DConnectResponseMessage *response) {
         NSString *serviceId = [request stringForKey:@"serviceId"];
         NSString *message = [request stringForKey:@"message"];
 
+        // TODO ここでAPIを実装してください.
         [response setResult:DConnectMessageResultTypeOk];
-        [response setString:message forKey:@"message"];
-        
+        [response setString:@"test" forKey:@"message"];
         return YES;
     }];
     return self;
 }
+
 
 #pragma mark - DConnectProfile Methods -
 
@@ -448,6 +488,21 @@ Swagger2.0の仕様を確認したい場合は、[こちら](http://swagger.io/s
 
 @end
 ```
+
+出力された MyEchoProfile.m を開き、以下の箇所を修正します。
+
+```objective-c
+[response setString:@"test" forKey:@"message"];
+```
+
+を以下のように修正します。
+
+```objective-c
+[response setString:message forKey:@"message"];
+```
+
+プラグインを実行し、インストールを行います。<br>
+
 
 # <a name="section7">7. 設定画面の実装</a>
 UIViewController を表示します。
