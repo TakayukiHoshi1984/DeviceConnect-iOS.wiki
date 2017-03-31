@@ -7,6 +7,7 @@ Device Connect システムの詳細については、[こちら](https://github
 
 # APIリファレンス
 Device Connect API のリファレンスは、[DeviceConnect-Spec](https://github.com/DeviceConnect/DeviceConnect-Spec/) に移動しました。<br>
+DeviceConnect-Spec の README.md に記載されている手順でドキュメントを出力してください。
 
 # 目次
 1. [[Manager・プラグイン間通信フォーマット|Manager-Plugin-Communication-Format]]
