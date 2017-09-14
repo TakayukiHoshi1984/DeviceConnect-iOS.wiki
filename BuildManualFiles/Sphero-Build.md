@@ -1,7 +1,11 @@
 ## 目次
 * [1. Buildに必要なパッケージ](#section1)
+	* [1.1. Device Connect SDK](#section1_1) 
+	* [1.2. 外部SDK](#section1_2) 
 * [2. Xcode側の準備](#section2)
 * [3. プロジェクトのImport](#section3)
+   * [3.1. DCoonectSDKのImport](#section3.1)
+   * [3.2. 外部SDKのImport](#section3.2)
 * [4. 必要なパッケージのBuild](#section4)
 * [5. Buildされたパッケージの確認](#section5)
 * [6. アプリ側での設定](#section6)
@@ -9,11 +13,17 @@
 ## <a name="section1">1. Buildに必要なパッケージ</a>
 iOS SpheroプラグインのBuildに必要なパッケージは以下の通りです。
 
+### <a name="section1_1">1.1. Device Connect SDK</a>
 |プロジェクト|説明|
 |:--|:--|
 |DConnectSDK|dConnectSDKライブラリやリソース。|
 |dConnectDeviceSphero|iOS Spheroデバイスプラグイン。|
 |DCMDevicePluginSDK|共通化された拡張プロファイルを持つライブラリ。|
+
+### <a name="section1_2">1.2. 外部SDK</a>
+|項目|説明|
+|:--|:--|
+|Sphero SDK|Spheroのライブラリやリソース。|
 
 ## <a name="section2">2. Xcode側の準備</a>
 iOS DeviceConnectでは複数のXcodeプロジェクトが関わってくるので、それらプロジェクトを一元管理する為の共同作業スペースとしてXcodeのWorkspaceを用意します。<br>
@@ -36,6 +46,7 @@ Workspaceの名称と保存場所は特に問いません。
 </div>
 
 ## <a name="section3">3. プロジェクトのImport</a>
+### <a name="section3_1">3.1. DCoonectSDKのImport</a>
 「iOS SpheroのBuildに必要なパッケージ」で挙げた物のBuildを行う為にまずWorkspaceに「必要なパッケージ」のXcodeプロジェクトをImportする必要があります。
 
 まず、Finder上のdConnectSDKのプロジェクトファイル「DConnectSDK.xcodeproj」を、先ほど用意したWorkspaceのプロジェクトナビゲーターにドラッグ＆ドロップしてプロジェクトをImportします。
@@ -60,6 +71,30 @@ Workspaceの名称と保存場所は特に問いません。
         <img src="BuildManualFiles/img_Sphero/image6.png" border="0" width="259" alt="" />
     </a>
 </div>
+
+### <a name="section3_2">3.2. Sphero SDKのImport</a>
+下記のページにて、所定の手順に従い、iOS用のSDKをダウンロードしてください。
+※開発当時は3.1.122バージョンを使用しています。
+
+<a href="https://github.com/orbotix/Sphero-iOS-SDK">https://github.com/orbotix/Sphero-iOS-SDK</a>
+
+ダウンロード後、PC上の任意の場所に解凍してください。<br>
+以下、解凍したフォルダのパスを{SPHERO SDK}とします。
+
+現在の最新版 (v3.1.122) では、下記のフォルダにSDKのソースファイルが配置されています。
+
+```
+{SPHERO SDK}/framework
+```
+
+Spheroプロジェクトにframeworkディレクトリにあるframeworkとbundleファイルをコピーします。
+
+```
+{レポジトリフォルダ}/dConnectDevicePlugin/dConnectDeviceSphero/
+```
+
+以上により、外部SDKへの依存関係が解決されます。
+
 
 ## <a name="section4"> 4. 必要なパッケージのBuild</a>
  「プロジェクトのImport」で必要なパッケージをBuildする為のプロジェクトをImportしたことで、プロジェクトのファイル一式に加え、WorkspaceにBuildターゲットという物が追加されます。
