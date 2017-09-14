@@ -84,7 +84,7 @@ Workspaceの名称と保存場所は特に問いません。
 現在の最新版 (v3.1.122) では、下記のフォルダにSDKのソースファイルが配置されています。
 
 ```
-{SPHERO SDK}/framework
+{SPHERO SDK}/frameworks
 ```
 
 Spheroプロジェクトにframeworkディレクトリにあるframeworkとbundleファイルをコピーします。
