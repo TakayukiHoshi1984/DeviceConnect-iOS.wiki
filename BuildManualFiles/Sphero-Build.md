@@ -73,8 +73,8 @@ Workspaceの名称と保存場所は特に問いません。
 </div>
 
 ### <a name="section3_2">3.2. Sphero SDKのImport</a>
-下記のページにて、所定の手順に従い、iOS用のSDKをダウンロードしてください。
-※開発当時は3.1.122バージョンを使用しています。
+下記のページにて、所定の手順に従い、iOS用のSDKをダウンロードしてください。<br>
+※現在は3.1.122バージョンを使用しています。
 
 <a href="https://github.com/orbotix/Sphero-iOS-SDK">https://github.com/orbotix/Sphero-iOS-SDK</a>
 
