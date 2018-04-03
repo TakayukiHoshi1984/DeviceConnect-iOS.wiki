@@ -18,4 +18,5 @@ Device Connect API のリファレンスは、[DeviceConnect-Spec](https://githu
         * [[v1.0|DevicePluginManual]]
         * [[v2.0|DevicePluginManual-20]]
 1. [[ビルドマニュアル|Build Manuals]]
+1. [[ユーザーマニュアル|User Manuals]]
 1. [[プラグイン Xcode Support Version|Device-Plug-in-Xcode-Support-Version]]
