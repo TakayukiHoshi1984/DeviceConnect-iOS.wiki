@@ -8,4 +8,6 @@
         * [[v2.0|DevicePluginManual-20]]
 1. [[ビルドマニュアル|Build Manuals]]
 1. [[ユーザーマニュアル|User Manuals]]
+    * [[dConnectBrowserForIOS9|dConnectBrowserForIOS9-Manual]]
+        * [[HTTPSサーバーとして起動する|How-to-Start-Device-Connect-as-HTTPS-Server]]
 1. [[プラグイン Xcode Support Version|Device-Plug-in-Xcode-Support-Version]]
