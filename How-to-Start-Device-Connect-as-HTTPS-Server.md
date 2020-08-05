@@ -41,7 +41,7 @@ iOS11以降の場合、以下の手順も実行します。
 #### 3.1.2 ホスト端末の外部からアクセスする場合
 ここでは Windows または macOS 搭載のPCからアクセスするものとします。
 
-1. サーバー証明書を含むキーストア [dconnect-ios.p12](https://github.com/TakayukiHoshi1984/DeviceConnect-iOS/blob/master/dConnectSDK/dConnectSDKForIOS/DConnectSDK/Resources/dconnect-ios.p12) をPCの任意の場所にダウンロード。
+1. サーバー証明書を含むキーストア [dconnect-ios.p12](https://github.com/DeviceConnect/DeviceConnect-iOS/blob/main/dConnectSDK/dConnectSDKForIOS/DConnectSDK/Resources/dconnect-ios.p12) をPCの任意の場所にダウンロード。
 2. 以下の手順を参考に、証明書をPCにインストール。
 
 - Windows: [Windows環境で証明書をインポートする方法](https://jp.globalsign.com/support/faq/10.html)

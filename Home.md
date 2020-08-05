@@ -6,7 +6,7 @@ DeviceConnect-iOS は iOS 上に Device Connect システムを実装したプ�
 Device Connect システムの詳細については、[こちら](https://github.com/DeviceConnect/DeviceConnect-Docs/wiki)を参照してください。
 
 # APIリファレンス
-Device Connect API のリファレンスは、[DeviceConnect-Spec](https://github.com/TakayukiHoshi1984/DeviceConnect-Spec/wiki/Device-Connect-API-Reference) に移動しました。
+Device Connect API のリファレンスは、[DeviceConnect-Spec](https://github.com/DeviceConnect/DeviceConnect-Spec/wiki/Device-Connect-API-Reference) に移動しました。
 
 # 目次
 1. [[Manager・プラグイン間通信フォーマット|Manager-Plugin-Communication-Format]]
